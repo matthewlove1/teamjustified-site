@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>Team Justified helper tools · demos</title>
+<style>
+:root{--bg:#0b1530;--card:#101d3f;--card2:#16264f;--t:#f7f0e3;--mute:#c4cbe0;--gold:#e8a92c;--gold2:#ffd36b;--blue:#5b8ff0;--line:rgba(232,169,44,.3)}
+*{box-sizing:border-box}html,body{height:100%;margin:0;overflow:hidden}
+body{background:radial-gradient(600px 300px at 80% 0,rgba(232,169,44,.14),transparent 60%),var(--bg);color:var(--t);font:400 15px/1.45 Lato,"Source Sans 3",system-ui,sans-serif;display:flex;flex-direction:column}
+button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.menu{flex:none;display:flex;gap:6px;padding:10px 52px 0 12px;overflow:hidden;flex-wrap:wrap;max-height:84px}
+.menu button{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:5px 11px;font-size:.82rem;font-weight:700;white-space:nowrap}
+.menu button[aria-pressed=true]{background:var(--gold);color:#0b1530}
+.stage{flex:1;min-height:0;display:flex;flex-direction:column;gap:10px;padding:12px 14px 12px}
+h1{margin:0;font:700 clamp(1.15rem,3.6vh,1.5rem)/1.15 "Cormorant Garamond","Playfair Display",Georgia,serif;color:var(--t);padding-right:40px}
+h1 small{display:block;font:400 .8rem/1.3 Lato,sans-serif;color:var(--mute);margin-top:3px}
+.demo{flex:1;min-height:0;display:flex;flex-direction:column;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;overflow:hidden}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.grow{flex:1}
+.b{border:1px solid var(--line);background:var(--card2);border-radius:10px;padding:8px 12px;font-weight:700;text-decoration:none;color:var(--t);display:inline-block}
+.b.pri{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#0b1530;border-color:transparent}
+input,select,textarea{width:100%;background:#0a1228;border:1px solid var(--line);border-radius:9px;padding:8px 10px}
+textarea{resize:none}
+label{font-size:.85rem;color:var(--mute);display:flex;flex-direction:column;gap:3px}
+.note{font-size:.78rem;color:var(--mute)}
+.seg{display:flex;gap:6px}.seg button{flex:1;border:1px solid var(--line);background:var(--card2);border-radius:10px;padding:8px;font-weight:700}.seg button[aria-pressed=true]{background:var(--gold);color:#0b1530}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;overflow:hidden;flex:1;min-height:0;align-content:start}
+.c{background:var(--card2);border:1px solid var(--line);border-radius:12px;padding:9px;display:flex;gap:8px;align-items:center;font-weight:700;font-size:.9rem;text-align:left}
+.c[aria-pressed=true]{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold);background:rgba(232,169,44,.16)}
+.ok{background:rgba(91,143,240,.15);border:1px solid var(--blue);border-radius:10px;padding:8px 10px;font-size:.88rem}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+@media (max-width:520px){.stage{padding:10px}.demo{padding:10px}.cards{grid-template-columns:1fr 1fr}.two{grid-template-columns:1fr}}
+@media (max-height:520px){h1 small{display:none}.note{display:none}}
+</style>
+</head>
+<body>
+<nav class="menu" id="menu" aria-label="Picked helper tools" hidden></nav>
+<main class="stage"><h1 id="ttl"></h1><section class="demo" id="demo" aria-live="polite"></section></main>
+<script src="helper-tools.js?v=1"></script>
+<script>
+(function(){
+"use strict";
+var T=window.FP_TOOLS||[],Q=new URLSearchParams(location.search),only=(Q.get("only")||"").split(",").filter(Boolean),cur=Q.get("t")||only[0]||(T[0]&&T[0].id);
+var $=function(s,r){return(r||document).querySelector(s)};
+function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+var TEL="+13179665432",SHOW="(317) 966-5432";
+function sms(body){return "sms:"+TEL+"?&body="+encodeURIComponent(body)}
+var SAFE='<p class="note">This opens your phone\'s text messages with your words ready to send. Nothing is stored on this page. Don\'t send private legal or medical details by text.</p>';
+var WHEN=["Right now","Within 30 days","1 to 3 months","Release date not set yet"];
+function whenSel(){return '<select id="w" aria-label="When is housing needed?">'+WHEN.map(function(x){return'<option>'+x+'</option>'}).join("")+'</select>'}
+var D={
+apply:function(b){
+ b.innerHTML='<div class="two"><label>Your name<input id="n" autocomplete="name" placeholder="First and last name"></label><label>Phone or email<input id="p" placeholder="How can David reach you?"></label></div><label>When do you need housing?'+whenSel()+'</label><label>Anything we should know? (optional)<textarea id="x" rows="2" maxlength="300"></textarea></label><div class="row"><a class="b pri grow" id="go" href="#" style="text-align:center">💬 Text it to Team Justified</a><a class="b" href="tel:'+TEL+'">📞 '+SHOW+'</a></div>'+SAFE;
+ function msg(){return "Team Justified, I'd like to apply to live here. Name: "+($("#n",b).value||"(name)")+". Reach me: "+($("#p",b).value||"(phone)")+". Need housing: "+$("#w",b).value+"."+($("#x",b).value?" "+$("#x",b).value:"")}
+ function upd(){$("#go",b).href=sms(msg())}[].forEach.call(b.querySelectorAll("input,select,textarea"),function(e){e.addEventListener("input",upd);e.addEventListener("change",upd)});upd()},
+refer:function(b){
+ b.innerHTML='<div class="two"><label>Your name<input id="r" placeholder="You"></label><label>How you know him<select id="rel"><option>Family</option><option>Friend</option><option>Chaplain</option><option>Case manager</option><option>Other</option></select></label></div><div class="two"><label>His name<input id="n" placeholder="The man coming home"></label><label>Your phone or email<input id="p" placeholder="So David can reach you"></label></div><label>When does he need housing?'+whenSel()+'</label><label class="row" style="flex-direction:row;align-items:center"><input type="checkbox" id="k" style="width:auto"> He knows I\'m reaching out for him</label><div class="row"><a class="b pri grow" id="go" href="#" style="text-align:center">💬 Text the referral</a></div>'+SAFE;
+ function msg(){return "Team Justified, I'd like to refer a man. My name: "+($("#r",b).value||"(name)")+" ("+$("#rel",b).value+"). His name: "+($("#n",b).value||"(name)")+". Reach me: "+($("#p",b).value||"(phone)")+". Needs housing: "+$("#w",b).value+". "+($("#k",b).checked?"He knows I'm reaching out.":"He doesn't know yet.")}
+ function upd(){$("#go",b).href=sms(msg())}[].forEach.call(b.querySelectorAll("input,select"),function(e){e.addEventListener("input",upd);e.addEventListener("change",upd)});upd()},
+volunteer:function(b){
+ var R=[["🤝","Mentor a man"],["🚗","Drive (rides to work, appointments)"],["🔨","Fix up a house"],["🍲","Cook a meal"],["📖","Lead a Bible study"],["💼","Job coaching"],["🙏","Pray"],["📣","Spread the word"]],on={};
+ b.innerHTML='<b>What can you do? Tap all that fit.</b><div class="cards" id="g"></div><div class="two"><label>Your name<input id="n" placeholder="Your name"></label><label>Phone<input id="p" placeholder="Best number"></label></div><div class="row"><a class="b pri grow" id="go" href="#" style="text-align:center">💬 Send my list to David</a></div>'+SAFE;
+ var g=$("#g",b);R.forEach(function(r,i){var x=document.createElement("button");x.type="button";x.className="c";x.setAttribute("aria-pressed","false");x.innerHTML='<span aria-hidden="true">'+r[0]+'</span>'+esc(r[1]);x.onclick=function(){on[i]=!on[i];x.setAttribute("aria-pressed",on[i]?"true":"false");upd()};g.appendChild(x)});
+ function upd(){var L=R.filter(function(r,i){return on[i]}).map(function(r){return r[1]});$("#go",b).href=sms("Team Justified, I'd like to volunteer. "+(L.length?"I can: "+L.join(", ")+". ":"")+"Name: "+($("#n",b).value||"(name)")+". Phone: "+($("#p",b).value||"(phone)")+".")}
+ [].forEach.call(b.querySelectorAll("input"),function(e){e.addEventListener("input",upd)});upd()},
+share:function(b){
+ var u=(function(){try{return (window.top!==window?document.referrer:location.href)||location.href}catch(e){return location.href}})().split("#")[0];
+ var t="Team Justified Ministries: men's re-entry housing in Indianapolis. Your past does not have to define your future. Call or text "+SHOW+". "+u;
+ b.innerHTML='<div class="ok" style="font-size:1rem">'+esc(t)+'</div><div class="row"><a class="b pri" href="sms:?&body='+encodeURIComponent(t)+'">📱 Text it to a friend</a><button type="button" class="b" id="cp">Copy</button>'+(navigator.share?'<button type="button" class="b" id="sh">↗ Share…</button>':'')+'</div><span class="note" id="m"></span><p class="note">The person who needs this most may hear about it from a friend.</p>';
+ $("#cp",b).onclick=function(){if(navigator.clipboard)navigator.clipboard.writeText(t).then(function(){$("#m",b).textContent="Copied!"},function(){$("#m",b).textContent="Couldn't copy. Press and hold the text instead."})};
+ var s=$("#sh",b);if(s)s.onclick=function(){navigator.share({title:"Team Justified Ministries",text:t}).catch(function(){})}}
+};
+var list=only.length?T.filter(function(t){return only.indexOf(t.id)>-1}):(Q.get("t")?[]:T);
+if(list.length>1){var mn=$("#menu");mn.hidden=false;list.forEach(function(t){var x=document.createElement("button");x.type="button";x.textContent=t.icon+" "+t.name;x.onclick=function(){show(t.id)};x.dataset.id=t.id;mn.appendChild(x)})}
+function show(id){var t=T.filter(function(x){return x.id===id})[0]||T[0];cur=t.id;$("#ttl").innerHTML=esc(t.icon+" "+t.name)+'<small>'+esc(t.what)+'</small>';[].forEach.call(document.querySelectorAll("#menu button"),function(x){x.setAttribute("aria-pressed",x.dataset.id===cur)});var b=$("#demo");b.innerHTML="";(D[t.id]||function(){})(b)}
+show(cur);
+})();
+</script>
+</body>
+</html>

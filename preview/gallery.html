@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>Team Justified Ministries · 20 design examples</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Lato:wght@400;700&display=swap">
+<style>
+:root{--bg:#0b1530;--ink:#f7f0e3;--gold:#e8a92c;--mute:#cdbfa8;color-scheme:dark}
+*{box-sizing:border-box}html,body{height:100%;margin:0}
+body{background:radial-gradient(120% 90% at 50% 0%,#16264f,var(--bg) 55%,#070d1f);color:var(--ink);font:400 clamp(13px,1.8vh,16px)/1.4 Lato,system-ui,sans-serif;overflow:hidden;display:grid;grid-template-rows:auto 1fr auto;gap:10px;padding:max(10px,env(safe-area-inset-top)) max(14px,env(safe-area-inset-right)) max(8px,env(safe-area-inset-bottom)) max(14px,env(safe-area-inset-left))}
+header{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header a{color:var(--gold);text-decoration:none;font-weight:700}
+h1{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(22px,4vh,36px);margin:0;flex:1}
+.grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));grid-template-rows:repeat(4,minmax(0,1fr));gap:clamp(6px,1.2vh,12px);min-height:0}
+.c{position:relative;display:flex;flex-direction:column;justify-content:flex-end;border-radius:14px;overflow:hidden;text-decoration:none;color:var(--ink);border:1px solid rgba(217,164,65,.3);background:linear-gradient(160deg,#1d3a7a,#101d3f);padding:clamp(8px,1.4vh,14px);transition:transform .3s,border-color .3s}
+a.c:hover,a.c:focus-visible{transform:translateY(-3px);border-color:var(--gold);outline:none}
+.c small{color:var(--gold);letter-spacing:.16em;text-transform:uppercase;font-size:clamp(9px,1.2vh,11px)}
+.c b{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(15px,2.4vh,22px);line-height:1.05}
+.c span{color:var(--mute);font-size:clamp(10px,1.4vh,13px)}
+.c.wait{opacity:.45;border-style:dashed}
+.c .ic{font-style:normal;line-height:1;font-size:clamp(18px,3.2vh,30px);margin-bottom:auto;align-self:flex-end}
+footer{text-align:center;color:var(--mute);font-size:clamp(10px,1.4vh,12px)}
+@media (max-width:760px){body{padding-left:max(34px,env(safe-area-inset-left));padding-bottom:max(96px,env(safe-area-inset-bottom))}.grid{grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(7,minmax(0,1fr))}.c span{display:none}.c{padding:7px 8px;justify-content:flex-start;gap:2px}.c .ic{position:absolute;top:5px;right:6px;font-size:15px;margin:0}.c small{padding-right:18px}header{gap:4px 12px}header h1{order:-1;flex-basis:100%;text-align:center;font-size:clamp(22px,3.2vh,28px)}header a:last-child{margin-left:auto}.c b{font-size:clamp(13px,2vh,17px)}.c small{font-size:8.5px;letter-spacing:.1em}}
+@media (min-width:761px){body{padding-left:max(40px,env(safe-area-inset-left));padding-bottom:70px}}
+</style>
+</head>
+<body>
+<header><a href="./">← Back</a><h1>20 ways your site could look</h1><a href="c00.html">See the main site →</a></header>
+<main class="grid" id="g"></main>
+<footer>Each one is a different way to get around the same Team Justified content. Tap one to try it. · Website by Creative Dawn · Matthias Love</footer>
+<script>
+var D=[["01","Window of Hope","Each glowing pane opens a part","🪟"],["02","A New Chapter","Turn the pages, chapter by chapter","📖"],["03","Porch Lights","Light a lamp to open its part","🏮"],["04","Welcome Folder","The folder a man gets on move-in day","📁"],["05","A Day at the House","From first light to the porch light","🌅"],
+["06","Chairs at the Table","Pull up a chair","🪑"],["07","Porch Bell","Ring the bell to move on","🔔"],["08","The Road Home","Follow the road home","🛣️"],["09","House Handbook","Thumb tabs down the edge","📕"],["10","Kitchen Table","Every seat holds a part","🍽️"],
+["11","Two Front Doors","Two ways in","🚪"],["12","The Greeter","Keys welcomes you in","💬"],["13","Homecoming Magazine","Cover story and spreads","🗞️"],["14","Hope Wall","Cards on the wall","📌"],["15","Welcome Film","Every part is a chapter","🎬"],
+["16","House Week","Every day of the week","📅"],["17","Stepping Stones","Step stone to stone","🪨"],["18","House Photo Album","Polaroids on the table","📷"],["19","Bright Tile Board","Big friendly tiles","🟨"],["20","Scripture Slides","Simple and elegant, verse by verse","✝️"]];
+var g=document.getElementById("g");
+D.forEach(function(d){var a=document.createElement("a");a.className="c wait";a.href="c"+d[0]+".html";a.setAttribute("aria-disabled","true");
+a.innerHTML='<i class="ic" aria-hidden="true">'+d[3]+'</i><small>Example '+d[0]+'</small><b>'+d[1]+'</b><span class="t">Being built…</span>';
+a.addEventListener("click",function(e){if(a.classList.contains("wait"))e.preventDefault();});g.appendChild(a);
+fetch(a.href,{method:"HEAD",cache:"no-store"}).then(function(r){if(r.ok){a.classList.remove("wait");a.removeAttribute("aria-disabled");a.querySelector(".t").textContent=d[2];}}).catch(function(){});});
+</script>
+<script src="assets/cd-credit.js?v=2" defer></script>
+<script src="voice/gallery.js?v=1"></script>
+<script src="assets/fp-voice.js?v=1" defer></script>
+<script src="assets/fp-nav.js?v=4" defer></script>
+</body>
+</html>

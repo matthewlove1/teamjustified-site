@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Team Justified Ministries · Two Front Doors</title>
+<meta name="description" content="Team Justified Ministries: men's re-entry housing in Indianapolis. Housing, support, accountability and second chances. Your past does not have to define your future. (317) 966-5432.">
+<meta property="og:title" content="Team Justified Ministries · Two Front Doors">
+<meta property="og:image" content="assets/tj-header.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Lato:wght@400;700;900&display=swap">
+<style>
+:root{--bg:#0b1530;--night:#0b1530;--deep:#081026;--panel:#1d1826;--panel2:#101d3f;--ivory:#f7f0e3;--muted:#cbbfae;--gold:#e8a92c;--gold2:#ffd36b;--rose:#2f6fe0;--sky:#7fa7c9;
+  --navy:#0b1530;--electric:#e8a92c;--ice:#f7f0e3;--cyan:#ffd36b;--head:"Lato",sans-serif;
+  --r:16px;--fs:clamp(.8rem,.55rem + .55vw + .25vh,1rem)}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;overflow:hidden;background:var(--bg);color:var(--ivory)}
+body{font-family:"Inter","Lato",system-ui,"Segoe UI",sans-serif;font-size:var(--fs);line-height:1.45;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.serif{font-family:"Orbitron","Cormorant Garamond",Georgia,serif;font-weight:700;line-height:1.05;margin:0}
+.lbl{font-family:"Rajdhani","Lato",sans-serif;font-weight:700;letter-spacing:.16em;text-transform:uppercase;font-size:.72em;color:var(--gold2)}
+p{margin:0}
+a{color:var(--gold2)}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--gold2)!important;outline-offset:2px}
+.sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.4em;font-family:"Rajdhani","Lato",sans-serif;font-weight:700;letter-spacing:.04em;font-size:.92em;text-decoration:none;
+  padding:.62em 1.15em;border-radius:999px;border:2px solid var(--gold);background:var(--gold);color:#1a1208;cursor:pointer;transition:transform .2s,box-shadow .2s;white-space:nowrap}
+.btn:hover{transform:translateY(-1px);box-shadow:0 6px 22px rgba(232,169,44,.35)}
+.btn.ghost{background:transparent;color:var(--gold2)}
+.btn.rose{background:var(--rose);border-color:#5b8ff0;color:#fff}
+.ph{position:relative;overflow:hidden;border-radius:12px;min-height:0;
+  background:radial-gradient(90% 70% at 70% 20%,rgba(255,211,107,.5),transparent 60%),radial-gradient(80% 80% at 10% 100%,rgba(47,111,224,.6),transparent 60%),linear-gradient(150deg,#16264f,#1a1522)}
+.ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(8,16,38,.55));pointer-events:none}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;transition:opacity .4s}
+.ph img.x{opacity:0}
+.note{font-size:.74em;color:var(--muted);font-style:italic}
+.tag{display:inline-block;font-family:"Rajdhani","Lato",sans-serif;font-weight:700;font-size:.66em;letter-spacing:.12em;text-transform:uppercase;padding:.2em .6em;border-radius:999px;border:1px solid rgba(232,169,44,.5);color:var(--gold2)}
+.vlabel{font-family:"Rajdhani","Lato",sans-serif;font-weight:700;font-size:.68rem;letter-spacing:.08em;padding:.3em .8em;border-radius:999px;background:rgba(11,21,48,.85);border:1px solid rgba(232,169,44,.45);color:var(--gold2);white-space:nowrap}
+.credit{font-size:.68rem;color:var(--muted)}
+.credit a{color:var(--muted)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01s!important;animation-iteration-count:1!important;transition-duration:.01s!important}}
+
+/* ---- shared section internals (fp-*) : every one fits its box, no scrolling ---- */
+.fp-sec{height:100%;min-height:0;display:flex;flex-direction:column;gap:.7em}
+.fp-sec>header{display:grid;gap:.25em;flex:none}
+.fp-sec h2{font-size:clamp(1.45rem,1rem + 1.6vw + .6vh,2.5rem)}
+.fp-sec h2 em{color:var(--gold2)}
+.fp-lead{color:var(--muted);max-width:60ch}
+.fp-body{flex:1;min-height:0;display:grid;gap:.8em}
+.fp-tabs{display:flex;flex-wrap:wrap;gap:.35em}
+.fp-tabs button{border:1px solid rgba(232,169,44,.35);background:rgba(255,255,255,.03);border-radius:999px;padding:.36em .8em;font-size:.86em;color:var(--ivory);transition:background .2s,color .2s}
+.fp-tabs button[aria-selected=true]{background:var(--gold);color:#1a1208;border-color:var(--gold)}
+.fp-panel{min-height:0}
+.fp-panel[hidden]{display:none!important}
+.fp-panel.in{animation:fpIn .45s cubic-bezier(.2,.8,.2,1)}
+@keyframes fpIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.fp-two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:1em;min-height:0;height:100%}
+.fp-two>.ph{height:100%}
+.fp-list{display:grid;gap:.5em;margin:0;padding:0;list-style:none;align-content:start}
+.fp-list li{display:grid;grid-template-columns:auto 1fr;gap:.6em;align-items:start}
+.fp-ico{width:2em;height:2em;border-radius:50%;display:grid;place-items:center;background:rgba(232,169,44,.14);color:var(--gold2);font-size:.95em;flex:none}
+.fp-list b{display:block;color:var(--ivory)}
+.fp-list span{color:var(--muted);font-size:.92em}
+.fp-car{position:relative;min-height:0;height:100%}
+.fp-slide{position:absolute;inset:0;opacity:0;visibility:hidden;transition:opacity .5s,transform .5s;transform:translateX(14px)}
+.fp-slide.on{opacity:1;visibility:visible;transform:none}
+.fp-arrows{display:flex;gap:.4em;align-items:center}
+.fp-arrows button{width:2.3em;height:2.3em;border-radius:50%;border:1px solid rgba(232,169,44,.5);background:rgba(11,21,48,.7);color:var(--gold2);font-size:1em;display:grid;place-items:center}
+.fp-count{font-size:.8em;color:var(--muted);min-width:4ch;text-align:center}
+.fp-quote{font-family:"Orbitron","Cormorant Garamond",Georgia,serif;font-style:italic;font-size:clamp(1.1rem,.8rem + 1.2vw,1.7rem);line-height:1.2}
+.fp-form{display:grid;gap:.55em;min-height:0}
+.fp-form .row{display:grid;grid-template-columns:1fr 1fr;gap:.55em}
+.fp-form label{display:grid;gap:.2em;font-size:.8em;color:var(--muted)}
+.fp-form input,.fp-form textarea,.fp-form select{font:inherit;font-size:.98em;color:var(--ivory);background:rgba(255,255,255,.05);border:1px solid rgba(232,169,44,.3);border-radius:10px;padding:.5em .7em;width:100%;min-width:0}
+.fp-form textarea{resize:none;height:4.2em}
+.fp-form .kind{display:flex;gap:.4em;flex-wrap:wrap}
+.fp-form .kind label{display:flex;align-items:center;gap:.35em;border:1px solid rgba(232,169,44,.35);border-radius:999px;padding:.3em .8em;color:var(--ivory);cursor:pointer;font-size:.86em}
+.fp-form .kind input{width:auto;accent-color:var(--gold)}
+.fp-form .thanks{display:none;padding:.8em 1em;border-radius:12px;background:rgba(232,169,44,.12);border:1px solid rgba(232,169,44,.4)}
+.fp-form.sent .thanks{display:block}
+.fp-form.sent .fields{display:none}
+.fp-map{position:relative;border-radius:14px;overflow:hidden;background:#1b1724;min-height:0}
+.fp-map svg{position:absolute;inset:0;width:100%;height:100%}
+.fp-map .pin{position:absolute;left:58%;top:44%;transform:translate(-50%,-100%);display:grid;justify-items:center;gap:.2em;pointer-events:none}
+.fp-map .pin b{font-size:.72em;background:rgba(11,21,48,.9);border:1px solid var(--gold);padding:.2em .6em;border-radius:999px;white-space:nowrap}
+.fp-map .pin i{width:1.3em;height:1.3em;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:var(--gold);box-shadow:0 0 0 6px rgba(232,169,44,.25);animation:fpPin 2s ease-in-out infinite}
+@keyframes fpPin{50%{box-shadow:0 0 0 12px rgba(232,169,44,.08)}}
+.fp-faq{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:1em;min-height:0;height:100%}
+.fp-faq .qs{display:grid;gap:.35em;align-content:start}
+.fp-faq .qs button{text-align:left;border:1px solid rgba(232,169,44,.25);background:rgba(255,255,255,.03);border-radius:10px;padding:.45em .7em;font-size:.9em}
+.fp-faq .qs button[aria-selected=true]{border-color:var(--gold);background:rgba(232,169,44,.14);color:var(--gold2)}
+.fp-faq .a{border-radius:14px;padding:1em 1.1em;background:linear-gradient(160deg,rgba(232,169,44,.1),rgba(47,111,224,.12));border:1px solid rgba(232,169,44,.25);min-height:0}
+.fp-faq .a h3{font-size:1.35em;margin-bottom:.35em}
+.fp-tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(10.5em,1fr));gap:.6em;align-content:start}
+.fp-tool{display:grid;gap:.3em;align-content:start;text-align:left;border:1px solid rgba(232,169,44,.28);border-radius:14px;padding:.75em .85em;background:rgba(255,255,255,.035);text-decoration:none;color:var(--ivory);font-size:.92em}
+.fp-tool b{font-family:"Orbitron","Cormorant Garamond",Georgia,serif;font-size:1.2em}
+.fp-tool span{color:var(--muted);font-size:.88em}
+.fp-tool:hover{border-color:var(--gold);background:rgba(232,169,44,.08)}
+.fp-verse{font-family:"Orbitron","Cormorant Garamond",Georgia,serif;font-style:italic;font-size:1.05em;color:var(--ivory)}
+.fp-ct{display:grid;gap:.5em;align-content:start}
+.fp-ct a,.fp-ct div.it{display:grid;grid-template-columns:auto 1fr;gap:.7em;align-items:center;text-decoration:none;color:var(--ivory);padding:.5em .7em;border-radius:12px;border:1px solid rgba(232,169,44,.22);background:rgba(255,255,255,.03)}
+.fp-ct small{display:block;color:var(--muted);font-size:.78em}
+.fp-ba{position:relative;border-radius:14px;overflow:hidden;min-height:0;height:100%;user-select:none}
+.fp-ba .side{position:absolute;inset:0;display:grid;align-content:end;padding:1.1em;gap:.3em}
+.fp-ba .before{background:linear-gradient(160deg,#2a2833,#15131b)}
+.fp-ba .after{background:radial-gradient(90% 90% at 70% 20%,rgba(255,211,107,.55),transparent 60%),linear-gradient(160deg,#1d3a7a,#101d3f);clip-path:inset(0 0 0 var(--cut,50%))}
+.fp-ba .after{justify-items:end;text-align:right}
+.fp-ba .bar{position:absolute;top:0;bottom:0;left:var(--cut,50%);width:3px;background:var(--gold2);box-shadow:0 0 14px var(--gold);transform:translateX(-50%);pointer-events:none}
+.fp-ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.fp-ba .knob{position:absolute;top:50%;left:var(--cut,50%);transform:translate(-50%,-50%);width:2.4em;height:2.4em;border-radius:50%;background:var(--gold);color:#1a1208;display:grid;place-items:center;font-weight:900;pointer-events:none}
+</style>
+
+<style>
+/* ===== Example 11 · Two Doors ===== */
+body{display:grid;grid-template-rows:auto minmax(0,1fr) auto;height:100vh;height:100dvh;
+  background:radial-gradient(70% 60% at 75% 40%,rgba(232,169,44,.12),transparent 70%),radial-gradient(60% 70% at 0% 100%,rgba(47,111,224,.22),transparent 70%),var(--bg)}
+.top{display:flex;align-items:center;gap:.8em;padding:.55em clamp(.7em,2vw,1.4em);border-bottom:1px solid rgba(232,169,44,.16)}
+.mark{width:2.1em;height:2.1em;flex:none;border-radius:50% 50% 6px 6px;background:linear-gradient(180deg,#ffd36b,#b9832a);display:grid;place-items:center;color:#1a1208;font-weight:900;box-shadow:0 0 18px rgba(232,169,44,.35)}
+.brand{display:grid;line-height:1.05}
+.brand b{font-family:"Orbitron","Cormorant Garamond",Georgia,serif;font-size:1.32em}
+.brand small{font-size:.7em;color:var(--muted);letter-spacing:.12em;text-transform:uppercase}
+.top .sp{flex:1}
+.top .call{font-size:.82em;padding:.45em .9em}
+main{position:relative;min-height:0;overflow:hidden}
+/* ---------- the foyer: video + promise + two doors ---------- */
+.foyer{position:absolute;inset:0;display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:clamp(.8em,2vw,1.6em);padding:clamp(.6em,1.6vw,1.2em) clamp(.7em,2vw,1.4em);align-items:center;
+  transition:opacity .6s ease,transform .8s cubic-bezier(.6,.05,.25,1),filter .6s}
+.foyer .screen{height:100%;min-height:0;display:grid;align-items:center}
+.right{height:100%;min-height:0;display:grid;grid-template-rows:auto minmax(0,1fr);gap:.8em}
+.promise{display:grid;gap:.3em;text-align:center}
+.promise q{font-family:"Orbitron","Cormorant Garamond",Georgia,serif;font-style:italic;font-weight:600;font-size:clamp(1.15rem,.7rem + 1.3vw + .4vh,1.9rem);line-height:1.12;quotes:"“" "”"}
+.promise small{color:var(--gold2);font-size:.74em;letter-spacing:.14em;text-transform:uppercase}
+.doors{display:grid;grid-template-columns:1fr 1fr;gap:clamp(.6em,1.6vw,1.2em);min-height:0;height:100%}
+.door{position:relative;border:0;background:none;padding:0;display:grid;grid-template-rows:minmax(0,1fr) auto;gap:.45em;min-height:0;perspective:900px;text-align:center}
+.frame{position:relative;min-height:0;height:100%;width:min(100%,15em);justify-self:center;border-radius:50% 50% 6px 6px/26% 26% 6px 6px;
+  background:#2a1a12;padding:7% 7% 0;box-shadow:0 0 0 3px #6b4a22,0 0 0 6px rgba(232,169,44,.35),0 18px 40px rgba(0,0,0,.6);overflow:hidden}
+.glow{position:absolute;inset:7% 7% 0;border-radius:50% 50% 0 0/26% 26% 0 0;background:radial-gradient(80% 60% at 50% 60%,#fff6dc,#ffd36b 40%,#b06a2a 80%);overflow:hidden}
+.glow::after{content:"";position:absolute;left:50%;top:18%;width:14%;height:44%;transform:translateX(-50%);background:linear-gradient(#fff,#fff) center 30%/100% 18% no-repeat,linear-gradient(#fff,#fff) center/26% 100% no-repeat;opacity:.55;filter:blur(1px)}
+.transom{position:absolute;left:7%;right:7%;top:7%;height:24%;border-radius:50% 50% 0 0/100% 100% 0 0;z-index:3;
+  background:conic-gradient(from 270deg at 50% 100%,#2f6fe0 0 22deg,#e8a92c 0 44deg,#7fa7c9 0 66deg,#e8a92c 0 88deg,#2f6fe0 0 112deg,#e8a92c 0 136deg,#7fa7c9 0 158deg,#e8a92c 0 180deg);
+  box-shadow:inset 0 0 0 3px #6b4a22,inset 0 -3px 0 #6b4a22;opacity:.92}
+.transom::after{content:"";position:absolute;inset:0;border-radius:inherit;background:radial-gradient(60% 80% at 50% 100%,rgba(255,240,200,.55),transparent 70%);animation:glass 5s ease-in-out infinite}
+@keyframes glass{50%{opacity:.35}}
+.leaf{position:absolute;top:31%;bottom:0;width:43%;z-index:2;transition:transform 1.1s cubic-bezier(.5,.05,.2,1);
+  background:repeating-linear-gradient(90deg,rgba(0,0,0,.08) 0 2px,transparent 2px 9px),linear-gradient(90deg,#5a3418,#7a4a24 50%,#5a3418);box-shadow:inset 0 0 0 2px rgba(0,0,0,.35)}
+.leaf.l{left:7%;transform-origin:left center}
+.leaf.r{right:7%;transform-origin:right center}
+.leaf::before,.leaf::after{content:"";position:absolute;left:14%;right:14%;border:2px solid rgba(0,0,0,.28);border-radius:4px;box-shadow:inset 0 0 0 1px rgba(255,211,107,.12)}
+.leaf::before{top:7%;height:40%}.leaf::after{bottom:7%;height:36%}
+.leaf i{position:absolute;top:52%;width:.5em;height:1.5em;border-radius:3px;background:linear-gradient(#f6d58c,#a8742a);box-shadow:0 0 8px rgba(255,211,107,.6)}
+.leaf.l i{right:8%}.leaf.r i{left:8%}
+.door:hover .leaf.l,.door:focus-visible .leaf.l{transform:rotateY(-24deg)}
+.door:hover .leaf.r,.door:focus-visible .leaf.r{transform:rotateY(24deg)}
+.door.open .leaf.l{transform:rotateY(-100deg)}
+.door.open .leaf.r{transform:rotateY(100deg)}
+.door:focus-visible{outline:none!important}
+.door:focus-visible .frame{outline:3px solid var(--gold2);outline-offset:4px}
+.plaque{display:grid;gap:.1em;justify-self:center;padding:.4em 1em;border-radius:10px;background:linear-gradient(180deg,#101d3f,#0b1530);border:1px solid rgba(232,169,44,.45)}
+.plaque b{font-family:"Orbitron","Cormorant Garamond",Georgia,serif;font-size:clamp(1.05rem,.8rem + .8vw,1.45rem);color:var(--gold2)}
+.plaque span{font-size:.74em;color:var(--muted)}
+.flood{position:fixed;inset:0;z-index:50;pointer-events:none;opacity:0;background:radial-gradient(circle at var(--fx,50%) var(--fy,50%),#fff6dc 0,#ffd36b 18%,rgba(232,169,44,.0) 60%)}
+.flood.go{animation:flood 1.15s ease forwards}
+@keyframes flood{0%{opacity:0;transform:scale(.4)}45%{opacity:1;transform:scale(1.4)}100%{opacity:0;transform:scale(2.4)}}
+body.inroom .foyer{opacity:0;transform:scale(1.08);filter:blur(6px);pointer-events:none;visibility:hidden;transition:opacity .6s,transform .8s,filter .6s,visibility 0s .8s}
+/* ---------- the room: hallway signs + stage ---------- */
+.room{position:absolute;inset:0;display:grid;grid-template-columns:clamp(12em,19vw,16em) minmax(0,1fr);gap:clamp(.7em,1.6vw,1.3em);padding:clamp(.6em,1.4vw,1.1em) clamp(.7em,2vw,1.4em);
+  opacity:0;visibility:hidden;transform:scale(.96)}
+body.inroom .room{opacity:1;visibility:visible;transform:none;transition:opacity .7s .35s,transform .9s .35s cubic-bezier(.2,.8,.2,1)}
+.hall{display:flex;flex-direction:column;gap:.45em;min-height:0}
+.hall h2{font-size:clamp(1.25rem,.9rem + 1vw,1.8rem)}
+.hall .who{font-size:.8em;color:var(--muted)}
+.signs{display:grid;gap:.35em;align-content:start;margin-top:.3em}
+.sign{display:flex;align-items:center;gap:.55em;text-align:left;border:1px solid rgba(232,169,44,.28);border-radius:8px 999px 999px 8px;padding:.5em .8em;background:linear-gradient(90deg,rgba(232,169,44,.08),transparent);transition:background .25s,transform .25s}
+.sign::before{content:"➜";color:var(--gold);font-size:.85em;transition:transform .25s}
+.sign:hover{transform:translateX(3px)}
+.sign[aria-current=true]{background:linear-gradient(90deg,var(--gold),#b9832a);color:#1a1208;border-color:var(--gold)}
+.sign[aria-current=true]::before{color:#1a1208;transform:translateX(3px)}
+.hall .row{display:flex;gap:.4em;flex-wrap:wrap;margin-top:auto}
+.hall .row .btn{font-size:.78em;padding:.45em .8em}
+.rstage{position:relative;min-height:0;border-radius:18px;border:1px solid rgba(232,169,44,.22);background:linear-gradient(160deg,rgba(16,29,63,.85),rgba(11,21,48,.92));overflow:hidden}
+.rstage::before{content:"";position:absolute;inset:-20% auto -20% -40%;width:30%;background:linear-gradient(100deg,transparent,rgba(255,236,190,.16),transparent);transform:skewX(-12deg);pointer-events:none;z-index:3;opacity:0}
+.rstage.sweep::before{animation:sweep 1s ease}
+@keyframes sweep{0%{left:-40%;opacity:1}100%{left:120%;opacity:1}}
+.sec{position:absolute;inset:0;padding:clamp(.9em,2vw,1.6em);display:none}
+.sec.on{display:block;animation:secIn .6s cubic-bezier(.2,.8,.2,1)}
+@keyframes secIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.sec .fp-sec{height:100%}
+.why-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:1.2em;min-height:0}
+.why-grid .ph{min-height:0}
+.fp-mins{min-height:0;height:100%}
+.fp-mins .fp-panel{height:100%}
+.fp-min-txt,.fp-ab{display:grid;gap:.45em;align-content:center}
+.fp-min-txt h3,.fp-ab h3{font-size:clamp(1.3rem,1rem + 1vw,2rem)}
+.fp-ab .fp-panel{height:100%}
+.fp-tabwrap{display:grid;grid-template-rows:auto minmax(0,1fr);gap:.7em;min-height:0;height:100%}
+.fp-tabwrap>.fp-panel{height:100%;min-height:0}
+.fp-testi{display:grid;align-content:center}
+.fp-testi .fp-slide{display:grid;align-content:center;justify-items:start;padding:0 1em}
+.fp-carnav{position:absolute;right:0;bottom:0}
+.fp-gal .fp-slide{display:grid;grid-template-rows:minmax(0,1fr) auto;gap:.4em}
+.fp-gal figcaption{font-size:.82em;color:var(--muted);padding-right:9em}
+.dir{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:1.1em;min-height:0}
+.fp-dir{display:grid;gap:.6em;align-content:center}
+.fp-dir h3{font-size:clamp(1.3rem,1rem + 1vw,2rem)}
+.ctgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1.1em;min-height:0;align-items:start}
+.quote-grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:1.2em;min-height:0;align-items:center}
+.tools-grid{display:grid;grid-template-rows:auto auto;gap:.9em;align-content:start}
+.fp-vcard{border-radius:14px;padding:.9em 1em;background:linear-gradient(140deg,rgba(47,111,224,.28),rgba(232,169,44,.1));border:1px solid rgba(232,169,44,.3);display:grid;gap:.4em}
+.foot{display:flex;align-items:center;gap:.8em;padding:.45em clamp(.7em,2vw,1.4em);border-top:1px solid rgba(232,169,44,.16);font-size:.8em}
+.fp-sendoff{margin:0;flex:1;min-width:0;display:flex;align-items:baseline;gap:.5em;flex-wrap:wrap}
+.fp-sendoff .serif{font-size:1.25em;font-style:italic;color:var(--gold2)}
+.fp-sendoff small{color:var(--muted);font-size:.82em}
+.foot .vlabel{flex:none}
+/* ---------- phones / narrow ---------- */
+@media (max-width:760px){
+  .top{gap:.5em;padding:.45em .7em}.brand b{font-size:1.1em}.top .call{display:none}
+  .foyer{grid-template-columns:1fr;grid-template-rows:auto minmax(0,1fr);align-items:stretch;gap:.6em;padding:.55em .65em}
+  .foyer .screen{height:auto}
+  .right{grid-template-rows:auto minmax(0,1fr);gap:.5em}
+  .promise q{font-size:clamp(1.02rem,4.4vw,1.3rem)}
+  .plaque{padding:.3em .7em}.plaque span{display:none}
+  .room{grid-template-columns:1fr;grid-template-rows:auto minmax(0,1fr);gap:.5em;padding:.5em .6em}
+  .hall{gap:.3em}
+  .hall .hd{display:flex;align-items:center;gap:.5em}
+  .hall h2{font-size:1.15rem;flex:1}
+  .hall .who{display:none}
+  .signs{display:flex;flex-wrap:wrap;gap:.3em;margin:0}
+  .sign{border-radius:999px;padding:.32em .65em;font-size:.8em}.sign::before{display:none}
+  .hall .row{margin:0;position:absolute;top:.5em;right:.6em}
+  .hall .row .other{display:none}
+  .sec{padding:.8em .85em}
+  .fp-sec{gap:.45em}.fp-sec h2{font-size:1.35rem}.fp-lead{font-size:.88em}
+  .why-grid,.dir,.ctgrid,.quote-grid{grid-template-columns:1fr}
+  .why-grid{grid-template-rows:auto minmax(0,1fr)}.quote-grid{grid-template-rows:minmax(0,1fr) auto;align-items:stretch}
+  .fp-two{grid-template-columns:1fr;grid-template-rows:minmax(0,1fr) auto;gap:.6em}
+  .fp-tabs button{padding:.28em .6em;font-size:.78em}
+  .fp-faq{grid-template-columns:1fr;grid-template-rows:auto minmax(0,1fr);gap:.6em}
+  .fp-faq .qs{display:flex;flex-wrap:wrap;gap:.3em}.fp-faq .qs button{padding:.3em .6em;font-size:.78em}
+  .dir .fp-map{min-height:7em}
+  .ctgrid .fp-vcard{display:none}
+  .fp-ct a,.fp-ct div.it{padding:.4em .6em}
+  .fp-tools{grid-template-columns:1fr 1fr}
+  .fp-gal figcaption{padding-right:0;padding-bottom:2.6em}
+  .foot{flex-wrap:wrap;gap:.2em .6em;padding:.4em .7em}
+  .fp-sendoff .serif{font-size:1.05em}
+  .foot .credit{order:3}
+}
+@media (max-width:760px) and (max-height:760px){.fp-list{gap:.35em}.fp-list span{font-size:.84em}.fp-form textarea{height:3em}.fp-sendoff small{display:none}}
+@media (min-width:761px) and (max-height:680px){.fp-list{gap:.4em}.sign{padding:.4em .75em}.fp-form textarea{height:3em}}
+@media (prefers-reduced-motion:reduce){.leaf{transition:none}}
+/* Team Justified touches */
+.mark{overflow:hidden;background:#0b1530}.mark img{width:100%;height:100%;object-fit:cover;display:block}
+.ph.badge{background:radial-gradient(circle at 50% 45%,#16264f,#0b1530)}.ph.badge img{object-fit:contain!important;padding:8px}
+.fp-map .cityb{position:absolute;left:.7em;bottom:.7em;font-size:.72em;font-weight:900;background:rgba(11,21,48,.85);border:1px solid var(--gold);padding:.25em .7em;border-radius:999px}
+</style>
+</head>
+<body>
+
+<script>
+/* Team Justified shared helpers: tabs, carousels, before/after, forms, verse card, share, contact card */
+(function(){
+  var D=document;
+  window.FP={};
+  FP.tabs=function(root){ root=root||D;
+    root.querySelectorAll('[data-tabs]').forEach(function(t){ if(t.__fp) return; t.__fp=1;
+      var btns=[].slice.call(t.querySelectorAll('[role=tab]'));
+      btns.forEach(function(b,i){ b.addEventListener('click',function(){ sel(i); });
+        b.addEventListener('keydown',function(e){ var k=e.key, n=btns.length; if(k==='ArrowRight'||k==='ArrowDown'){e.preventDefault();sel((i+1)%n,1);} if(k==='ArrowLeft'||k==='ArrowUp'){e.preventDefault();sel((i-1+n)%n,1);} }); });
+      function sel(i,f){ btns.forEach(function(b,k){ var on=k===i; b.setAttribute('aria-selected',on); b.tabIndex=on?0:-1; var p=D.getElementById(b.getAttribute('aria-controls')); if(p){p.hidden=!on; if(on){p.classList.remove('in');void p.offsetWidth;p.classList.add('in');}} }); if(f) btns[i].focus(); }
+    });
+  };
+  FP.car=function(root){ root=root||D;
+    root.querySelectorAll('[data-car]').forEach(function(c){ if(c.__fp) return; c.__fp=1;
+      var sl=[].slice.call(c.querySelectorAll('.fp-slide')), i=0, cnt=c.querySelector('.fp-count');
+      function go(n){ i=(n+sl.length)%sl.length; sl.forEach(function(s,k){s.classList.toggle('on',k===i); s.setAttribute('aria-hidden',k!==i);}); if(cnt) cnt.textContent=(i+1)+' / '+sl.length; }
+      var p=c.querySelector('[data-prev]'), n=c.querySelector('[data-next]');
+      if(p) p.addEventListener('click',function(){go(i-1);}); if(n) n.addEventListener('click',function(){go(i+1);});
+      c.addEventListener('keydown',function(e){ if(e.key==='ArrowLeft') go(i-1); if(e.key==='ArrowRight') go(i+1); });
+      var sx=null; c.addEventListener('touchstart',function(e){sx=e.touches[0].clientX;},{passive:true});
+      c.addEventListener('touchend',function(e){ if(sx==null) return; var dx=e.changedTouches[0].clientX-sx; if(Math.abs(dx)>40) go(i+(dx<0?1:-1)); sx=null; });
+      c.fpGo=go; go(0);
+    });
+  };
+  FP.ba=function(root){ (root||D).querySelectorAll('.fp-ba input').forEach(function(r){ r.addEventListener('input',function(){ r.parentNode.style.setProperty('--cut',r.value+'%'); }); }); };
+  FP.forms=function(root){ (root||D).querySelectorAll('form.fp-form').forEach(function(f){ if(f.__fp) return; f.__fp=1;
+    f.addEventListener('submit',function(e){ e.preventDefault(); if(!f.reportValidity()) return; if(f.company_website&&f.company_website.value) return;
+      var k=f.kind?f.kind.value:'visit', L=[k==='prayer'?'Referral for Team Justified housing':'Applying for Team Justified housing'];
+      if(f.when) L.push('Housing needed: '+f.when.value); if(f.msg&&f.msg.value.trim()) L.push(f.msg.value.trim());
+      L.push('Name: '+f.name.value.trim()); L.push('Reach me at: '+f.reach.value.trim()); L.push('(from the Team Justified website)');
+      try{ location.href='sms:+13179665432?&body='+encodeURIComponent(L.join('\n')); }catch(_){}
+      f.classList.add('sent'); var t=f.querySelector('.thanks'); if(t){t.tabIndex=-1;t.focus();} });
+    var again=f.querySelector('[data-again]'); if(again) again.addEventListener('click',function(){ f.reset(); f.classList.remove('sent'); });
+  }); };
+  var VERSES=[["Therefore if any man be in Christ, he is a new creature: old things are passed away; behold, all things are become new.","2 Corinthians 5:17"],
+    ["Therefore being justified by faith, we have peace with God through our Lord Jesus Christ.","Romans 5:1"],
+    ["If the Son therefore shall make you free, ye shall be free indeed.","John 8:36"],
+    ["Come unto me, all ye that labour and are heavy laden, and I will give you rest.","Matthew 11:28"],
+    ["The LORD is nigh unto all them that call upon him, to all that call upon him in truth.","Psalm 145:18"]];
+  FP.verse=function(root){ (root||D).querySelectorAll('[data-verse]').forEach(function(v){ if(v.__fp) return; v.__fp=1; var i=new Date().getDate()%VERSES.length;
+    function draw(){ v.querySelector('.fp-verse').textContent='“'+VERSES[i][0]+'”'; v.querySelector('cite').textContent=VERSES[i][1]+' (KJV)'; }
+    var b=v.querySelector('[data-nextverse]'); if(b) b.addEventListener('click',function(e){e.preventDefault();i=(i+1)%VERSES.length;draw();}); draw(); }); };
+  FP.share=function(btn){ var d={title:'Team Justified Ministries',text:'Team Justified Ministries: men\'s re-entry housing in Indianapolis. Call or text (317) 966-5432.',url:location.href.split('?')[0]};
+    if(navigator.share){ navigator.share(d).catch(function(){}); return; }
+    try{ navigator.clipboard.writeText(d.url); }catch(e){}
+    var o=btn.querySelector('span'); if(o){ var t=o.textContent; o.textContent='Link copied — paste it to a friend'; setTimeout(function(){o.textContent=t;},2400); } };
+  FP.vcard=function(){ var v='BEGIN:VCARD\nVERSION:3.0\nFN:Team Justified Ministries\nORG:Team Justified Ministries\nTEL;TYPE=WORK,VOICE,TEXT:+13179665432\nADR;TYPE=WORK:;;;Indianapolis;IN;;USA\nNOTE:Men\'s re-entry housing in Indianapolis. Call or text.\nEND:VCARD';
+    var a=D.createElement('a'); a.href=URL.createObjectURL(new Blob([v],{type:'text/vcard'})); a.download='Team-Justified-Ministries.vcf'; D.body.appendChild(a); a.click(); setTimeout(function(){a.remove();},500); };
+  D.addEventListener('click',function(e){ var t=e.target.closest('[data-share]'); if(t){e.preventDefault();FP.share(t);} var c=e.target.closest('[data-vcard]'); if(c){e.preventDefault();FP.vcard();} });
+  FP.init=function(root){ FP.tabs(root); FP.car(root); FP.ba(root); FP.forms(root); FP.verse(root); };
+})();
+</script>
+<header class="top"><span class="mark" aria-hidden="true"><img src="assets/tj-mark.png" alt=""></span><span class="brand"><b>Team Justified!</b><small>Men's Re-Entry Housing · Indianapolis, IN</small></span><span class="sp"></span><a class="btn ghost call" href="tel:+13179665432">☎ (317) 966-5432</a></header>
+<main>
+<section class="foyer" aria-label="Welcome — choose a door">
+<div class="screen"><!-- ===== DSU LOCKED HEADER (approved by Matthew Oct 20) — Team Justified edition, Dec 11 2026 =====
+     Same block, ids and classes as the DSU original so the Vision Board can mix it; media, palette, captions and
+     motif particles changed for Team Justified. #dsu-hero keeps the video's shape (16:9), fills the WIDTH of its parent
+     box and never grows taller than its parent (max-height:100%). Own Music button (coming soon) + Full screen button. -->
+<style>
+#dsu-hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+#dsu-hero .shade{position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(11,21,48,.35) 0%,rgba(11,21,48,0) 22%,rgba(11,21,48,0) 46%,rgba(11,21,48,.62) 72%,rgba(11,21,48,.95) 100%)}
+#dsu-hero .dh-fx{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+#dsu-hero .ticks{position:absolute;top:14px;left:max(16px,env(safe-area-inset-left,0px));z-index:2;display:flex;gap:6px}
+#dsu-hero .ticks i{width:22px;height:4px;border-radius:2px;background:rgba(247,240,227,.25);transition:background .4s,box-shadow .4s}
+#dsu-hero .ticks i.on{background:var(--electric);box-shadow:0 0 10px var(--electric)}
+#dsu-hero .stage{position:absolute;left:0;right:0;bottom:0;z-index:1;display:grid;gap:8px;padding-block:0 14px;max-width:1200px;margin:0 auto}
+#dsu-hero .cap{min-height:4.6em;display:grid;align-content:end;gap:4px}
+#dsu-hero .cap>div{justify-self:start;max-width:min(470px,100%);padding:9px 14px 11px;border-radius:12px;gap:3px!important;
+  background:linear-gradient(135deg,rgba(11,21,48,.84),rgba(22,38,79,.72));border:1px solid rgba(232,169,44,.38);
+  box-shadow:0 10px 30px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.08);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+#dsu-hero .kick{font-family:var(--head);font-weight:700;font-size:clamp(.66rem,1vw,.78rem);letter-spacing:.2em;text-transform:uppercase;color:#ffd36b;text-shadow:0 1px 3px rgba(0,0,0,.9)}
+#dsu-hero .line{margin:0;font-family:"Orbitron","Cormorant Garamond",Georgia,serif;font-weight:700;font-size:clamp(1.3rem,2.8vw,2.2rem);line-height:1.05;max-width:24ch;text-wrap:balance;text-shadow:0 2px 18px rgba(0,0,0,.65)}
+#dsu-hero .line em{font-style:italic;color:#ffd36b;text-shadow:0 0 14px rgba(232,169,44,.5),0 2px 4px rgba(0,0,0,.9)}
+#dsu-hero .small{margin:0;font-size:clamp(.78rem,1.1vw,.9rem);color:var(--ice);max-width:48ch;text-shadow:0 1px 10px rgba(0,0,0,.7)}
+#dsu-hero .w{display:inline-block;opacity:0}
+#dsu-hero .in-rise .w{animation:dhrise .7s cubic-bezier(.2,.8,.2,1) forwards;animation-delay:calc(var(--i)*70ms)}
+@keyframes dhrise{from{opacity:0;transform:translateY(.6em);filter:blur(6px)}to{opacity:1;transform:none;filter:none}}
+#dsu-hero .in-pop .w{animation:dhpop .55s cubic-bezier(.3,1.6,.5,1) forwards;animation-delay:calc(var(--i)*80ms)}
+@keyframes dhpop{0%{opacity:0;transform:scale(.2) translateY(.4em)}100%{opacity:1;transform:none}}
+#dsu-hero .in-float .w{animation:dhfloat 1.1s ease-out forwards;animation-delay:calc(var(--i)*110ms)}
+@keyframes dhfloat{from{opacity:0;transform:translateY(1em)}to{opacity:1;transform:none}}
+#dsu-hero .in-wipe .line,#dsu-hero .in-wipe .kick,#dsu-hero .in-wipe .small{clip-path:inset(0 100% 0 0);animation:dhwipe 1s cubic-bezier(.6,.05,.25,1) forwards}
+#dsu-hero .in-wipe .w{opacity:1}
+#dsu-hero .in-wipe .small{animation-delay:.5s}
+@keyframes dhwipe{to{clip-path:inset(0 0 0 0)}}
+#dsu-hero .out{animation:dhout .35s ease forwards}
+@keyframes dhout{to{opacity:0;transform:translateY(-.3em);filter:blur(4px)}}
+#dsu-hero .line em.glint{text-shadow:none;background:linear-gradient(100deg,#ffd36b 0%,#ffd36b 40%,#fff8e6 50%,#ffd36b 60%,#ffd36b 100%);background-size:300% 100%;background-position:100% 0;
+  -webkit-background-clip:text;background-clip:text;color:transparent;animation:dhglint 2.4s ease-in-out .8s infinite}
+@keyframes dhglint{0%,40%{background-position:100% 0}80%,100%{background-position:0 0}}
+#dsu-hero .badges{display:flex;flex-wrap:wrap;gap:5px}
+#dsu-hero .badge{font-family:var(--head);font-weight:700;font-size:.76rem;letter-spacing:.04em;padding:3px 9px;border-radius:999px;border:1px solid rgba(232,169,44,.55);background:rgba(11,21,48,.62);color:var(--ice);opacity:0;animation:dhpop .5s cubic-bezier(.3,1.6,.5,1) forwards;animation-delay:calc(var(--i)*140ms + .3s)}
+#dsu-hero .badge b{color:var(--gold)}
+#dsu-hero .ctas{display:flex;flex-wrap:wrap;gap:10px}
+#dsu-hero .btn{font-family:var(--head);font-weight:700;font-size:.9rem;letter-spacing:.05em;text-decoration:none;padding:8px 18px;border-radius:999px;border:2px solid var(--electric)}
+#dsu-hero .btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+#dsu-hero .btn-quote{background:var(--electric);color:var(--navy);box-shadow:0 0 22px rgba(232,169,44,.5)}
+#dsu-hero .btn-svc{color:#ffd36b;background:rgba(11,21,48,.85)}
+#dsu-hero .btn-quote.beat{animation:dhbeat 1.2s ease-in-out 2}
+@keyframes dhbeat{50%{transform:scale(1.07);box-shadow:0 0 36px rgba(255,211,107,.9)}}
+#dsu-hero{position:relative;overflow:hidden;isolation:isolate;aspect-ratio:16/9;width:100%;max-width:100%;max-height:100%;margin:0 auto;border-radius:14px;
+  background:radial-gradient(120% 90% at 70% 18%,rgba(255,211,107,.45),rgba(255,211,107,0) 55%),radial-gradient(90% 80% at 15% 100%,rgba(47,111,224,.55),rgba(47,111,224,0) 60%),linear-gradient(160deg,#101d3f,#0b1530 70%);
+  --navy:#0b1530;--electric:#e8a92c;--cyan:#ffd36b;--ice:#f7f0e3;--gold:#e8a92c;--head:"Lato","Source Sans 3",system-ui,sans-serif;--logo:"Cormorant Garamond",Georgia,serif;
+  font-family:"Inter","Lato",system-ui,"Segoe UI",sans-serif;color:var(--ice);font-size:16px;line-height:1.5;container-type:inline-size;text-align:left}
+#dsu-hero *{box-sizing:border-box}
+#dsu-hero .ticks{left:14px}
+#dsu-hero .stage{padding-left:14px;padding-right:14px}
+#dsu-hero .dh-tools{position:absolute;top:10px;right:10px;z-index:3;display:flex;gap:6px}
+#dsu-hero .dh-tools button{font:700 .76rem var(--head);letter-spacing:.05em;background:rgba(11,21,48,.85);color:var(--ice);border:1px solid rgba(232,169,44,.55);border-radius:999px;padding:6px 12px;cursor:pointer}
+#dsu-hero .dh-tools button:focus-visible{outline:2px solid var(--electric);outline-offset:2px}
+#dsu-hero.dh-full{position:fixed;inset:0;z-index:99999;width:100vw;height:100vh;max-height:none;aspect-ratio:auto;border-radius:0;background:#000}
+#dsu-hero.dh-full video{object-fit:contain}
+@media (orientation:portrait){#dsu-hero.dh-full:not(.dh-locked){inset:auto;width:100vh;height:100vw;top:50%;left:50%;transform:translate(-50%,-50%) rotate(90deg);transform-origin:center}}
+#dsu-hero .dh-turn{display:none}
+@media (orientation:portrait){#dsu-hero.dh-full .dh-turn{display:flex;position:absolute;inset:0;z-index:4;align-items:center;justify-content:center;background:rgba(0,0,0,.55);color:#fff;font:700 1.1rem var(--head);letter-spacing:.06em;pointer-events:none;animation:dhturn 2.6s ease forwards}}
+@keyframes dhturn{0%,70%{opacity:1}100%{opacity:0}}
+@container (max-width:520px){#dsu-hero .small,#dsu-hero .badges,#dsu-hero .ctas .btn-svc{display:none}#dsu-hero .dh-tools button{padding:4px 9px;font-size:.68rem}#dsu-hero .cap{min-height:3.4em}#dsu-hero .btn{padding:6px 14px;font-size:.82rem}}
+@container (max-width:300px){#dsu-hero .stage,#dsu-hero .ticks{display:none}}
+</style>
+
+<section id="dsu-hero" aria-label="Team Justified welcome film">
+  <video id="dh-v" autoplay muted loop playsinline preload="auto" poster="assets/tj-hero-poster.jpg"><source src="assets/tj-hero.mp4" type="video/mp4"></video>
+  <div class="shade" aria-hidden="true"></div>
+  <canvas class="dh-fx" id="dh-fx" aria-hidden="true"></canvas>
+  <div class="ticks" id="dh-ticks" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="dh-turn" aria-hidden="true">📱↻ Turn your phone sideways</div>
+  <div class="dh-tools"><button id="dh-sound" type="button" aria-pressed="false" title="A Team Justified song is on the way">🎵 Music (coming soon)</button><button id="dh-fs" type="button" aria-pressed="false">⛶ Full screen</button></div>
+  <div class="stage">
+    <div class="cap" id="dh-cap" aria-live="polite"></div>
+    <div class="ctas">
+      <a class="btn btn-quote" id="dh-quote" href="#quote">Apply to live here</a>
+      <a class="btn btn-svc" href="#services">What we offer</a>
+    </div>
+  </div>
+</section>
+
+<script>
+(function(){
+  /* ---------- 7 caption scenes timed to the 28 s welcome video ---------- */
+  var SCENES=[
+    {t:0, kick:"Team Justified Ministries", line:"Your past does not have to <em>define your future.</em>", small:"Men's re-entry housing in Indianapolis, Indiana.", fx:"motes", style:"in-rise"},
+    {t:4, kick:"Just-if-I'd never sinned", line:"Team <em class='glint'>Justified!</em>", small:"Redeemed · Restored · Renewed · Empowered", fx:"gold", style:"in-pop"},
+    {t:8, kick:"2 Corinthians 5:17", line:"Old things are passed away; <em>all things are become new.</em>", small:"Therefore if any man be in Christ, he is a new creature.", fx:"glow", style:"in-wipe"},
+    {t:12, kick:"A place to rebuild", line:"A place to rebuild. <em>A future to believe in.</em>", small:"Safe, clean, structured housing for men coming home.", fx:"candle", style:"in-float"},
+    {t:16, kick:"What we stand on", line:"Faith, not fear. <em>Hope, not judgment.</em>", small:"A door, not a dead end.", fx:"rise", style:"in-rise"},
+    {t:20, kick:"Housing · Support · Accountability", line:"Second chances, <em>lived out.</em>", small:"", badges:["🏠 Men's re-entry housing","🙏 Faith-based mentoring","📞 (317) 966-5432"], fx:"glow", style:"in-pop"},
+    {t:24, kick:"Together, we can rebuild lives", line:"Come home to <em class='glint'>Team Justified.</em>", small:"Call or text (317) 966-5432.", fx:"burst", style:"in-wipe"}
+  ];
+  var v=document.getElementById('dh-v'), cap=document.getElementById('dh-cap'), ticks=[].slice.call(document.querySelectorAll('#dh-ticks i')), qb=document.getElementById('dh-quote');
+  var cur=-1, mood="motes", reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches, t0=Date.now();
+  function words(html){
+    var d=document.createElement('div'); d.innerHTML=html; var i=0;
+    (function walk(n){[].slice.call(n.childNodes).forEach(function(c){
+      if(c.nodeType===3){var f=document.createDocumentFragment();c.textContent.split(/(\s+)/).forEach(function(p){
+        if(!p) return; if(/^\s+$/.test(p)){f.appendChild(document.createTextNode(p));return;}
+        var s=document.createElement('span');s.className='w';s.style.setProperty('--i',i++);s.textContent=p;f.appendChild(s);});c.parentNode.replaceChild(f,c);}
+      else walk(c);});})(d);
+    return d.innerHTML;
+  }
+  function show(i){
+    var s=SCENES[i]; cur=i; mood=s.fx;
+    ticks.forEach(function(t,k){t.classList.toggle('on',k<=i);});
+    var html='<div class="'+s.style+'" style="display:grid;gap:6px">'+
+      '<div class="kick">'+words(s.kick)+'</div>'+
+      '<p class="line">'+words(s.line)+'</p>'+
+      (s.small?'<p class="small">'+words(s.small)+'</p>':'')+
+      (s.badges?'<div class="badges">'+s.badges.map(function(b,k){return '<span class="badge" style="--i:'+k+'">'+b+'</span>';}).join('')+'</div>':'')+
+      '</div>';
+    var old=cap.firstElementChild;
+    if(old&&!reduce){old.classList.add('out');setTimeout(function(){cap.innerHTML=html;},300);} else cap.innerHTML=html;
+    kickFx(s.fx);
+    if(s.fx==='burst'){qb.classList.remove('beat');void qb.offsetWidth;qb.classList.add('beat');}
+  }
+  /* the film drives the captions; if it can't play (offline preview) a 28 s clock does */
+  function now(){ return (v.readyState>1&&!v.paused)?(v.currentTime||0):((Date.now()-t0)/1000)%28; }
+  function sceneAt(t){var k=0;for(var i=0;i<SCENES.length;i++) if(t>=SCENES[i].t) k=i; return k;}
+  function tick(){var k=sceneAt(now()); if(k!==cur) show(k); requestAnimationFrame(tick);}
+
+  /* ---------- music: the new song is coming; for now the button just says so ---------- */
+  var b=document.getElementById('dh-sound');
+  b.addEventListener('click',function(){ b.textContent='♪ New song on the way'; setTimeout(function(){b.textContent='♪ Music (coming soon)';},2200); });
+
+  /* ---------- light motes, small glowing crosses, chain links, candle sparks ---------- */
+  var c=document.getElementById('dh-fx'), x=c.getContext&&c.getContext('2d'), hero=document.getElementById('dsu-hero');
+  var W=0,H=0,dpr=Math.min(window.devicePixelRatio||1,2), motes=[], sparks=[];
+  var MOODS={ motes:{n:26,sp:.25,cross:0,link:0,spark:.08}, glow:{n:34,sp:.32,cross:.004,link:0,spark:.14}, candle:{n:20,sp:.2,cross:0,link:0,spark:.3},
+    rise:{n:40,sp:.45,cross:.006,link:0,spark:.12}, links:{n:18,sp:.18,cross:0,link:.02,spark:.05}, gold:{n:30,sp:.3,cross:.01,link:0,spark:.3}, burst:{n:44,sp:.4,cross:.012,link:.01,spark:.25} };
+  function size(){W=hero.offsetWidth;H=hero.offsetHeight;c.width=W*dpr;c.height=H*dpr;x.setTransform(dpr,0,0,dpr,0,0);}
+  function mk(start,kind){return{k:kind||'m',x:Math.random()*W,y:start?Math.random()*H:H+10+Math.random()*30,r:kind==='f'?8+Math.random()*6:1+Math.random()*2.6,
+    sp:MOODS[mood].sp*(.5+Math.random()),ph:Math.random()*6.28,o:.35+Math.random()*.5,rot:Math.random()*6.28};}
+  function spark(px,py,big){sparks.push({x:px,y:py,vx:(Math.random()-.5)*(big?3:.8),vy:-Math.random()*(big?2.6:1)-.2,life:1,s:big?2.6:1.6});}
+  function kickFx(fx){ if(!x||reduce) return;
+    if(fx==='burst'){for(var j=0;j<46;j++)spark(W*.5+(Math.random()-.5)*W*.5,H*.55,true);}
+    if(fx==='gold'){for(var g=0;g<20;g++)motes.push(mk(false));}
+    if(fx==='links'){for(var d=0;d<3;d++)motes.push(mk(false,'f'));}
+  }
+  function drawMote(m,t){var tw=.6+.4*Math.sin(t*2+m.ph), mx=m.x+Math.sin(t*.6+m.ph)*8;
+    var g=x.createRadialGradient(mx,m.y,0,mx,m.y,m.r*5);g.addColorStop(0,'rgba(255,236,190,'+(m.o*tw)+')');g.addColorStop(1,'rgba(255,211,107,0)');
+    x.fillStyle=g;x.beginPath();x.arc(mx,m.y,m.r*5,0,6.283);x.fill();}
+  function drawCross(m,t){var mx=m.x+Math.sin(t*.5+m.ph)*6,s=5+m.r*1.5;x.save();x.translate(mx,m.y);x.globalAlpha=m.o*.8;x.shadowColor='rgba(255,211,107,1)';x.shadowBlur=10;
+    x.fillStyle='rgba(255,240,205,1)';x.fillRect(-s*.14,-s,s*.28,s*2);x.fillRect(-s*.6,-s*.45,s*1.2,s*.28);x.restore();}
+  function drawLink(m,t){var mx=m.x+Math.sin(t*.8+m.ph)*22;x.save();x.translate(mx,m.y);x.rotate(Math.sin(t+m.ph)*.6);x.globalAlpha=m.o*.6;
+    x.strokeStyle='rgba(255,211,107,1)';x.lineWidth=2;x.beginPath();x.ellipse(0,0,m.r*.45,m.r*.95,0,0,6.283);x.stroke();x.restore();}
+  function frame(ts){
+    var t=ts/1000, m=MOODS[mood]; x.clearRect(0,0,W,H);
+    while(motes.length<m.n) motes.push(mk(false));
+    if(Math.random()<m.cross) motes.push(mk(false,'c'));
+    if(Math.random()<m.link) motes.push(mk(false,'f'));
+    for(var i=motes.length-1;i>=0;i--){var o=motes[i]; o.y-=o.k==='f'?o.sp*.5:o.sp;
+      if(o.y<-30||(motes.length>m.n+40&&o.k==='m'&&o.y>H)){motes.splice(i,1);continue;}
+      if(o.k==='c')drawCross(o,t); else if(o.k==='f')drawLink(o,t); else drawMote(o,t);}
+    if(Math.random()<m.spark) spark(Math.random()*W,H*(.6+Math.random()*.35),false);
+    for(var s=sparks.length-1;s>=0;s--){var p=sparks[s];p.x+=p.vx;p.y+=p.vy;p.life-=.016;if(p.life<=0){sparks.splice(s,1);continue;}
+      x.globalAlpha=Math.max(0,p.life);x.fillStyle='rgba(255,214,140,1)';x.shadowColor='rgba(255,190,90,1)';x.shadowBlur=6;x.beginPath();x.arc(p.x,p.y,p.s*p.life,0,6.283);x.fill();x.shadowBlur=0;x.globalAlpha=1;}
+    requestAnimationFrame(frame);
+  }
+  /* light follows your finger: a few warm sparks rise where you touch */
+  function poke(e){ var r=hero.getBoundingClientRect(), pt=e.touches?e.touches[0]:e; if(Math.random()<.35) spark(pt.clientX-r.left,pt.clientY-r.top,true); }
+  if(x&&!reduce){
+    size(); for(var i=0;i<MOODS.motes.n;i++) motes.push(mk(true));
+    window.addEventListener('resize',size); if(window.ResizeObserver) new ResizeObserver(size).observe(hero);
+    hero.addEventListener('mousemove',poke); hero.addEventListener('touchstart',poke,{passive:true});
+    requestAnimationFrame(frame);
+  }
+  show(0); requestAnimationFrame(tick);
+})();
+
+(function(){
+  var h=document.getElementById('dsu-hero'), b=document.getElementById('dh-fs');
+  function set(on){h.classList.toggle('dh-full',on);b.textContent=on?'✕ Close':'⛶ Full screen';b.setAttribute('aria-pressed',String(on));setTimeout(function(){window.dispatchEvent(new Event('resize'));},60);}
+  b.addEventListener('click',function(){
+    var on=!h.classList.contains('dh-full'); set(on);
+    try{
+      if(on&&h.requestFullscreen){ h.requestFullscreen().then(function(){
+          var portrait=window.matchMedia('(orientation:portrait)').matches;
+          var fallback=function(){ if(portrait&&document.fullscreenElement){ try{document.exitFullscreen();}catch(e){} } };
+          if(screen.orientation&&screen.orientation.lock){ screen.orientation.lock('landscape').then(function(){h.classList.add('dh-locked');}).catch(fallback); } else fallback();
+        }).catch(function(){}); }
+      else if(!on){ if(screen.orientation&&screen.orientation.unlock){try{screen.orientation.unlock();}catch(e){}} h.classList.remove('dh-locked'); if(document.fullscreenElement) document.exitFullscreen(); }
+    }catch(e){}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&h.classList.contains('dh-full'))set(false);});
+  document.addEventListener('fullscreenchange',function(){if(!document.fullscreenElement&&h.classList.contains('dh-full')&&!window.matchMedia('(orientation:portrait)').matches)set(false);});
+})();
+</script>
+<!-- ===== END DSU LOCKED HEADER ===== --></div>
+<div class="right"><div class="promise"><q>Your past does not have to define your future.</q><small>— Team Justified Ministries</small></div><div class="doors"><button type="button" class="door" data-door="new" aria-label="I'm coming home — Show me how it works"><span class="frame" aria-hidden="true"><span class="glow"></span><span class="transom"></span><span class="leaf l"><i></i></span><span class="leaf r"><i></i></span></span><span class="plaque"><b>I'm coming home</b><span>Show me how it works</span></span></button><button type="button" class="door" data-door="family" aria-label="I'm here to help — Families, referrers and volunteers"><span class="frame" aria-hidden="true"><span class="glow"></span><span class="transom"></span><span class="leaf l"><i></i></span><span class="leaf r"><i></i></span></span><span class="plaque"><b>I'm here to help</b><span>Families, referrers &amp; volunteers</span></span></button></div></div>
+</section>
+<section class="room" aria-label="Inside Team Justified" aria-hidden="true"><nav class="hall" aria-label="Rooms"><div class="hd"><h2 id="c11-room">Welcome</h2></div><p class="who" id="c11-who"></p><div class="signs" id="c11-signs"></div><div class="row"><button type="button" class="btn ghost" id="c11-back">↩ The doors</button><button type="button" class="btn ghost other" id="c11-other">Other door</button></div></nav><div class="rstage" id="c11-stage"><section class="sec" data-k="why" aria-label="Coming home"><div class="fp-sec"><header><span class="lbl">Who we serve</span><h2>Coming home, <em>step by step.</em></h2><p class="fp-lead">Men returning to the community after incarceration and justice-impacted men. Men with registered sex-offender status are welcome, subject to applicable laws, restrictions and screening.</p></header><div class="fp-body why-grid"><ul class="fp-list"><li><span class="fp-ico" aria-hidden="true">📞</span><div><b>Reach out</b><span>Call or text (317) 966-5432, from inside, through family, or through a case manager.</span></div></li><li><span class="fp-ico" aria-hidden="true">🔑</span><div><b>Move in</b><span>Safe, clean, structured housing. A real address and a real bed.</span></div></li><li><span class="fp-ico" aria-hidden="true">📖</span><div><b>Grow</b><span>Faith-based mentoring and accountability. Faith, not fear. Hope, not judgment.</span></div></li><li><span class="fp-ico" aria-hidden="true">🌅</span><div><b>Rebuild</b><span>Work, family, faith and a future. Second chances, lived out.</span></div></li></ul><div class="ph" ><img src="assets/pics/who2.webp" alt="Sample picture: a man walking out through an open gate toward sunrise" loading="lazy" onerror="this.classList.add('x')"></div></div></div></section>
+<section class="sec" data-k="faq" aria-label="Good questions"><div class="fp-sec"><header><span class="lbl">Good questions</span><h2>Before you <em>call</em></h2></header><div class="fp-body"><div class="fp-faq" data-tabs><div class="qs" role="tablist" aria-orientation="vertical"><button type="button" role="tab" id="c11f-t-0" aria-controls="c11f-0" aria-selected="true" tabindex="0">Who can live here?</button><button type="button" role="tab" id="c11f-t-1" aria-controls="c11f-1" aria-selected="false" tabindex="-1">I'm on the sex-offender registry. Can I apply?</button><button type="button" role="tab" id="c11f-t-2" aria-controls="c11f-2" aria-selected="false" tabindex="-1">How do I apply?</button><button type="button" role="tab" id="c11f-t-3" aria-controls="c11f-3" aria-selected="false" tabindex="-1">What does it cost?</button><button type="button" role="tab" id="c11f-t-4" aria-controls="c11f-4" aria-selected="false" tabindex="-1">Is this a faith-based program?</button><button type="button" role="tab" id="c11f-t-5" aria-controls="c11f-5" aria-selected="false" tabindex="-1">What are the house rules?</button><button type="button" role="tab" id="c11f-t-6" aria-controls="c11f-6" aria-selected="false" tabindex="-1">Can my family call for me?</button><button type="button" role="tab" id="c11f-t-7" aria-controls="c11f-7" aria-selected="false" tabindex="-1">Where are the houses?</button><button type="button" role="tab" id="c11f-t-8" aria-controls="c11f-8" aria-selected="false" tabindex="-1">How can I help?</button></div><div class="a"><div class="fp-panel" role="tabpanel" id="c11f-0" aria-labelledby="c11f-t-0"><h3>Who can live here?</h3><p>Men returning to the community after incarceration and justice-impacted men. Each man is screened first (David to confirm the steps).</p></div><div class="fp-panel" role="tabpanel" id="c11f-1" aria-labelledby="c11f-t-1" hidden><h3>I'm on the sex-offender registry. Can I apply?</h3><p>Yes, you're welcome to apply, subject to applicable laws, restrictions and screening. Some houses can't take every man because of state rules about where registrants may live. Call and ask.</p></div><div class="fp-panel" role="tabpanel" id="c11f-2" aria-labelledby="c11f-t-2" hidden><h3>How do I apply?</h3><p>Call or text (317) 966-5432, or tap Apply to live here. Family members and case managers can reach out for a man still inside.</p></div><div class="fp-panel" role="tabpanel" id="c11f-3" aria-labelledby="c11f-t-3" hidden><h3>What does it cost?</h3><p>Ask when you call. David to confirm rent and what's included.</p></div><div class="fp-panel" role="tabpanel" id="c11f-4" aria-labelledby="c11f-t-4" hidden><h3>Is this a faith-based program?</h3><p>Yes. Team Justified is a men's ministry built on faith-based mentoring and accountability. Faith, not fear. Hope, not judgment.</p></div><div class="fp-panel" role="tabpanel" id="c11f-5" aria-labelledby="c11f-t-5" hidden><h3>What are the house rules?</h3><p>Structured housing with clear expectations, built to help men stay on track. David to confirm the house rules.</p></div><div class="fp-panel" role="tabpanel" id="c11f-6" aria-labelledby="c11f-t-6" hidden><h3>Can my family call for me?</h3><p>Yes. Family, friends, chaplains and case managers can call or text (317) 966-5432 on a man's behalf.</p></div><div class="fp-panel" role="tabpanel" id="c11f-7" aria-labelledby="c11f-t-7" hidden><h3>Where are the houses?</h3><p>In Indianapolis, Indiana. Exact addresses are shared once a man is accepted, to protect the men who live there.</p></div><div class="fp-panel" role="tabpanel" id="c11f-8" aria-labelledby="c11f-t-8" hidden><h3>How can I help?</h3><p>Pray, give, mentor, or refer a man coming home. Tap Help, or call (317) 966-5432.</p></div></div></div></div></div></section>
+<section class="sec" data-k="services" aria-label="What we offer"><div class="fp-sec"><header><span class="lbl">What we offer</span><h2>Housing · Support · <em>Accountability</em></h2><p class="note">Sample wording from the Team Justified flyer. David to confirm details.</p></header><div class="fp-body" data-tabs style="grid-template-rows:auto minmax(0,1fr)"><div class="fp-tabs" role="tablist"><button type="button" role="tab" id="c11m-t-live" aria-controls="c11m-live" aria-selected="true" tabindex="0">A place to live</button><button type="button" role="tab" id="c11m-t-help" aria-controls="c11m-help" aria-selected="false" tabindex="-1">Resources and help</button><button type="button" role="tab" id="c11m-t-mentor" aria-controls="c11m-mentor" aria-selected="false" tabindex="-1">Faith-based mentoring</button><button type="button" role="tab" id="c11m-t-account" aria-controls="c11m-account" aria-selected="false" tabindex="-1">Accountability</button><button type="button" role="tab" id="c11m-t-second" aria-controls="c11m-second" aria-selected="false" tabindex="-1">Second chances</button></div><div class="fp-mins"><div class="fp-panel" role="tabpanel" id="c11m-live" aria-labelledby="c11m-t-live"><div class="fp-two"><div class="ph" ><img src="assets/pics/off1.webp" alt="Sample picture: a clean, simple bedroom ready for a man coming home" loading="lazy" onerror="this.classList.add('x')"></div><div class="fp-min-txt"><span class="lbl">What we offer</span><h3>A place to live</h3><p>Safe, clean and structured men's re-entry housing in Indianapolis. A real address, a real bed, and clear house rules.</p><p class="fp-min-cta"><a class="btn ghost" href="#quote">Apply to live here</a></p></div></div></div><div class="fp-panel" role="tabpanel" id="c11m-help" aria-labelledby="c11m-t-help" hidden><div class="fp-two"><div class="ph" ><img src="assets/pics/off2.webp" alt="Sample picture: a mentor helping a man fill out a job application" loading="lazy" onerror="this.classList.add('x')"></div><div class="fp-min-txt"><span class="lbl">What we offer</span><h3>Resources and help</h3><p>Help getting the basics in place after release: connections to jobs and services, help with next steps, and people who answer the phone.</p><p class="fp-min-cta"><a class="btn ghost" href="#quote">Apply to live here</a></p></div></div></div><div class="fp-panel" role="tabpanel" id="c11m-mentor" aria-labelledby="c11m-t-mentor" hidden><div class="fp-two"><div class="ph" ><img src="assets/pics/off3.webp" alt="Sample picture: men praying together on a porch" loading="lazy" onerror="this.classList.add('x')"></div><div class="fp-min-txt"><span class="lbl">What we offer</span><h3>Faith-based mentoring</h3><p>Men who walk with you, pray with you and hold you to your word. Faith, not fear.</p><p class="fp-min-cta"><a class="btn ghost" href="#quote">Apply to live here</a></p></div></div></div><div class="fp-panel" role="tabpanel" id="c11m-account" aria-labelledby="c11m-t-account" hidden><div class="fp-two"><div class="ph" ><img src="assets/pics/who4.webp" alt="Sample picture: men studying the Bible around a kitchen table" loading="lazy" onerror="this.classList.add('x')"></div><div class="fp-min-txt"><span class="lbl">What we offer</span><h3>Accountability</h3><p>Structured housing with clear expectations, built to help men stay on track.</p><p class="fp-min-cta"><a class="btn ghost" href="#quote">Apply to live here</a></p></div></div></div><div class="fp-panel" role="tabpanel" id="c11m-second" aria-labelledby="c11m-t-second" hidden><div class="fp-two"><div class="ph" ><img src="assets/pics/off4.webp" alt="Sample picture: a key turning in a front door" loading="lazy" onerror="this.classList.add('x')"></div><div class="fp-min-txt"><span class="lbl">What we offer</span><h3>Second chances</h3><p>Hope, not judgment. A door, not a dead end. Justice-impacted men welcome, subject to applicable laws and screening.</p><p class="fp-min-cta"><a class="btn ghost" href="#quote">Apply to live here</a></p></div></div></div></div></div></div></section>
+<section class="sec" data-k="areas" aria-label="Where we are"><div class="fp-sec"><header><span class="lbl">Where we are</span><h2>Serving men coming home to <em>Indianapolis</em></h2></header><div class="fp-body dir"><div class="fp-map"><img src="assets/pics/where.webp" alt="Sample picture: the Indianapolis skyline at sunrise" loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"><span class="cityb">Sample picture · Indianapolis, Indiana</span></div><div class="fp-dir"><span class="lbl">Where we are</span><h3>Indianapolis, Indiana</h3><p class="fp-lead">House addresses are shared once a man is accepted, to protect the men who live there. David to confirm the areas served.</p><p style="display:flex;gap:.5em;flex-wrap:wrap"><a class="btn" href="tel:+13179665432">Call (317) 966-5432</a><a class="btn ghost" href="sms:+13179665432">Text us</a></p></div></div></div></section>
+<section class="sec" data-k="quote" aria-label="Apply or refer"><div class="fp-sec"><header><span class="lbl">We leave the light on</span><h2>Apply to live here <em>or refer a man</em></h2></header><div class="fp-body quote-grid"><div class="ph" ><img src="assets/pics/who3.webp" alt="Sample picture: a mentor handing a man his house key" loading="lazy" onerror="this.classList.add('x')"></div><!-- Opens a text to Team Justified: no server, nothing stored --><form class="fp-form" id="c11form" novalidate><div class="fields" style="display:grid;gap:.55em"><div class="kind" role="radiogroup" aria-label="What would you like to do?"><label><input type="radio" name="kind" value="visit" checked> Apply for myself</label><label><input type="radio" name="kind" value="prayer"> Refer a man</label></div><div class="row"><label>Your name<input name="name" autocomplete="name" required></label><label>Phone or email<input name="reach" autocomplete="email" required></label></div><label>When is housing needed?<select name="when"><option>Right now</option><option>Within 30 days</option><option>1 to 3 months</option><option>Release date not set yet</option></select></label><label>Anything we should know? (optional)<textarea name="msg" placeholder="Release date, county, his name if you're referring…"></textarea></label><span style="position:absolute;left:-9999px" aria-hidden="true"><input name="company_website" tabindex="-1" autocomplete="off"></span><button class="btn" type="submit">Text it to Team Justified 💬</button></div><div class="thanks" role="status"><b>Your text messages are opening.</b><br>Your words are ready: press send, and Team Justified will reach out. Nothing is stored on this page. Rather talk? Call <a href="tel:+13179665432">(317) 966-5432</a>. <button type="button" class="btn ghost" data-again style="margin-top:.5em">Start another</button></div></form></div></div></section>
+<section class="sec" data-k="about" aria-label="Founder &amp; beliefs"><div class="fp-sec"><header><span class="lbl">Who we are</span><h2>Founder, mission <em>&amp; beliefs</em></h2></header><div class="fp-body fp-tabwrap" data-tabs><div class="fp-tabs" role="tablist"><button type="button" role="tab" id="c11a-t-founder" aria-controls="c11a-founder" aria-selected="true" tabindex="0">Our founder</button><button type="button" role="tab" id="c11a-t-mission" aria-controls="c11a-mission" aria-selected="false" tabindex="-1">Our mission</button><button type="button" role="tab" id="c11a-t-beliefs" aria-controls="c11a-beliefs" aria-selected="false" tabindex="-1">What we stand on</button></div><div class="fp-panel" role="tabpanel" id="c11a-founder" aria-labelledby="c11a-t-founder"><div class="fp-two"><div class="ph badge" ><img src="assets/tj-badge.png" alt="The Team Justified badge: a man walking through open prison gates toward a cross" loading="lazy" onerror="this.classList.add('x')"></div><div class="fp-ab"><span class="lbl">Our founder</span><h3>David</h3><p class="fp-quote" style="font-size:1.25em">“Your past does not have to define your future.”</p><p>David builds homes that rebuild lives: he restores houses and turns them into safe, structured homes for men coming home, and he walks with those men in faith.</p><p class="note">David's own welcome message, photo and bio go here — David to send.</p></div></div></div><div class="fp-panel" role="tabpanel" id="c11a-mission" aria-labelledby="c11a-t-mission" hidden><div class="fp-two"><div class="ph" ><img src="assets/tj-flyer.jpg" alt="The Team Justified Ministries flyer" loading="lazy" onerror="this.classList.add('x')"></div><div class="fp-ab"><span class="lbl">Our mission</span><h3>Men's Ministry · Re-Entry. Restoration. Purpose.</h3><p>To provide safe, clean, and structured housing with support, accountability, and hope for a successful future. Based in Indianapolis, Indiana. Together, we can rebuild lives.</p><p class="note">How Team Justified began — David's story goes here.</p></div></div></div><div class="fp-panel" role="tabpanel" id="c11a-beliefs" aria-labelledby="c11a-t-beliefs" hidden><ul class="fp-list fp-bel"><li><span class="fp-ico" aria-hidden="true">✝</span><div><b>Just-if-I'd never sinned</b><span>Justified by grace: God sees a man in Christ as if he'd never sinned.</span></div></li><li><span class="fp-ico" aria-hidden="true">✝</span><div><b>2 Corinthians 5:17</b><span>“Therefore if any man be in Christ, he is a new creature: old things are passed away; behold, all things are become new.” (KJV)</span></div></li><li><span class="fp-ico" aria-hidden="true">✝</span><div><b>Faith, not fear</b><span>Hope, not judgment. A door, not a dead end.</span></div></li><li><span class="fp-ico" aria-hidden="true">✝</span><div><b>Redeemed · Restored</b><span>Renewed and empowered, together.</span></div></li></ul></div></div></div></section>
+<section class="sec" data-k="reviews" aria-label="Stories"><div class="fp-sec"><header><span class="lbl">Second chances</span><h2>Men rebuilding <em>their lives</em></h2></header><div class="fp-body"><div class="fp-car fp-testi" data-car tabindex="0" aria-roledescription="carousel" aria-label="Sample stories"><figure class="fp-slide" style="margin:0"><span class="tag">Sample story · not a real person</span><blockquote class="fp-quote" style="margin:.5em 0">“I walked out the gate with one bag. Somebody handed me a key.”</blockquote><figcaption class="note">Placeholder — real stories from Team Justified men go here, shared only with their written OK.</figcaption></figure><figure class="fp-slide" style="margin:0"><span class="tag">Sample story · not a real person</span><blockquote class="fp-quote" style="margin:.5em 0">“They held me accountable. Nobody had ever cared enough to do that.”</blockquote><figcaption class="note">Placeholder — not a real man's words yet.</figcaption></figure><figure class="fp-slide" style="margin:0"><span class="tag">Sample story · not a real person</span><blockquote class="fp-quote" style="margin:.5em 0">“My past didn't get the last word. Christ did.”</blockquote><figcaption class="note">Placeholder — not a real man's words yet.</figcaption></figure><div class="fp-arrows fp-carnav"><button type="button" data-prev aria-label="Previous story">‹</button><span class="fp-count">1 / 3</span><button type="button" data-next aria-label="Next story">›</button></div></div></div></div></section>
+<section class="sec" data-k="beforeafter" aria-label="Life change"><div class="fp-sec"><header><span class="lbl">Life change</span><h2>Slide from <em>before to after</em></h2></header><div class="fp-body" style="grid-template-rows:minmax(0,1fr) auto"><div class="fp-ba" style="--cut:50%"><div class="side before"><span class="tag">Before</span><b class="serif" style="font-size:1.4em">One bag. No address. No plan.</b></div><div class="side after"><span class="tag">After</span><b class="serif" style="font-size:1.4em">A key. A bed. A future.</b></div><div class="bar"></div><div class="knob" aria-hidden="true">⇆</div><input type="range" min="4" max="96" value="50" aria-label="Slide to compare before and after"></div><p class="note">Sample story · not a real person. A real man's story goes here, with his written OK.</p></div></div></section>
+<section class="sec" data-k="gallery" aria-label="Photos"><div class="fp-sec"><header><span class="lbl">Photos</span><h2>A look at <em>Team Justified</em></h2><p class="note">Sample pictures until David sends real photos of the houses.</p></header><div class="fp-body"><div class="fp-car fp-gal" data-car tabindex="0" aria-roledescription="carousel" aria-label="Photos"><figure class="fp-slide" style="margin:0"><div class="ph" ><img src="assets/pics/gal1.webp" alt="Sample picture: a well-kept house with a lit front porch" loading="lazy" onerror="this.classList.add('x')"></div><figcaption>Sample picture · a well-kept house with a lit front porch</figcaption></figure><figure class="fp-slide" style="margin:0"><div class="ph" ><img src="assets/pics/gal2.webp" alt="Sample picture: a clean shared kitchen with a long table" loading="lazy" onerror="this.classList.add('x')"></div><figcaption>Sample picture · a clean shared kitchen with a long table</figcaption></figure><figure class="fp-slide" style="margin:0"><div class="ph" ><img src="assets/pics/gal3.webp" alt="Sample picture: a backyard cookout" loading="lazy" onerror="this.classList.add('x')"></div><figcaption>Sample picture · a backyard cookout</figcaption></figure><figure class="fp-slide" style="margin:0"><div class="ph" ><img src="assets/pics/gal4.webp" alt="Sample picture: men relaxing in the living room" loading="lazy" onerror="this.classList.add('x')"></div><figcaption>Sample picture · men relaxing in the living room</figcaption></figure><figure class="fp-slide" style="margin:0"><div class="ph" ><img src="assets/pics/off1.webp" alt="Sample picture: a clean, simple bedroom" loading="lazy" onerror="this.classList.add('x')"></div><figcaption>Sample picture · a clean, simple bedroom</figcaption></figure><figure class="fp-slide" style="margin:0"><div class="ph" ><img src="assets/pics/who4.webp" alt="Sample picture: Bible study around the kitchen table" loading="lazy" onerror="this.classList.add('x')"></div><figcaption>Sample picture · Bible study around the kitchen table</figcaption></figure><figure class="fp-slide" style="margin:0"><div class="ph" ><img src="assets/pics/off3.webp" alt="Sample picture: men praying together on a porch" loading="lazy" onerror="this.classList.add('x')"></div><figcaption>Sample picture · men praying together on a porch</figcaption></figure><figure class="fp-slide" style="margin:0"><div class="ph" ><img src="assets/pics/who5.webp" alt="Sample picture: a man walking to work at sunrise" loading="lazy" onerror="this.classList.add('x')"></div><figcaption>Sample picture · a man walking to work at sunrise</figcaption></figure><div class="fp-arrows fp-carnav"><button type="button" data-prev aria-label="Previous photo">‹</button><span class="fp-count">1 / 8</span><button type="button" data-next aria-label="Next photo">›</button></div></div></div></div></section>
+<section class="sec" data-k="extra" aria-label="Get involved"><div class="fp-sec"><header><span class="lbl">Get involved</span><h2>Help rebuild <em>a life</em></h2></header><div class="fp-body tools-grid"><div class="fp-tools"><a class="fp-tool" href="sms:+13179665432?&amp;body=Hi%20Team%20Justified%2C%20I%27d%20like%20to%20help%3A%20(give%20items%20%2F%20volunteer%20%2F%20partner%20church%20or%20employer).%20My%20name%20is%20"><b>🛠 Give or volunteer</b><span>Donate items, mentor, drive, cook, fix up a house</span></a><a class="fp-tool" href="sms:+13179665432?&amp;body=Hi%20Team%20Justified%2C%20I%27d%20like%20to%20help%3A%20(partner%20churches%20%26%20employers%3A%20adopt%20a%20house%20or%20hire%20a%20man).%20My%20name%20is%20"><b>🤝 Partner churches &amp; employers</b><span>Adopt a house, or hire a man coming home</span></a><button type="button" class="fp-tool" data-share><b>↗ Share this page</b><span>Send it to someone who needs it</span></button><button type="button" class="fp-tool" data-vcard><b>☎ Save our number</b><span>Add Team Justified to your contacts</span></button></div><div class="fp-vcard" data-verse><span class="lbl">A verse to stand on</span><p class="fp-verse"></p><p style="display:flex;justify-content:space-between;align-items:center;gap:.5em"><cite class="note"></cite><button type="button" class="btn ghost" data-nextverse>Another verse</button></p></div></div></div></section>
+<section class="sec" data-k="contact" aria-label="Contact"><div class="fp-sec"><header><span class="lbl">Contact</span><h2>Reach out <em>today</em></h2></header><div class="fp-body ctgrid"><div class="fp-ct"><a href="tel:+13179665432"><span class="fp-ico" aria-hidden="true">☎</span><span>(317) 966-5432<small>Tap to call Team Justified</small></span></a><a href="sms:+13179665432"><span class="fp-ico" aria-hidden="true">💬</span><span>Text (317) 966-5432<small>Tap to text</small></span></a><div class="it"><span class="fp-ico" aria-hidden="true">👍</span><span>Facebook<small>Team Justified Ministries</small></span></div><div class="it"><span class="fp-ico" aria-hidden="true">🏙</span><span>Indianapolis, Indiana<small>House addresses shared once a man is accepted</small></span></div></div><div class="fp-vcard"><span class="lbl">Coming home soon?</span><p class="fp-quote">“Your past does not have to define your future.”</p><p class="note">— Team Justified Ministries</p></div></div></div></section>
+</div></section>
+</main>
+<div class="flood" id="c11-flood" aria-hidden="true"></div>
+<footer class="foot"><p class="fp-sendoff"><span class="serif">“Together, we can rebuild lives.”</span> <small>— Team Justified Ministries</small></p><span class="vlabel">Team Justified · Two Front Doors</span><span class="credit">© 2026 Team Justified Ministries · Website by <a href="https://creativedawninc.com/" target="_blank" rel="noopener">Creative Dawn</a> · Matthias Love</span></footer>
+
+<script>
+(function(){
+  var D=document, B=D.body, PATHS={"new": ["I'm coming home", "Coming home? <em style='color:var(--gold2)'>Welcome.</em>", "Everything a man coming home needs to know.", ["why", "faq", "services", "areas", "quote"]], "family": ["I'm here to help", "Glad you're <em style='color:var(--gold2)'>here.</em>", "For families, case managers, chaplains and volunteers.", ["about", "reviews", "beforeafter", "gallery", "extra", "contact", "quote"]]}, LABELS={"why": "Coming home", "faq": "Good questions", "services": "What we offer", "areas": "Where we are", "quote": "Apply to live here", "about": "Founder &amp; beliefs", "reviews": "Stories", "beforeafter": "Life change", "gallery": "Photos", "extra": "Get involved", "contact": "Contact"}, path=null, cur=null;
+  var signs=D.getElementById('c11-signs'), stage=D.getElementById('c11-stage'), room=D.querySelector('.room'), foyer=D.querySelector('.foyer');
+  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  FP.init(D);
+  function build(p){ path=p; var P=PATHS[p]; D.getElementById('c11-room').innerHTML=P[1]; D.getElementById('c11-who').textContent=P[2];
+    D.getElementById('c11-other').textContent=p==='new'?"I'm here to help →":"I'm coming home →";
+    signs.innerHTML=P[3].map(function(k){ var lab=LABELS[k]; if(p==='family'&&k==='quote') lab='Refer a man'; return '<button type="button" class="sign" data-k="'+k+'">'+lab+'</button>'; }).join(''); }
+  function show(k){ cur=k; stage.querySelectorAll('.sec').forEach(function(s){ s.classList.toggle('on',s.dataset.k===k); });
+    signs.querySelectorAll('.sign').forEach(function(b){ b.setAttribute('aria-current',b.dataset.k===k); });
+    if(k==='quote'){ var r=D.querySelector('#c11form input[value='+(path==='family'?'prayer':'visit')+']'); if(r) r.checked=true; }
+    stage.classList.remove('sweep'); void stage.offsetWidth; stage.classList.add('sweep'); }
+  function enter(p,k,instant){ build(p); show(k||PATHS[p][3][0]); B.classList.add('inroom'); room.setAttribute('aria-hidden','false'); foyer.setAttribute('aria-hidden','true');
+    var v=D.getElementById('dh-v'); if(v&&!v.paused) try{v.pause();}catch(e){} if(!instant) setTimeout(function(){ var s=signs.querySelector('[aria-current=true]'); if(s) s.focus(); },900); }
+  function leave(){ B.classList.remove('inroom'); room.setAttribute('aria-hidden','true'); foyer.removeAttribute('aria-hidden'); D.querySelectorAll('.door').forEach(function(d){d.classList.remove('open');});
+    var v=D.getElementById('dh-v'); if(v) try{v.play().catch(function(){});}catch(e){} var d=D.querySelector('.door[data-door='+(path||'new')+']'); if(d) setTimeout(function(){d.focus();},300); }
+  D.querySelectorAll('.door').forEach(function(d){ d.addEventListener('click',function(e){
+    var r=d.querySelector('.frame').getBoundingClientRect(), f=D.getElementById('c11-flood');
+    f.style.setProperty('--fx',(r.left+r.width/2)+'px'); f.style.setProperty('--fy',(r.top+r.height/2)+'px');
+    d.classList.add('open'); if(!reduce){ f.classList.remove('go'); void f.offsetWidth; f.classList.add('go'); }
+    setTimeout(function(){ enter(d.dataset.door); }, reduce?0:650); }); });
+  signs.addEventListener('click',function(e){ var b=e.target.closest('.sign'); if(b) show(b.dataset.k); });
+  D.getElementById('c11-back').addEventListener('click',leave);
+  D.getElementById('c11-other').addEventListener('click',function(){ enter(path==='new'?'family':'new'); });
+  D.addEventListener('keydown',function(e){ if(e.key==='Escape'&&B.classList.contains('inroom')&&!D.querySelector('#dsu-hero.dh-full')) leave(); });
+  /* in-page links (#quote, #services ...) open the right room */
+  D.addEventListener('click',function(e){ var a=e.target.closest('a[href^="#"]'); if(!a) return; var k=a.getAttribute('href').slice(1); if(!LABELS[k]) return; e.preventDefault();
+    var p=PATHS.new[3].indexOf(k)>=0?'new':'family'; enter(p,k); });
+  window.C11={ open:function(p,k){ enter(p,k,true); }, doors:leave };
+})();
+</script>
+<script type="application/json" id="dsu-elements">[{"id": "c11-two-doors", "name": "Two front doors", "what": "The home screen is two front doors with glowing glass transoms: \"I'm coming home\" and \"I'm here to help\".", "does": "A man coming home and the people helping him each pick the door that fits them and only see what matters to them."}, {"id": "c11-door-swing", "name": "Door swing + light flood", "what": "The chosen door's two leaves swing open and warm porch light floods the screen.", "does": "Going inside feels like walking through the front door of the house, not clicking a menu."}, {"id": "c11-hall-signs", "name": "Hallway signs", "what": "Inside, the sections are arrow-shaped hallway signs on the left; the room fills the rest of the screen with a light sweep.", "does": "Men coming home and helpers each get their own short, tailored set of rooms."}, {"id": "c11-promise", "name": "The promise beside the doors", "what": "\"Your past does not have to define your future\" sits right above the doors.", "does": "Team Justified's heart is the first thing people read."}]</script>
+<script src="mix/man/registry.js"></script><script src="mix/man/c11.js?v=1"></script><script src="mix/mixkit.js?v=21"></script>
+<script src="assets/fp-song.js?v=3"></script>
+<script src="assets/fp-fx.js?v=1" data-fx="stars"></script>
+<script src="assets/cd-credit.js?v=2" defer></script>
+<script src="assets/fp-nav.js?v=4" defer></script>
+<script src="voice/c11.js?v=1"></script>
+<script src="assets/fp-voice.js?v=1" defer></script>
+</body>
+</html>

@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>Team Justified's Vision Board</title>
+<meta name="description" content="Mix Team Justified Ministries' new website from 21 example designs, with Keys as your guide.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Team Justified's Vision Board">
+<meta property="og:description" content="Your past does not have to define your future. Tap to see Team Justified's new website and vote.">
+<meta property="og:image" content="../assets/tj-flyer.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="../assets/tj-flyer.jpg">
+<link rel="icon" href="../assets/cast/keys4.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Lato:wght@400;700;900&display=swap">
+<link rel="stylesheet" href="mixer.css?v=tj1">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="./" aria-label="Team Justified's Vision Board, start">
+    <span class="spark" aria-hidden="true"></span>
+    <span class="bt"><b><span class="long">Team Justified's Vision Board</span><span class="short">Vision Board</span></b><small>mix Team Justified's new site · with Keys</small></span>
+  </a>
+  <nav class="acts" aria-label="Vision Board actions">
+    <button type="button" class="act" id="a-pick" title="Keys builds whole sites for you and explains each choice"><span aria-hidden="true">🔑</span><em>Keys' picks</em><i class="lab">Pick for me</i></button>
+    <button type="button" class="act" id="a-full" title="The site, full screen and sideways"><span aria-hidden="true">⛶</span><em>Full screen</em><i class="lab">Full</i></button>
+    <button type="button" class="act" id="a-compare" aria-pressed="false" title="Side by side"><span aria-hidden="true">◧</span><em>Compare</em><i class="lab">Compare</i></button>
+    <button type="button" class="act" id="a-phone" aria-pressed="false" title="See it on a phone"><span aria-hidden="true">📱</span><em>Phone view</em><i class="lab">Phone</i></button>
+    <button type="button" class="act" id="a-share" title="Text a link so the people you trust can vote"><span aria-hidden="true">💬</span><em>Share for votes</em><i class="lab">Votes</i></button>
+    <button type="button" class="act gold" id="a-final" title="Save the mix and send it to Matthias at Creative Dawn"><span aria-hidden="true">✓</span><em>This is the one</em><i class="lab">The one!</i></button>
+  </nav>
+</header>
+
+<main class="wrap" id="wrap">
+  <section class="stage" id="stage" aria-label="Live preview of the mixed Team Justified site">
+    <div class="frames" id="frames">
+      <figure class="pane" id="paneA"><figcaption class="tag" id="tagA">Your mix</figcaption><div class="device" id="devA"><iframe id="fA" title="The mixed Team Justified website, live" allow="autoplay; fullscreen"></iframe></div></figure>
+      <figure class="pane" id="paneB" hidden><figcaption class="tag"><select id="cmpWhich" aria-label="Compare the mix with"></select></figcaption><div class="device" id="devB"><iframe id="fB" title="Comparison website" allow="autoplay; fullscreen"></iframe></div></figure>
+    </div>
+    <canvas class="dust" id="dust" aria-hidden="true"></canvas>
+    <div class="jump" id="jump" role="group" aria-label="Preview controls"></div>
+  </section>
+
+  <aside class="drawer" id="drawer" aria-label="Mixing controls">
+    <div class="flick" id="flickBox">
+      <div class="cam"><img id="fv" src="../assets/cast/keys4.webp" alt="" aria-hidden="true"></div>
+      <p class="say" id="say" aria-live="polite"></p>
+    </div>
+    <div class="tabs" role="tablist" aria-label="Controls">
+      <button type="button" role="tab" id="t-flick" aria-controls="p-flick" aria-selected="true">Keys</button>
+      <button type="button" role="tab" id="t-parts" aria-controls="p-parts" aria-selected="false">Parts</button>
+      <button type="button" role="tab" id="t-colors" aria-controls="p-colors" aria-selected="false">Colors</button>
+      <button type="button" role="tab" id="t-text" aria-controls="p-text" aria-selected="false">Text</button>
+      <button type="button" role="tab" id="t-style" aria-controls="p-style" aria-selected="false">Style</button>
+      <button type="button" role="tab" id="t-fx" aria-controls="p-fx" aria-selected="false">Effects</button>
+      <button type="button" role="tab" id="t-mascot" aria-controls="p-mascot" aria-selected="false">Crew</button>
+      <button type="button" role="tab" id="t-tools" aria-controls="p-tools" aria-selected="false">Tools</button>
+      <button type="button" role="tab" id="t-ask" aria-controls="p-ask" aria-selected="false">Ask</button>
+      <button type="button" role="tab" id="t-votes" aria-controls="p-votes" aria-selected="false">Votes</button>
+    </div>
+    <div class="panels">
+      <section class="panel" role="tabpanel" id="p-flick" aria-labelledby="t-flick"></section>
+      <section class="panel" role="tabpanel" id="p-parts" aria-labelledby="t-parts" hidden></section>
+      <section class="panel" role="tabpanel" id="p-colors" aria-labelledby="t-colors" hidden></section>
+      <section class="panel" role="tabpanel" id="p-text" aria-labelledby="t-text" hidden></section>
+      <section class="panel" role="tabpanel" id="p-style" aria-labelledby="t-style" hidden></section>
+      <section class="panel" role="tabpanel" id="p-fx" aria-labelledby="t-fx" hidden></section>
+      <section class="panel" role="tabpanel" id="p-mascot" aria-labelledby="t-mascot" hidden></section>
+      <section class="panel" role="tabpanel" id="p-tools" aria-labelledby="t-tools" hidden></section>
+      <section class="panel" role="tabpanel" id="p-ask" aria-labelledby="t-ask" hidden></section>
+      <section class="panel" role="tabpanel" id="p-votes" aria-labelledby="t-votes" hidden></section>
+    </div>
+  </aside>
+</main>
+
+<div class="modal" id="modal" hidden><div class="mbox" role="dialog" aria-modal="true" aria-labelledby="mTitle"><h2 id="mTitle"></h2><div id="mBody"></div><button type="button" class="x" id="mClose" aria-label="Close">✕</button></div></div>
+<p class="sr-only" aria-live="polite" id="live"></p>
+
+<script src="man/registry.js"></script>
+<!-- the 21 example designs; one that isn't built yet is simply left out (never breaks the board) -->
+<script src="man/c00.js?v=1" onerror="(window.FP_MISSING=window.FP_MISSING||[]).push('c00')"></script>
+<script src="man/c01.js?v=1" onerror="(window.FP_MISSING=window.FP_MISSING||[]).push('c01')"></script>
+<script src="man/c02.js?v=1" onerror="(window.FP_MISSING=window.FP_MISSING||[]).push('c02')"></script>
+<script src="man/c03.js?v=1" onerror="(window.FP_MISSING=window.FP_MISSING||[]).push('c03')"></script>
+<script src="man/c04.js?v=1" onerror="(window.FP_MISSING=window.FP_MISSING||[]).push('c04')"></script>
+<script src="man/c05.js?v=1" onerror="(window.FP_MISSING=window.FP_MISSING||[]).push('c05')"></script>
+<script src="man/c06.js?v=1" onerror="(window.FP_MISSING=window.FP_MISSING||[]).push('c06')"></script>
+<script src="man/c07.js?v=1" onerror="(window.FP_MISSING=window.FP_MISSING||[]).push('c07')"></script>
+<script src="man/c08.js?v=1" onerror="(window.FP_MISSING=window.FP_MISSING||[]).push('c08')"></script>
+<script src="man/c09.js?v=1" onerror="(window.FP_MISSING=window.FP_MISSING||[]).push('c09')"></script>
+<script src="man/c10.js?v=1" onerror="(window.FP_MISSING=window.FP_MISSING||[]).push('c10')"></script>
+<script src="man/c11.js?v=1" onerror="(window.FP_MISSING=window.FP_MISSING||[]).push('c11')"></script>
+<script src="man/c12.js?v=1" onerror="(window.FP_MISSING=window.FP_MISSING||[]).push('c12')"></script>
+<script src="man/c13.js?v=1" onerror="(window.FP_MISSING=window.FP_MISSING||[]).push('c13')"></script>
+<script src="man/c14.js?v=1" onerror="(window.FP_MISSING=window.FP_MISSING||[]).push('c14')"></script>
+<script src="man/c15.js?v=1" onerror="(window.FP_MISSING=window.FP_MISSING||[]).push('c15')"></script>
+<script src="man/c16.js?v=1" onerror="(window.FP_MISSING=window.FP_MISSING||[]).push('c16')"></script>
+<script src="man/c17.js?v=1" onerror="(window.FP_MISSING=window.FP_MISSING||[]).push('c17')"></script>
+<script src="man/c18.js?v=1" onerror="(window.FP_MISSING=window.FP_MISSING||[]).push('c18')"></script>
+<script src="man/c19.js?v=1" onerror="(window.FP_MISSING=window.FP_MISSING||[]).push('c19')"></script>
+<script src="man/c20.js?v=1" onerror="(window.FP_MISSING=window.FP_MISSING||[]).push('c20')"></script>
+<script src="mixkit.js?v=tj1"></script>
+<script>/* load every font the Text tab previews, in two small batches */
+(function () { var T = window.MK_TABLES; if (!T) return; var f = {}; T.fonts.forEach(function (x) { f[x[3][0]] = 1; f[x[4][0]] = 1; }); var k = Object.keys(f), h = Math.ceil(k.length / 2);
+  [k.slice(0, h), k.slice(h)].forEach(function (b) { var l = document.createElement("link"); l.rel = "stylesheet"; l.href = "https://fonts.googleapis.com/css2?family=" + b.join("&family=") + "&display=swap"; document.head.appendChild(l); }); })();</script>
+<script src="flick-lines.js?v=tj1"></script>
+<script src="build/shows.js?v=tj1"></script>
+<script src="ask/qa.js?v=tj1"></script>
+<script src="tools/helper-tools.js?v=1"></script>
+<script src="mascot/crew.js?v=1"></script>
+<script src="voice-map.js?v=tj1"></script>
+<script src="mixer.js?v=tj1"></script>
+<script src="intro/intro.js?v=tj2"></script>
+<script src="../assets/fp-nav.js?v=4" data-base="../" defer></script>
+</body>
+</html>

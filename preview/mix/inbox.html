@@ -1,0 +1,22 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive"><title>Team Justified inbox</title>
+<style>:root{color-scheme:dark}body{margin:0;height:100vh;overflow:hidden;display:flex;flex-direction:column;background:#0b1530;color:#f7f0e3;font:15px/1.4 Inter,system-ui,sans-serif}
+h1{margin:0;padding:14px 16px 4px;font:700 1.2rem system-ui}p.s{margin:0 16px 8px;color:#c4cbe0;font-size:.85rem}
+#list{flex:1;min-height:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px;padding:0 16px;align-content:start;overflow:hidden}
+.c{background:#101d3f;border:1px solid rgba(232,169,44,.3);border-radius:12px;padding:10px;display:grid;gap:4px}.c.f{border-color:#e8a92c;box-shadow:0 0 0 1px #e8a92c}
+.c b{font-size:.95rem}.c small{color:#c4cbe0}.c a{color:#e8a92c;font-weight:600}
+.pg{display:flex;justify-content:center;gap:10px;align-items:center;padding:10px}.pg button{background:#16264f;color:#fff;border:1px solid rgba(232,169,44,.4);border-radius:9px;padding:6px 12px}</style></head>
+<body><h1>Team Justified inbox · saved Vision Board mixes</h1><p class="s">Gold = someone tapped "This is the one". Votes are from people Team Justified texted. Private page; don't share.</p>
+<div id="qs" style="margin:0 16px 8px;padding:10px 12px;border-radius:12px;background:#16264f;border:1px solid #2f6fe0;max-height:30vh;overflow:auto"><b>❓ Questions asked on the Vision Board</b><div id="ql" style="font-size:.9rem;color:#e3e7f2">Loading…</div></div>
+<div id="list">Loading…</div><div class="pg"><button id="p">◀</button><span id="n"></span><button id="x">▶</button></div>
+<script>
+var rows=[],pg=0,per=6;function esc(s){return String(s||'').replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function draw(){var L=document.getElementById('list');L.innerHTML='';var cols=Math.max(1,Math.floor((L.clientWidth+10)/270)),rowsFit=Math.max(1,Math.floor((L.clientHeight+10)/130));per=cols*rowsFit;
+ var n=Math.max(1,Math.ceil(rows.length/per));pg=Math.min(pg,n-1);document.getElementById('n').textContent='Page '+(pg+1)+' of '+n;
+ if(!rows.length){L.textContent='No saved mixes yet.';return}
+ rows.slice(pg*per,pg*per+per).forEach(function(r){var d=document.createElement('div');d.className='c'+(r.final?' f':'');
+  d.innerHTML='<b>'+(r.final?'✓ THIS IS THE ONE':'Saved mix')+' · '+esc(r.id)+'</b><small>'+esc((r.final&&r.final.when)||r.saved)+' · style '+esc(r.shell)+'</small><small>♥ '+r.love+' · ✏️ '+r.change+'</small>'+(r.final&&r.final.note?'<small>Her note: '+esc(r.final.note)+'</small>':'')+'<a href="./?m='+esc(r.id)+'">Open her mix →</a>';L.appendChild(d)})}
+document.getElementById('p').onclick=function(){if(pg>0){pg--;draw()}};document.getElementById('x').onclick=function(){pg++;draw()};addEventListener('resize',draw);
+fetch('api.php?a=recent',{cache:'no-store'}).then(function(r){return r.json()}).then(function(j){rows=j.rows||[];draw()}).catch(function(){document.getElementById('list').textContent='Could not load.'});
+fetch('api.php?a=questions',{cache:'no-store'}).then(function(r){return r.json()}).then(function(j){var q=document.getElementById('ql');var R=j.rows||[];if(!R.length){q.textContent='No questions yet.';return}q.innerHTML=R.map(function(r){return '<div style="padding:6px 0;border-bottom:1px solid rgba(255,255,255,.08)"><b>'+esc(r.q)+'</b><br><small style="color:#c4cbe0">'+esc(r.when)+(r.why==='followup'?' · wants your answer on: '+esc(r.matched):r.matched?' · closest Keys answer: '+esc(r.matched):' · Keys had no answer')+'</small></div>'}).join('')}).catch(function(){document.getElementById('ql').textContent='Could not load.'});
+</script></body></html>

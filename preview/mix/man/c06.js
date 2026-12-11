@@ -1,0 +1,19 @@
+/* Team Justified Ministries · Example 06 · Seat Cards (Creative Dawn · Matthias Love) */
+var ISOC06 = "html.mk-part .mk-root{display:flex!important;flex-direction:column!important;padding:clamp(12px,3vw,30px)!important;background:radial-gradient(90%% 70%% at 80%% 0%%,rgba(217,164,65,.14),transparent 60%%),#14101a!important}html.mk-part .mk-root>.fit{flex:1 1 auto;min-height:0;height:auto!important}html.mk-part .mk-root>.rail{display:none!important}html.mk-part .mk-root>.cushion{flex:1 1 auto;border:0;background:none;box-shadow:none;padding:0}html.mk-part .mk-root .cushion>*{visibility:visible!important}";
+MIXMAN.register({ id: "c06", name: "Seat Cards",
+  shellWhat: "Every part of the site is a row of chairs lined up in perspective; swipe up, scroll, use the arrow keys or tap a brass plaque to bring the next row forward, or open the seating chart to pick any row.",
+  sections: {
+    home: {"root": ".pew[data-slot=home]", "show": "", "label": "Row: Welcome", "what": "The Team Justified video with the welcome promise, the phone number and an Apply button.", "elements": ["c06-row-rows", "c06-row-plaques"], "isolateCSS": ISOC06, "wait": 650},
+    why: {"root": ".pew[data-slot=why]", "show": "window.FPGO('why')", "label": "Row: Who We Serve", "what": "Who we serve: four warm promises beside a welcome photo, with call and apply buttons.", "isolateCSS": ISOC06, "wait": 650},
+    services: {"root": ".pew[data-slot=services]", "show": "window.FPGO('services')", "label": "Row: What we offer", "what": "What we offer as tabs (a place to live, resources and help, mentoring and accountability, second chances), each with a photo and a line.", "isolateCSS": ISOC06, "wait": 650},
+    about: {"root": ".pew[data-slot=about]", "show": "window.FPGO('about')", "label": "Row: About David", "what": "Tabs for founder David, the mission, and what we stand on (2 Corinthians 5:17).", "isolateCSS": ISOC06, "wait": 650},
+    reviews: {"root": ".pew[data-slot=reviews]", "show": "window.FPGO('reviews')", "label": "Row: Stories", "what": "One sample story at a time with arrows and dots, clearly marked as samples.", "isolateCSS": ISOC06, "wait": 650},
+    beforeafter: {"root": ".pew[data-slot=beforeafter]", "show": "window.FPGO('beforeafter')", "label": "Row: Life Change", "what": "A drag slider between 'walking out the gate' and 'a seat at the table' (sample life-change story, not a real person).", "isolateCSS": ISOC06, "wait": 650},
+    gallery: {"root": ".pew[data-slot=gallery]", "show": "window.FPGO('gallery')", "label": "Row: Photos", "what": "One big photo with a row of thumbnails; all are labeled sample pictures.", "isolateCSS": ISOC06, "wait": 650},
+    areas: {"root": ".pew[data-slot=areas]", "show": "window.FPGO('areas')", "label": "Row: Where we are", "what": "A simple Indianapolis map (city only, no pin) and Call / Text buttons; house addresses are shared once a man is accepted.", "isolateCSS": ISOC06, "wait": 650},
+    faq: {"root": ".pew[data-slot=faq]", "show": "window.FPGO('faq')", "label": "Row: Good Questions", "what": "Good questions on one side, the chosen answer on the other.", "isolateCSS": ISOC06, "wait": 650},
+    contact: {"root": ".pew[data-slot=contact]", "show": "window.FPGO('contact')", "label": "Row: Contact", "what": "Call, text and Facebook, plus the send-off line and the credit.", "isolateCSS": ISOC06, "wait": 650},
+    quote: {"root": ".pew[data-slot=quote]", "show": "window.FPGO('quote')", "label": "Row: Apply", "what": "An Apply / Refer form that opens a text to Team Justified.", "isolateCSS": ISOC06, "wait": 650},
+    extra: {"root": ".pew[data-slot=extra]", "show": "window.FPGO('extra')", "label": "Row: Help", "what": "Ways to help: give, volunteer, partner, share the page, and a verse of the day.", "isolateCSS": ISOC06, "wait": 650}
+  }
+});

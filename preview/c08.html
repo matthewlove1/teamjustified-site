@@ -1,0 +1,481 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Team Justified Ministries · The Road Home</title>
+<meta name="description" content="Team Justified Ministries: men's re-entry housing in Indianapolis. Housing, support, accountability and second chances. Your past does not have to define your future. (317) 966-5432.">
+<meta property="og:title" content="Team Justified Ministries · The Road Home">
+<meta property="og:description" content="Your past does not have to define your future. Men's re-entry housing in Indianapolis. A preview by Creative Dawn.">
+<meta property="og:image" content="assets/tj-header.jpg"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b1530">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,600&family=Lato:wght@400;700;900&display=swap" rel="stylesheet">
+<!-- Fonts: "OrbitronCD / RajdhaniCD / InterCD" are placeholder names on purpose, so the real fonts below show and a font mixer can swap them live. -->
+<style>
+
+:root{--bg:#0b1530;--bg2:#101d3f;--bg3:#16264f;--electric:#e8a92c;--gold:#e8a92c;--gold2:#ffd36b;--ice:#f7f0e3;--muted:#c9bba6;--rose:#2f6fe0;--sky:#7fa7c9}
+*,*::before,*::after{box-sizing:border-box}
+html,body{margin:0;height:100%}
+body{height:100dvh;overflow:hidden;display:flex;flex-direction:column;background:var(--bg);color:var(--ice);font:400 15px/1.45 InterCD,Lato,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.hd{font-family:OrbitronCD,"Cormorant Garamond","Playfair Display",Georgia,serif;font-weight:700;line-height:1.05;margin:0;color:#fff8ec}
+.sub{font-family:RajdhaniCD,Lato,system-ui,sans-serif;font-weight:900;letter-spacing:.16em;text-transform:uppercase;font-size:.68rem;color:var(--gold2)}
+p,blockquote,figure{margin:0} a{color:var(--gold2)} button{font:inherit;cursor:pointer;color:inherit}
+:focus-visible{outline:3px solid var(--gold2);outline-offset:2px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.btn{display:inline-flex;align-items:center;gap:6px;text-decoration:none;font-weight:900;font-size:.85rem;padding:9px 16px;border-radius:999px;border:2px solid var(--gold);color:var(--gold2);background:rgba(11,21,48,.6)}
+.btn.solid{background:var(--gold);color:#1a1208}
+.row{display:flex;flex-wrap:wrap;gap:8px}
+.note{font-size:.72rem;color:var(--muted);font-style:italic}
+.fnote{align-self:center}
+/* ---------- panels: each one is its own size container, so it lays itself out the same in the page and alone in the Vision Board ---------- */
+.panel{position:absolute;inset:0;display:none;overflow:hidden;container:pn/size;padding:14px 16px}
+.panel.on{display:block}
+.pin{height:100%;min-height:0;display:flex;flex-direction:column;gap:10px}
+.pg-head{flex:none}
+.pg-body{flex:1 1 auto;min-height:0;display:flex;flex-direction:column}
+.panel h2{font-size:clamp(1.35rem,3.4cqw,2.2rem)}
+.lead{color:var(--muted);font-size:.93rem;margin-top:4px;max-width:62ch}
+.ph{position:relative;overflow:hidden;border-radius:12px;background:linear-gradient(135deg,#1d3a7a,#16264f 55%,#101d3f);min-height:110px}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ph figcaption{position:absolute;left:8px;bottom:8px;font-size:.72rem;font-weight:700;background:rgba(11,21,48,.78);padding:3px 8px;border-radius:999px}
+/* home */
+.home .pin{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(250px,1fr);gap:16px;align-items:stretch}
+.herobox{min-height:0;display:flex;align-items:center;justify-content:center}
+.side{display:flex;flex-direction:column;gap:9px;justify-content:center;min-height:0}
+.side .card{border:1px solid rgba(232,169,44,.25);border-radius:12px;padding:9px 12px;background:rgba(255,255,255,.03)}
+.side .card b{display:block;font-size:.93rem}.side .card span{font-size:.8rem;color:var(--muted)}
+.say1 p{font-family:OrbitronCD,"Cormorant Garamond",Georgia,serif;font-style:italic;font-weight:700;font-size:clamp(1.3rem,3.2cqw,2rem);line-height:1.1;color:#fff8ec}
+.say1 cite{display:block;margin-top:4px;font-style:normal;font-size:.78rem;color:var(--gold2);font-weight:700}
+/* two columns */
+.split,.find{flex:1;min-height:0;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.find{grid-template-columns:1.25fr 1fr}
+.list{display:grid;gap:9px;align-content:start;min-height:0}
+.li{display:grid;grid-template-columns:30px 1fr;gap:10px;align-items:start}
+.li .n{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:rgba(232,169,44,.16);color:var(--gold2);font-weight:900}
+.li b{display:block}.li span{font-size:.84rem;color:var(--muted)}
+.pn{font-size:1.4rem}
+/* ministries */
+.mins{flex:1;min-height:0;display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:1fr;gap:10px}
+.min{position:relative;border-radius:12px;overflow:hidden;display:flex;align-items:flex-end;min-height:0;background:linear-gradient(135deg,#1d3a7a,#16264f 55%,#101d3f)}
+.min img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.75}
+.min div{position:relative;padding:9px 10px;background:linear-gradient(0deg,rgba(11,21,48,.92),rgba(11,21,48,0));width:100%}
+.min b{display:block;font-size:.93rem}.min span{font-size:.74rem;color:var(--muted)}
+/* faq */
+.faq{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:16px}
+.qs{display:grid;gap:7px;align-content:start}
+.q{text-align:left;border:1px solid rgba(232,169,44,.25);background:rgba(255,255,255,.03);border-radius:10px;padding:9px 12px;font-weight:700;font-size:.88rem}
+.q[aria-selected=true]{background:rgba(232,169,44,.18);border-color:var(--gold)}
+.ans{border-radius:14px;padding:18px;background:linear-gradient(135deg,rgba(232,169,44,.12),rgba(47,111,224,.12));border:1px solid rgba(232,169,44,.25);align-self:start}
+.ans h3{font-size:1.45rem;margin-bottom:8px}.ans p{font-size:.97rem}
+/* gallery */
+.gal{flex:1;min-height:0;display:grid;grid-template-columns:2fr 1fr;gap:12px}
+.gal .big{min-height:0}
+.thumbs{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;align-content:start}
+.thumbs button{aspect-ratio:16/10;padding:0;border:2px solid transparent;border-radius:8px;overflow:hidden;position:relative;background:linear-gradient(135deg,#1d3a7a,#16264f)}
+.thumbs button:nth-child(3n+2){background:linear-gradient(135deg,#2f6fe0,#122046)}.thumbs button:nth-child(3n){background:linear-gradient(135deg,#4a5d74,#101d3f)}
+.thumbs button[aria-pressed=true]{border-color:var(--gold)}
+.thumbs img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+/* stories */
+.revs{flex:1;min-height:0;display:grid;grid-template-columns:repeat(3,1fr);gap:12px;align-content:center}
+.rev{border-radius:14px;padding:16px;border:1px dashed rgba(232,169,44,.45);background:rgba(255,255,255,.03);display:grid;gap:8px;align-content:start}
+.rev .tag{font-size:.66rem;font-weight:900;letter-spacing:.12em;text-transform:uppercase;color:var(--rose);background:#f7e3d0;justify-self:start;padding:2px 8px;border-radius:999px}
+.rev p{font-family:"Cormorant Garamond",Georgia,serif;font-size:1.2rem;font-style:italic;line-height:1.25}
+/* contact + find */
+.cards{display:grid;gap:9px;align-content:start;min-height:0}
+.cl{display:flex;gap:10px;align-items:center;text-decoration:none;color:inherit;border:1px solid rgba(232,169,44,.25);border-radius:12px;padding:10px 12px;background:rgba(255,255,255,.03);min-width:0}
+.cl i{font-style:normal;font-size:1.2rem;width:28px;text-align:center;flex:none}.cl b{display:block;font-size:.92rem;overflow-wrap:anywhere}.cl span{font-size:.8rem;color:var(--muted)}
+.cards .btn{justify-self:start}
+/* forms */
+.fpform{flex:1;min-height:0;display:grid;grid-template-columns:1fr 1fr;gap:10px 14px;align-content:start;max-width:760px}
+.fpform label{display:grid;gap:4px;font-size:.78rem;font-weight:700;color:var(--muted)}
+.fpform .w2{grid-column:1/-1}
+.fpform input,.fpform select,.fpform textarea{font:inherit;font-size:.92rem;color:var(--ice);background:rgba(11,21,48,.8);border:1px solid rgba(232,169,44,.3);border-radius:9px;padding:9px 11px;width:100%}
+.fpform textarea{resize:none;height:76px}
+.fpform .hp{position:absolute;left:-9999px}
+.fpok{grid-column:1/-1;font-size:.85rem;background:rgba(232,169,44,.15);border-radius:10px;padding:8px 12px}
+/* tools */
+.tools{flex:1;min-height:0;display:grid;grid-template-columns:repeat(3,1fr);gap:12px;align-content:start}
+.tool{border-radius:14px;padding:14px;border:1px solid rgba(232,169,44,.25);background:rgba(255,255,255,.03);display:flex;flex-direction:column;gap:8px;align-items:flex-start}
+.tool b{font-size:1.05rem}.tool span{font-size:.84rem;color:var(--muted)}
+.candle{width:34px;height:64px;position:relative;margin:4px 0;flex:none}
+.candle:before{content:"";position:absolute;bottom:0;left:7px;width:20px;height:40px;border-radius:4px;background:linear-gradient(90deg,#efe2c8,#fff6e4,#d9c7a4)}
+.candle i{position:absolute;left:11px;bottom:40px;width:12px;height:20px;border-radius:50%/60% 60% 40% 40%;background:radial-gradient(circle at 50% 70%,#fff6c8,#ffd36b 45%,#e0782a 80%,transparent);opacity:0;transition:opacity .5s;filter:drop-shadow(0 0 10px #ffd36b)}
+.candle.lit i{opacity:1;animation:flick 1.6s ease-in-out infinite}
+@keyframes flick{50%{transform:scale(.92,1.08) rotate(2deg)}}
+/* send-off + footer */
+.sendoff{flex:none;text-align:center;padding:4px 12px;font-size:.86rem;background:linear-gradient(90deg,transparent,rgba(232,169,44,.12),transparent);color:#fff8ec}
+.sendoff q{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-weight:700;font-size:1.05rem}.sendoff span{color:var(--muted);font-size:.72rem;margin-left:6px}
+footer{flex:none;display:flex;align-items:center;gap:12px;padding:5px 14px;font-size:.7rem;color:var(--muted);background:#0a1226}
+footer a{color:var(--gold2);text-decoration:none;font-weight:700;white-space:nowrap}
+.vlabel{font-weight:900;letter-spacing:.06em;border:1px solid rgba(232,169,44,.4);border-radius:999px;padding:3px 9px;color:var(--ice);white-space:nowrap}
+footer .cr{margin-left:auto;white-space:nowrap}
+/* ---------- narrow panels (phones) ---------- */
+@container pn (max-width:700px){
+  .home .pin{grid-template-columns:1fr;grid-template-rows:auto minmax(0,1fr);gap:10px}
+  .herobox{display:block}
+  .side{justify-content:flex-start;gap:6px}.side>.sub{display:none}
+  .side .card{padding:6px 10px}.side .card b{font-size:.84rem}.side .card span{font-size:.75rem}
+  .say1 p{font-size:1.12rem}.say1 cite{font-size:.7rem;margin-top:2px}
+  .split,.faq,.find,.gal{grid-template-columns:1fr;grid-template-rows:auto minmax(0,1fr);gap:10px}
+  .find .ph,.split .ph{min-height:96px;max-height:120px;height:22cqh}
+  .mins{grid-template-columns:repeat(2,1fr);gap:7px}.min span{display:none}.min b{font-size:.84rem}
+  .revs{grid-template-columns:1fr;gap:8px;align-content:start}.rev{padding:10px 12px;gap:5px}.rev p{font-size:1.02rem}
+  .tools{grid-template-columns:1fr;gap:8px}.tool{flex-direction:row;align-items:center;flex-wrap:wrap;padding:9px 11px;gap:6px 10px}.tool span{flex:1 1 150px;font-size:.78rem}.candle{transform:scale(.7);margin:-10px 0}
+  .fpform{grid-template-columns:1fr;gap:6px}.fpform textarea{height:54px}.fpform input,.fpform select,.fpform textarea{padding:7px 9px}
+  .lead{font-size:.82rem}.li span{font-size:.78rem}.list{gap:7px}
+  .q{padding:7px 10px;font-size:.8rem}.qs{gap:5px}.ans{padding:12px}.ans h3{font-size:1.15rem}.ans p{font-size:.88rem}
+  .cl{padding:7px 10px}.cards{gap:6px}.cl b{font-size:.84rem}.cl span{font-size:.74rem}
+  .gal{grid-template-rows:minmax(0,1fr) auto}.thumbs{grid-template-columns:repeat(6,1fr);gap:4px}
+  .pn{font-size:1.15rem}
+}
+@container pn (max-width:700px) and (max-height:560px){
+  .side .c3{display:none}.li:nth-child(4){display:none}
+  .split .ph,.find .ph{min-height:80px;height:16cqh}.pg-head .lead{font-size:.78rem}
+  .fpform .fnote{display:none}
+  .say1 p{font-size:1.02rem}.side{gap:5px}.side .card{padding:5px 9px}.side .btn{padding:7px 13px;font-size:.8rem}.tools{gap:6px}.tool{padding:7px 10px}.tool span{font-size:.74rem}.tool b{font-size:.95rem}
+}
+@container pn (max-width:700px) and (max-height:470px){
+  .side .c2{display:none}.pg-head .lead{display:none}.l2{display:none}
+  .split .ph,.find .ph{display:none}.split,.find{grid-template-rows:minmax(0,1fr)}
+  .tool span{display:none}.fpform textarea{height:44px}.rev:nth-child(3){display:none}
+}
+/* ---------- short, wide panels (laptops) ---------- */
+@container pn (min-width:701px) and (max-height:430px){
+  .side .c3{display:none}.lead{font-size:.86rem}.li span{font-size:.8rem}
+  .rev p{font-size:1.08rem}.fpform textarea{height:52px}.fpform{gap:7px 14px}
+  .q{padding:7px 11px}
+  .gal{grid-template-columns:2.2fr 1fr}.thumbs{grid-template-columns:repeat(4,1fr)}
+}
+@container pn (min-width:701px) and (max-height:360px){
+  .side .c2{display:none}.pg-head .lead{display:none}.li:nth-child(4){display:none}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* ===== c08 The Road Home: the menu is a road; every stop is a part of Team Justified, and the road ends at the house ===== */
+img.mark.tjm{object-fit:cover;background:none;padding:0;border-radius:50%;box-shadow:0 0 14px rgba(232,169,44,.55)}
+@container pn (max-width:700px){.tools .tool>span{display:none}.tools{gap:6px}}
+.elig{font-size:.74rem;line-height:1.3;color:var(--gold2);border-left:2px solid var(--gold);padding-left:8px;margin:2px 0 0}
+
+.top{flex:none;display:flex;align-items:center;gap:14px;padding:8px 14px;background:linear-gradient(180deg,#101d3f,#0b1530)}
+.brand{display:flex;align-items:center;gap:10px;min-width:0;flex:none}
+.mark{width:34px;height:34px;flex:none;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 50% 35%,#ffd36b,#a8741f);color:#2a1a10;font:700 20px/1 Georgia,serif;box-shadow:0 0 16px rgba(232,169,44,.45)}
+.brand h1{font-size:1.3rem}.brand small{display:block;font-size:.7rem;color:var(--muted);white-space:nowrap}
+.top .call{flex:none;text-decoration:none;font-weight:900;font-size:.8rem;padding:8px 14px;border-radius:999px;background:var(--gold);color:#1a1208}
+/* the overhead road sign */
+.sign{flex:1 1 auto;min-width:0;display:flex;align-items:center;gap:10px;padding:6px 8px;border-radius:9px;background:linear-gradient(180deg,#2f6fe0,#16264f);border:2px solid #efe6d2;box-shadow:0 0 0 3px #16264f,0 8px 20px rgba(0,0,0,.45);color:#fbf7ee;position:relative}
+.sign:before,.sign:after{content:"";position:absolute;top:100%;width:5px;height:10px;background:#4a5d74}.sign:before{left:22%}.sign:after{right:22%}
+.shield{flex:none;display:grid;place-items:center;width:44px;height:38px;border-radius:6px 6px 14px 14px;background:#fbf7ee;color:#16264f;font-weight:900;line-height:1}
+.shield small{font-size:.5rem;letter-spacing:.12em}.shield b{font-size:1.05rem}
+.sign .where{min-width:0;flex:1}
+.sign .where b{display:block;font-family:"Lato",system-ui,sans-serif;font-weight:900;font-size:1.08rem;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sign .where span{display:block;font-size:.72rem;opacity:.85;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sign button{flex:none;border:1.5px solid #efe6d2;background:transparent;color:#fbf7ee;border-radius:7px;padding:6px 11px;font-weight:900;font-size:.78rem}
+.sign button.fwd{background:#fbf7ee;color:#16264f}
+.sign.arrived{background:linear-gradient(180deg,#8a6420,#5e4214);box-shadow:0 0 0 3px #5e4214,0 0 30px rgba(242,199,110,.55)}
+.sign.arrived .shield{color:#5e4214}
+/* stage */
+main{position:relative;flex:1 1 auto;min-height:0;padding:10px 14px 6px}
+.panels{position:relative;height:100%;border-radius:16px;background:linear-gradient(180deg,rgba(22,38,79,.7),rgba(11,21,48,.55));border:1px solid rgba(232,169,44,.16);overflow:hidden}
+.panel.on{animation:drive .7s cubic-bezier(.2,.8,.2,1) both}
+.panel.on.rev{animation-name:driveback}
+@keyframes drive{from{opacity:0;transform:translateX(70px) scale(.98);filter:blur(3px)}to{opacity:1;transform:none;filter:none}}
+@keyframes driveback{from{opacity:0;transform:translateX(-70px) scale(.98);filter:blur(3px)}to{opacity:1;transform:none;filter:none}}
+/* the road */
+.road{flex:none;position:relative;height:96px;margin:0 6px;overflow:hidden}
+.road svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.hills{position:absolute;left:-5%;right:-5%;bottom:0;height:100%;opacity:.55;transition:transform 1.2s cubic-bezier(.4,0,.2,1);
+  background:radial-gradient(60% 90% at 10% 110%,#16264f 60%,transparent 61%),radial-gradient(50% 80% at 45% 120%,#122046 60%,transparent 61%),radial-gradient(60% 90% at 85% 115%,#16264f 60%,transparent 61%)}
+.stop{position:absolute;width:26px;height:26px;margin:-13px 0 0 -13px;border-radius:50%;border:2px solid #efe6d2;background:#16264f;color:#fbf7ee;font-size:.68rem;font-weight:900;padding:0;display:grid;place-items:center;z-index:2;transition:transform .3s,background .3s}
+.stop:hover{transform:scale(1.15)}
+.stop.done{background:#6b5320;border-color:#ffd36b}
+.stop[aria-current=true]{background:#ffd36b;color:#1a1208;transform:scale(1.25);box-shadow:0 0 16px rgba(242,199,110,.85)}
+.stop.dest{width:38px;height:38px;margin:-19px 0 0 -19px;font-size:1.1rem;background:#1d3a7a;border-color:#ffd36b}
+.stop.dest[aria-current=true]{animation:arrive 1.6s ease-in-out infinite;background:#ffd36b}
+@keyframes arrive{50%{box-shadow:0 0 30px 8px rgba(242,199,110,.7)}}
+.slbl{position:absolute;transform:translateX(-50%);font-size:.62rem;font-weight:900;letter-spacing:.04em;color:var(--muted);white-space:nowrap;pointer-events:none;z-index:1}
+.slbl.cur{color:#fff8ec}
+.slbl.dest{color:var(--gold2);font-size:.7rem}
+.car{position:absolute;left:0;top:0;width:34px;height:18px;margin:-9px 0 0 -17px;z-index:3;pointer-events:none;filter:drop-shadow(0 3px 4px rgba(0,0,0,.6))}
+.car .beam{position:absolute;left:30px;top:-6px;width:46px;height:30px;background:radial-gradient(60% 50% at 0% 50%,rgba(255,236,180,.45),transparent 70%)}
+@media (max-width:1180px){.slbl:not(.cur):not(.dest){display:none}}
+@media (max-width:860px){
+  .top{flex-wrap:wrap;gap:8px 10px;padding:6px 10px}.brand small{display:none}.top .call{margin-left:auto}
+  .sign{order:3;flex-basis:100%;padding:5px 7px;gap:7px}
+}
+@media (max-width:520px){
+  .brand h1{font-size:1.1rem}.mark{width:28px;height:28px;font-size:16px}.top .call{padding:6px 11px;font-size:.74rem}
+  .shield{width:38px;height:34px}.shield b{font-size:.92rem}.sign .where b{font-size:.92rem}.sign .where span{font-size:.64rem}.sign button{padding:5px 8px;font-size:.72rem}
+  .sign button .t{display:none}
+  main{padding:8px 8px 4px}.road{height:80px;margin:0 2px}
+  .stop{width:22px;height:22px;margin:-11px 0 0 -11px;font-size:.6rem}.stop.dest{width:32px;height:32px;margin:-16px 0 0 -16px;font-size:.95rem}
+  .slbl{display:none}
+  footer>a{display:none}footer .cr{flex:1}
+}
+@media (max-width:520px){footer .addr{display:none}footer{gap:8px;padding:4px 8px;font-size:.62rem}.vlabel{padding:2px 7px}footer .cr{white-space:normal;text-align:right;line-height:1.2}.sendoff{padding:3px 8px;line-height:1.15}.sendoff q{font-size:.84rem}.sendoff span{display:block;margin:0;font-size:.6rem}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="brand"><img class="mark tjm" src="assets/tj-mark.png" alt="" width="34" height="34"><div><h1>Team Justified</h1><small>Men&#8217;s Re-Entry Housing · Indianapolis</small></div></div>
+  <div class="sign" id="sign" role="group" aria-label="Where you are on the road">
+    <button type="button" id="bk" aria-label="Back one stop">◂<span class="t"> Back</span></button>
+    <div class="shield" aria-hidden="true"><small id="shk">STOP</small><b id="shn">1</b></div>
+    <div class="where" aria-live="polite"><b id="wn">Welcome</b><span id="wx"></span></div>
+    <button type="button" class="fwd" id="fw" aria-label="Drive on to the next stop"><span class="t">Drive on </span>▸</button>
+  </div>
+  <a class="call" href="tel:+13179665432" aria-label="Call or text Team Justified at (317) 966-5432">📞 Call</a>
+</header>
+<main>
+  <div class="panels">
+<section class="panel home" id="p-home" aria-label="Welcome"><div class="pin"><div class="herobox"><!-- ===== DSU LOCKED HEADER (approved by Matthew Oct 20) — Team Justified edition =====
+     Same structure, ids and classes as the approved header; film, colors and captions are Team Justified.
+     SIZE: #dsu-hero keeps the film's shape (16:9), fills the WIDTH of its parent box, never taller than its parent. -->
+<style>
+#dsu-hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+#dsu-hero .shade{position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(11,21,48,.35) 0%,rgba(11,21,48,0) 22%,rgba(11,21,48,0) 46%,rgba(11,21,48,.62) 72%,rgba(11,21,48,.95) 100%)}
+#dsu-hero .dh-fx{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+#dsu-hero .ticks{position:absolute;top:14px;left:14px;z-index:2;display:flex;gap:6px}
+#dsu-hero .ticks i{width:22px;height:4px;border-radius:2px;background:rgba(247,240,227,.25);transition:background .4s,box-shadow .4s}
+#dsu-hero .ticks i.on{background:var(--electric);box-shadow:0 0 10px var(--electric)}
+#dsu-hero .stage{position:absolute;left:0;right:0;bottom:0;z-index:1;display:grid;gap:8px;padding:0 14px 16px;max-width:1200px;margin:0 auto}
+#dsu-hero .cap{min-height:5em;display:grid;align-content:end;gap:4px}
+#dsu-hero .cap>div{justify-self:start;max-width:min(470px,100%);padding:9px 14px 11px;border-radius:12px;gap:3px!important;
+  background:linear-gradient(135deg,rgba(11,21,48,.84),rgba(22,38,79,.72));border:1px solid rgba(232,169,44,.38);
+  box-shadow:0 10px 30px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.08);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+#dsu-hero .kick{font-family:var(--head2);font-weight:700;font-size:clamp(.66rem,1vw,.78rem);letter-spacing:.2em;text-transform:uppercase;color:#ffd36b;text-shadow:0 1px 3px rgba(0,0,0,.9)}
+#dsu-hero .line{margin:0;font-family:var(--head);font-weight:700;font-size:clamp(1.3rem,2.7vw,2.15rem);line-height:1.05;max-width:24ch;text-wrap:balance;color:#fff8ec;text-shadow:0 2px 18px rgba(0,0,0,.65)}
+#dsu-hero .line em{font-style:italic;color:#ffd36b;text-shadow:0 0 14px rgba(232,169,44,.5),0 2px 4px rgba(0,0,0,.9)}
+#dsu-hero .small{margin:0;font-size:clamp(.78rem,1.1vw,.9rem);color:var(--ice);max-width:48ch;text-shadow:0 1px 10px rgba(0,0,0,.7)}
+#dsu-hero .w{display:inline-block;opacity:0}
+#dsu-hero .in-rise .w{animation:dhrise .7s cubic-bezier(.2,.8,.2,1) forwards;animation-delay:calc(var(--i)*70ms)}
+@keyframes dhrise{from{opacity:0;transform:translateY(.6em);filter:blur(6px)}to{opacity:1;transform:none;filter:none}}
+#dsu-hero .in-pop .w{animation:dhpop .55s cubic-bezier(.3,1.6,.5,1) forwards;animation-delay:calc(var(--i)*80ms)}
+@keyframes dhpop{0%{opacity:0;transform:scale(.2) translateY(.4em)}100%{opacity:1;transform:none}}
+#dsu-hero .in-float .w{animation:dhfloat 1.1s ease-out forwards;animation-delay:calc(var(--i)*110ms)}
+@keyframes dhfloat{from{opacity:0;transform:translateY(1em)}to{opacity:1;transform:none}}
+#dsu-hero .in-wipe .line,#dsu-hero .in-wipe .kick,#dsu-hero .in-wipe .small{clip-path:inset(0 100% 0 0);animation:dhwipe 1s cubic-bezier(.6,.05,.25,1) forwards}
+#dsu-hero .in-wipe .w{opacity:1}
+#dsu-hero .in-wipe .small{animation-delay:.5s}
+@keyframes dhwipe{to{clip-path:inset(0 0 0 0)}}
+#dsu-hero .out{animation:dhout .35s ease forwards}
+@keyframes dhout{to{opacity:0;transform:translateY(-.3em);filter:blur(4px)}}
+#dsu-hero .line em.glint{text-shadow:none;background:linear-gradient(100deg,#ffd36b 0%,#ffd36b 40%,#fff 50%,#ffd36b 60%,#ffd36b 100%);background-size:300% 100%;background-position:100% 0;
+  -webkit-background-clip:text;background-clip:text;color:transparent;animation:dhglint 2.6s ease-in-out .8s infinite}
+@keyframes dhglint{0%,40%{background-position:100% 0}80%,100%{background-position:0 0}}
+#dsu-hero .badges{display:flex;flex-wrap:wrap;gap:5px}
+#dsu-hero .badge{font-family:var(--head2);font-weight:700;font-size:.76rem;letter-spacing:.04em;padding:3px 9px;border-radius:999px;border:1px solid rgba(232,169,44,.5);background:rgba(11,21,48,.6);color:var(--ice);opacity:0;animation:dhpop .5s cubic-bezier(.3,1.6,.5,1) forwards;animation-delay:calc(var(--i)*140ms + .3s)}
+#dsu-hero .badge b{color:var(--gold)}
+#dsu-hero .ctas{display:flex;flex-wrap:wrap;gap:10px}
+#dsu-hero .btn{font-family:var(--head2);font-weight:700;font-size:.9rem;letter-spacing:.05em;text-decoration:none;padding:8px 18px;border-radius:999px;border:2px solid var(--electric)}
+#dsu-hero .btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+#dsu-hero .btn-quote{background:var(--electric);color:var(--navy);box-shadow:0 0 22px rgba(232,169,44,.5)}
+#dsu-hero .btn-svc{color:#ffd36b;background:rgba(11,21,48,.85)}
+#dsu-hero .btn-quote.beat{animation:dhbeat 1.2s ease-in-out 2}
+@keyframes dhbeat{50%{transform:scale(1.07);box-shadow:0 0 36px rgba(242,199,110,.9)}}
+#dsu-hero{position:relative;overflow:hidden;isolation:isolate;aspect-ratio:16/9;width:100%;max-width:100%;max-height:100%;margin:0 auto;border-radius:14px;
+  background:radial-gradient(120% 90% at 50% 20%,#1d3a7a 0%,#16264f 45%,#0b1530 100%);
+  --navy:#0b1530;--electric:#e8a92c;--cyan:#ffd36b;--ice:#f7f0e3;--gold:#e8a92c;--head:"Cormorant Garamond","Playfair Display",Georgia,serif;--head2:"Lato","Source Sans 3",system-ui,sans-serif;
+  font-family:"Lato",system-ui,"Segoe UI",sans-serif;color:var(--ice);font-size:16px;line-height:1.5;container-type:inline-size;text-align:left}
+#dsu-hero *{box-sizing:border-box}
+#dsu-hero .dh-tools{position:absolute;top:10px;right:10px;z-index:3;display:flex;gap:6px}
+#dsu-hero .dh-tools button{font:700 .76rem var(--head2);letter-spacing:.04em;background:rgba(11,21,48,.85);color:var(--ice);border:1px solid rgba(232,169,44,.55);border-radius:999px;padding:6px 11px;cursor:pointer}
+#dsu-hero .dh-tools button:focus-visible{outline:2px solid var(--electric);outline-offset:2px}
+#dsu-hero.dh-full{position:fixed;inset:0;z-index:99999;width:100vw;height:100vh;max-height:none;aspect-ratio:auto;border-radius:0;background:#000}
+#dsu-hero.dh-full video{object-fit:contain}
+@media (orientation:portrait){#dsu-hero.dh-full:not(.dh-locked){inset:auto;width:100vh;height:100vw;top:50%;left:50%;transform:translate(-50%,-50%) rotate(90deg);transform-origin:center}}
+#dsu-hero .dh-turn{display:none}
+@media (orientation:portrait){#dsu-hero.dh-full .dh-turn{display:flex;position:absolute;inset:0;z-index:4;align-items:center;justify-content:center;background:rgba(0,0,0,.55);color:#fff;font:700 1.1rem var(--head2);letter-spacing:.06em;pointer-events:none;animation:dhturn 2.6s ease forwards}}
+@keyframes dhturn{0%,70%{opacity:1}100%{opacity:0}}
+@container (max-width:520px){#dsu-hero .small,#dsu-hero .badges,#dsu-hero .ctas .btn-svc{display:none}#dsu-hero .cap{min-height:3.6em}#dsu-hero .btn{padding:6px 14px;font-size:.8rem}#dsu-hero .dh-tools button{padding:5px 9px;font-size:.68rem}}
+</style>
+
+<section id="dsu-hero" aria-label="Team Justified welcome film">
+  <video id="dh-v" autoplay muted loop playsinline preload="auto" poster="assets/tj-hero-poster.jpg"><source src="assets/tj-hero.mp4" type="video/mp4"></video>
+  <div class="shade" aria-hidden="true"></div>
+  <canvas class="dh-fx" id="dh-fx" aria-hidden="true"></canvas>
+  <div class="ticks" id="dh-ticks" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="dh-turn" aria-hidden="true">📱↻ Turn your phone sideways</div>
+  <div class="dh-tools"><button id="dh-sound" type="button" aria-disabled="true" aria-pressed="false" title="Play the Team Justified jingle">🎵 Music</button><button id="dh-fs" type="button" aria-pressed="false">⛶ Full screen</button></div>
+  <div class="stage">
+    <div class="cap" id="dh-cap" aria-live="polite"></div>
+    <div class="ctas">
+      <a class="btn btn-quote" id="dh-quote" href="#quote">Apply to live here</a>
+      <a class="btn btn-svc" href="#why">Who we serve</a>
+    </div>
+  </div>
+</section>
+
+<script>
+(function(){
+  /* ---------- 7 captions across the 44 s Team Justified welcome film ---------- */
+  var SCENES=[
+    {t:0,  kick:"Team Justified Ministries", line:"Your past does not have to <em>define your future.</em>", small:"Men's re-entry housing in Indianapolis, Indiana.", fx:"motes", style:"in-rise"},
+    {t:6,  kick:"Just-if-I'd never sinned", line:"Team <em class='glint'>Justified!</em>", small:"Redeemed · Restored · Renewed · Empowered", fx:"candle", style:"in-pop"},
+    {t:12, kick:"2 Corinthians 5:17", line:"Old things are passed away; <em>all things are become new.</em>", small:"Therefore if any man be in Christ, he is a new creature.", fx:"crosses", style:"in-wipe"},
+    {t:18, kick:"A place to rebuild", line:"A place to rebuild. <em>A future to believe in.</em>", small:"Safe, clean, structured housing for men coming home.", fx:"motes", style:"in-float"},
+    {t:24, kick:"What we stand on", line:"Faith, not fear. <em>Hope, not judgment.</em>", small:"Just-if-I'd never sinned.", fx:"candle", style:"in-rise"},
+    {t:30, kick:"Housing · Support · Accountability", line:"Second chances, <em>lived out.</em>", small:"", badges:["🏠 Men's re-entry housing","🙏 Faith-based mentoring","📞 (317) 966-5432"], fx:"crosses", style:"in-pop"},
+    {t:36, kick:"Together, we can rebuild lives", line:"Come home to <em class='glint'>Team Justified.</em>", small:"Call or text (317) 966-5432.", fx:"burst", style:"in-wipe"}
+  ];
+  var v=document.getElementById('dh-v'), cap=document.getElementById('dh-cap'), ticks=[].slice.call(document.querySelectorAll('#dh-ticks i')), qb=document.getElementById('dh-quote');
+  var cur=-1, mood="motes", reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function words(html){var d=document.createElement('div'); d.innerHTML=html; var i=0;
+    (function walk(n){[].slice.call(n.childNodes).forEach(function(c){
+      if(c.nodeType===3){var f=document.createDocumentFragment();c.textContent.split(/(\s+)/).forEach(function(p){
+        if(!p) return; if(/^\s+$/.test(p)){f.appendChild(document.createTextNode(p));return;}
+        var s=document.createElement('span');s.className='w';s.style.setProperty('--i',i++);s.textContent=p;f.appendChild(s);});c.parentNode.replaceChild(f,c);}
+      else walk(c);});})(d);
+    return d.innerHTML;}
+  function show(i){
+    var s=SCENES[i]; cur=i; mood=s.fx;
+    ticks.forEach(function(t,k){t.classList.toggle('on',k<=i);});
+    var html='<div class="'+s.style+'" style="display:grid;gap:6px">'+'<div class="kick">'+words(s.kick)+'</div>'+'<p class="line">'+words(s.line)+'</p>'+
+      (s.small?'<p class="small">'+words(s.small)+'</p>':'')+
+      (s.badges?'<div class="badges">'+s.badges.map(function(b,k){return '<span class="badge" style="--i:'+k+'">'+b+'</span>';}).join('')+'</div>':'')+'</div>';
+    var old=cap.firstElementChild;
+    if(old&&!reduce){old.classList.add('out');setTimeout(function(){cap.innerHTML=html;},300);} else cap.innerHTML=html;
+    kickFx(s.fx);
+    if(s.fx==='burst'){qb.classList.remove('beat');void qb.offsetWidth;qb.classList.add('beat');}
+  }
+  function sceneAt(t){var k=0;for(var i=0;i<SCENES.length;i++) if(t>=SCENES[i].t) k=i; return k;}
+  function tick(){var k=sceneAt(v.currentTime||0); if(k!==cur) show(k); requestAnimationFrame(tick);}
+  /* ---------- music: a new jingle is coming; for now the button just says so ---------- */
+  /* the Music button is run by assets/fp-song.js (the Team Justified jingle) */
+  /* ---------- light motes, porch-light sparks and tiny glowing crosses ---------- */
+  var c=document.getElementById('dh-fx'), x=c.getContext&&c.getContext('2d'), hero=document.getElementById('dsu-hero');
+  var W=0,H=0,dpr=Math.min(window.devicePixelRatio||1,2), ps=[], sparks=[];
+  var MOODS={motes:{n:22,k:'mote'},candle:{n:18,k:'spark'},crosses:{n:9,k:'cross'},burst:{n:16,k:'mote'}};
+  function size(){W=hero.offsetWidth;H=hero.offsetHeight;c.width=W*dpr;c.height=H*dpr;x.setTransform(dpr,0,0,dpr,0,0);}
+  function mk(start){var m=MOODS[mood];return{k:m.k,x:Math.random()*W,y:start?Math.random()*H:H+20+Math.random()*40,r:m.k==='cross'?4+Math.random()*4:m.k==='drift'?8+Math.random()*6:1+Math.random()*2.6,
+    sp:(m.k==='drift'?.25:m.k==='spark'?.7:.35)*(.6+Math.random()*.8),ph:Math.random()*6.28,o:.35+Math.random()*.5,rot:Math.random()*6.28};}
+  function spark(px,py,big){sparks.push({x:px,y:py,vx:(Math.random()-.5)*(big?4:1.2),vy:(Math.random()-.5)*(big?4:1.2)-(big?1:.4),life:1,s:big?3:2});}
+  function kickFx(fx){if(!x||reduce) return; if(fx==='burst'){for(var j=0;j<36;j++)spark(W*.5,H*.45,true);} }
+  function draw(p,t){var px=p.x+Math.sin(t*.6+p.ph)*(p.k==='drift'?18:6);x.save();x.globalAlpha=p.o*(.75+.25*Math.sin(t*2+p.ph));
+    if(p.k==='mote'||p.k==='spark'){var g=x.createRadialGradient(px,p.y,0,px,p.y,p.r*4);g.addColorStop(0,p.k==='spark'?'rgba(255,214,140,1)':'rgba(255,240,205,.95)');g.addColorStop(1,'rgba(232,169,44,0)');x.fillStyle=g;x.beginPath();x.arc(px,p.y,p.r*4,0,6.283);x.fill();}
+    else if(p.k==='cross'){x.translate(px,p.y);x.shadowColor='rgba(242,199,110,.9)';x.shadowBlur=10;x.fillStyle='rgba(255,236,190,.9)';var r=p.r;x.fillRect(-r*.18,-r,r*.36,r*2);x.fillRect(-r*.65,-r*.45,r*1.3,r*.34);}
+    else {x.translate(px,p.y);x.rotate(Math.sin(t*.8+p.ph)*.6+p.rot);x.fillStyle='rgba(255,250,240,.55)';x.beginPath();x.ellipse(0,0,p.r*.35,p.r,0,0,6.283);x.fill();x.strokeStyle='rgba(255,255,255,.5)';x.lineWidth=.6;x.beginPath();x.moveTo(0,-p.r);x.lineTo(0,p.r*1.2);x.stroke();}
+    x.restore();}
+  function frame(ts){var t=ts/1000,m=MOODS[mood];x.clearRect(0,0,W,H);
+    while(ps.length<m.n) ps.push(mk(false));
+    for(var i=ps.length-1;i>=0;i--){var p=ps[i];p.y-=p.sp;if(p.y<-30||(ps.length>m.n+6&&p.k!==m.k&&Math.random()<.02)){ps.splice(i,1);continue;}draw(p,t);}
+    if(mood==='candle'&&Math.random()<.4)spark(W*(.2+Math.random()*.6),H*.8,false);
+    for(var s=sparks.length-1;s>=0;s--){var q=sparks[s];q.x+=q.vx;q.y+=q.vy;q.life-=.02;if(q.life<=0){sparks.splice(s,1);continue;}x.globalAlpha=q.life;x.fillStyle='rgba(255,220,150,1)';x.beginPath();x.arc(q.x,q.y,q.s,0,6.283);x.fill();x.globalAlpha=1;}
+    requestAnimationFrame(frame);}
+  if(x&&!reduce){size();for(var i=0;i<MOODS.motes.n;i++)ps.push(mk(true));window.addEventListener('resize',size);requestAnimationFrame(frame);}
+  show(0); requestAnimationFrame(tick);
+})();
+(function(){
+  var h=document.getElementById('dsu-hero'), b=document.getElementById('dh-fs');
+  function set(on){h.classList.toggle('dh-full',on);b.textContent=on?'✕ Close':'⛶ Full screen';b.setAttribute('aria-pressed',String(on));setTimeout(function(){window.dispatchEvent(new Event('resize'));},60);}
+  b.addEventListener('click',function(){
+    var on=!h.classList.contains('dh-full'); set(on);
+    try{
+      if(on&&h.requestFullscreen){ h.requestFullscreen().then(function(){
+          var portrait=window.matchMedia('(orientation:portrait)').matches;
+          var fallback=function(){ if(portrait&&document.fullscreenElement){ try{document.exitFullscreen();}catch(e){} } };
+          if(screen.orientation&&screen.orientation.lock){ screen.orientation.lock('landscape').then(function(){h.classList.add('dh-locked');}).catch(fallback); } else fallback();
+        }).catch(function(){}); }
+      else if(!on){ if(screen.orientation&&screen.orientation.unlock){try{screen.orientation.unlock();}catch(e){}} h.classList.remove('dh-locked'); if(document.fullscreenElement) document.exitFullscreen(); }
+    }catch(e){}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&h.classList.contains('dh-full'))set(false);});
+  document.addEventListener('fullscreenchange',function(){if(!document.fullscreenElement&&h.classList.contains('dh-full')&&!window.matchMedia('(orientation:portrait)').matches)set(false);});
+})();
+</script>
+<!-- ===== END DSU LOCKED HEADER ===== --></div><div class="side"><div class="sub">Start here · Our promise</div><blockquote class="say1"><p>&#8220;Your past does not have to define your future.&#8221;</p><cite>— Team Justified Ministries</cite></blockquote><div class="card c1"><b>🏠 Men&#8217;s re-entry housing</b><span>Safe, clean, structured housing in Indianapolis, Indiana.</span></div><div class="card c2"><b>📞 Call or text</b><span><a href="tel:+13179665432">(317) 966-5432</a> · together, we can rebuild lives.</span></div><div class="card c3"><b>Redeemed · Restored · Renewed · Empowered</b><span>Men&#8217;s Ministry · Re-Entry. Restoration. Purpose.</span></div><div class="row"><a class="btn solid" href="#quote">Apply to live here</a><a class="btn" href="#prayer">Refer a man</a></div></div></div></section><section class="panel " id="p-why" aria-label="Who we serve"><div class="pin"><div class="pg-head"><div class="sub">Stop 2</div><h2>Coming home, step by step</h2><p class="lead">Men returning to the community after incarceration and justice-impacted men. Here&#8217;s how it works.</p></div><div class="pg-body"><div class="split"><figure class="ph "><img src="assets/pics/who2.webp" alt="Sample picture: a man walking out through an open gate toward sunrise" loading="lazy" decoding="async" onerror="this.style.opacity=0"><figcaption>Sample picture · walking out the gate</figcaption></figure><div class="list"><div class="li"><span class="n">1</span><div><b>Reach out</b><span>Call or text (317) 966-5432: from inside, through family, or a case manager.</span></div></div><div class="li"><span class="n">2</span><div><b>Move in</b><span>Safe, clean, structured housing. A real address and a real bed.</span></div></div><div class="li"><span class="n">3</span><div><b>Grow</b><span>Faith-based mentoring and accountability. Faith, not fear.</span></div></div><div class="li"><span class="n">4</span><div><b>Rebuild</b><span>Work, family, faith and a future. Second chances, lived out.</span></div></div><p class="elig">Men with registered sex-offender status are welcome, subject to applicable laws, restrictions and screening.</p></div></div></div></div></section><section class="panel " id="p-faq" aria-label="Questions"><div class="pin"><div class="pg-head"><div class="sub">Stop 3</div><h2>Good questions</h2></div><div class="pg-body"><div class="faq"><div class="qs" role="tablist" aria-label="Questions"><button class="q" role="tab" type="button" aria-selected="true" data-i="0">Who can live here?</button><button class="q" role="tab" type="button" aria-selected="false" data-i="1">I'm on the sex-offender registry. Can I apply?</button><button class="q" role="tab" type="button" aria-selected="false" data-i="2">How do I apply?</button><button class="q" role="tab" type="button" aria-selected="false" data-i="3">What does it cost?</button><button class="q" role="tab" type="button" aria-selected="false" data-i="4">Is this a faith-based program?</button><button class="q" role="tab" type="button" aria-selected="false" data-i="5">What are the house rules?</button><button class="q" role="tab" type="button" aria-selected="false" data-i="6">Can my family call for me?</button><button class="q" role="tab" type="button" aria-selected="false" data-i="7">Where are the houses?</button><button class="q" role="tab" type="button" aria-selected="false" data-i="8">How can I help?</button></div><div class="ans" role="tabpanel" aria-live="polite"><h3 class="fq">Who can live here?</h3><p class="fa">Men returning to the community after incarceration and justice-impacted men. Each man is screened first (David to confirm the steps).</p></div></div></div></div></section><section class="panel " id="p-services" aria-label="What we offer"><div class="pin"><div class="pg-head"><div class="sub">Stop 4</div><h2>What we offer</h2><p class="lead"><span class="note">Housing · Support · Accountability. Sample wording from the Team Justified flyer; David to confirm details.</span></p></div><div class="pg-body"><div class="mins"><div class="min"><img class="" src="assets/pics/off1.webp" alt="Sample picture: a clean, simple bedroom" loading="lazy" decoding="async" onerror="this.style.opacity=0"><div><b>A place to live</b><span>Safe, clean, structured housing</span></div></div><div class="min"><img class="" src="assets/pics/off2.webp" alt="Sample picture: help with a job application" loading="lazy" decoding="async" onerror="this.style.opacity=0"><div><b>Resources and help</b><span>Connections to jobs and services</span></div></div><div class="min"><img class="" src="assets/pics/who4.webp" alt="Sample picture: men studying the Bible around a kitchen table" loading="lazy" decoding="async" onerror="this.style.opacity=0"><div><b>Faith-based mentoring</b><span>Men who walk with you</span></div></div><div class="min"><img class="" src="assets/pics/off3.webp" alt="Sample picture: prayer on the front porch" loading="lazy" decoding="async" onerror="this.style.opacity=0"><div><b>Accountability</b><span>Men who hold you to your word</span></div></div><div class="min"><img class="" src="assets/pics/off4.webp" alt="Sample picture: a key turning in a front door" loading="lazy" decoding="async" onerror="this.style.opacity=0"><div><b>Second chances</b><span>Hope, not judgment</span></div></div><div class="min"><img class="" src="assets/pics/who3.webp" alt="Sample picture: a mentor handing a man his house key" loading="lazy" decoding="async" onerror="this.style.opacity=0"><div><b>Your own key</b><span>A real address and a real bed</span></div></div><div class="min"><img class="" src="assets/pics/gal2.webp" alt="Sample picture: a clean shared kitchen with a long table" loading="lazy" decoding="async" onerror="this.style.opacity=0"><div><b>A shared table</b><span>Meals and Bible study together</span></div></div><div class="min"><img class="" src="assets/pics/who5.webp" alt="Sample picture: a man walking to work at sunrise" loading="lazy" decoding="async" onerror="this.style.opacity=0"><div><b>Back to work</b><span>Work, family, faith and a future</span></div></div></div></div></div></section><section class="panel " id="p-about" aria-label="Our founder &amp; story"><div class="pin"><div class="pg-head"><div class="sub">Stop 5</div><h2>Our founder &amp; our story</h2></div><div class="pg-body"><div class="split"><figure class="ph "><img src="assets/tj-badge.png" alt="The Team Justified badge: a man walking through open prison gates toward a cross" loading="lazy" decoding="async" onerror="this.style.opacity=0"><figcaption>Photo of David coming</figcaption></figure><div class="list"><div><b class="hd pn">David, founder</b><p class="lead">Team Justified Ministries is a men&#8217;s re-entry housing ministry in Indianapolis, Indiana. Together, we can rebuild lives.</p></div><p class="lead l2">David builds homes that rebuild lives: he restores houses and turns them into safe, structured homes for men coming home, and he walks with those men in faith.</p><p class="note">David&#8217;s own welcome message, photo and story go here (David to send).</p><div class="row"><a class="btn" href="#believe">What we stand on</a></div></div></div></div></div></section><section class="panel " id="p-believe" aria-label="What we stand on"><div class="pin"><div class="pg-head"><div class="sub">Stop 6</div><h2>What we stand on</h2><p class="lead">Faith, not fear. Hope, not judgment.</p></div><div class="pg-body"><div class="split"><div class="list"><div class="li"><span class="n">1</span><div><b>Just-if-I&#8217;d never sinned</b><span>Justified by grace: God sees a man in Christ as if he&#8217;d never sinned.</span></div></div><div class="li"><span class="n">2</span><div><b>2 Corinthians 5:17</b><span>&#8220;Therefore if any man be in Christ, he is a new creature: old things are passed away; behold, all things are become new.&#8221; (KJV)</span></div></div><div class="li"><span class="n">3</span><div><b>Faith, not fear</b><span>Hope, not judgment. Second chances, lived out.</span></div></div><div class="li"><span class="n">4</span><div><b>Redeemed · Restored</b><span>Renewed and empowered, together.</span></div></div></div><figure class="ph "><img src="assets/pics/off3.webp" alt="Sample picture: prayer on the front porch" loading="lazy" decoding="async" onerror="this.style.opacity=0"><figcaption>Sample picture · prayer on the porch</figcaption></figure></div></div></div></section><section class="panel " id="p-reviews" aria-label="Stories"><div class="pin"><div class="pg-head"><div class="sub">Stop 7</div><h2>Men rebuilding their lives</h2><p class="lead">Real stories from Team Justified men go here, shared only with their written OK.</p></div><div class="pg-body"><div class="revs"><div class="rev"><span class="tag">Sample story · not a real person</span><p>&#8220;I walked out the gate with one bag. Somebody handed me a key.&#8221;</p><span class="note">Placeholder.</span></div><div class="rev"><span class="tag">Sample story · not a real person</span><p>&#8220;For the first time in years, I had an address to put on a job application.&#8221;</p><span class="note">Placeholder.</span></div><div class="rev"><span class="tag">Sample story · not a real person</span><p>&#8220;They held me accountable. Nobody had ever cared enough to do that.&#8221;</p><span class="note">Placeholder.</span></div></div></div></div></section><section class="panel " id="p-gallery" aria-label="Photos"><div class="pin"><div class="pg-head"><div class="sub">Stop 8</div><h2>A look at Team Justified</h2><p class="lead"><span class="note">Sample pictures for now. Real photos of the houses are coming.</span></p></div><div class="pg-body"><div class="gal"><figure class="ph big gbig"><img src="assets/pics/gal1.webp" alt="Sample picture: a well-kept house with a lit front porch" loading="lazy" decoding="async" onerror="this.style.opacity=0"><figcaption class="gcap">Sample picture: a well-kept house with a lit front porch</figcaption></figure><div class="thumbs" role="group" aria-label="Choose a photo"><button type="button" aria-pressed="true" aria-label="Sample picture: a well-kept house with a lit front porch"><img class="" src="assets/pics/gal1.webp" alt="Sample picture: a well-kept house with a lit front porch" loading="lazy" decoding="async" onerror="this.style.opacity=0"></button><button type="button" aria-pressed="false" aria-label="Sample picture: a clean shared kitchen with a long table"><img class="" src="assets/pics/gal2.webp" alt="Sample picture: a clean shared kitchen with a long table" loading="lazy" decoding="async" onerror="this.style.opacity=0"></button><button type="button" aria-pressed="false" aria-label="Sample picture: a backyard cookout"><img class="" src="assets/pics/gal3.webp" alt="Sample picture: a backyard cookout" loading="lazy" decoding="async" onerror="this.style.opacity=0"></button><button type="button" aria-pressed="false" aria-label="Sample picture: men relaxing in the living room"><img class="" src="assets/pics/gal4.webp" alt="Sample picture: men relaxing in the living room" loading="lazy" decoding="async" onerror="this.style.opacity=0"></button><button type="button" aria-pressed="false" aria-label="Sample picture: a man at a bus stop calling for help coming home"><img class="" src="assets/pics/who1.webp" alt="Sample picture: a man at a bus stop calling for help coming home" loading="lazy" decoding="async" onerror="this.style.opacity=0"></button><button type="button" aria-pressed="false" aria-label="Sample picture: a man walking out through an open gate toward sunrise"><img class="" src="assets/pics/who2.webp" alt="Sample picture: a man walking out through an open gate toward sunrise" loading="lazy" decoding="async" onerror="this.style.opacity=0"></button><button type="button" aria-pressed="false" aria-label="Sample picture: a mentor handing a man his house key"><img class="" src="assets/pics/who3.webp" alt="Sample picture: a mentor handing a man his house key" loading="lazy" decoding="async" onerror="this.style.opacity=0"></button><button type="button" aria-pressed="false" aria-label="Sample picture: men studying the Bible around a kitchen table"><img class="" src="assets/pics/who4.webp" alt="Sample picture: men studying the Bible around a kitchen table" loading="lazy" decoding="async" onerror="this.style.opacity=0"></button><button type="button" aria-pressed="false" aria-label="Sample picture: a man walking to work at sunrise"><img class="" src="assets/pics/who5.webp" alt="Sample picture: a man walking to work at sunrise" loading="lazy" decoding="async" onerror="this.style.opacity=0"></button><button type="button" aria-pressed="false" aria-label="Sample picture: a clean, simple bedroom"><img class="" src="assets/pics/off1.webp" alt="Sample picture: a clean, simple bedroom" loading="lazy" decoding="async" onerror="this.style.opacity=0"></button><button type="button" aria-pressed="false" aria-label="Sample picture: help with a job application"><img class="" src="assets/pics/off2.webp" alt="Sample picture: help with a job application" loading="lazy" decoding="async" onerror="this.style.opacity=0"></button><button type="button" aria-pressed="false" aria-label="Sample picture: prayer on the front porch"><img class="" src="assets/pics/off3.webp" alt="Sample picture: prayer on the front porch" loading="lazy" decoding="async" onerror="this.style.opacity=0"></button></div></div></div></div></section><section class="panel " id="p-extra" aria-label="Get involved"><div class="pin"><div class="pg-head"><div class="sub">Stop 9</div><h2>Get involved</h2><p class="lead">Help rebuild a life. Online giving isn&#8217;t set up yet, so everything starts with a text.</p></div><div class="pg-body"><div class="tools"><div class="tool"><div class="candle" aria-hidden="true"><i></i></div><b>Leave the porch light on</b><span>Pray for a man coming home tonight.</span><button class="btn cdb" type="button" aria-pressed="false">Turn on the light</button></div><div class="tool"><b>💛 Give or donate items</b><span>Bedding, welcome kits, furniture, kitchen items.</span><a class="btn solid" href="sms:+13179665432?&amp;body=Hi%20Team%20Justified%21%20I%27d%20like%20to%20give%20or%20donate%20items.">Text to give</a></div><div class="tool"><b>🛠️ Volunteer</b><span>Mentor, drive, fix up a house, cook a meal, Bible study, job coaching, pray.</span><a class="btn" href="sms:+13179665432?&amp;body=Hi%20Team%20Justified%21%20I%27d%20like%20to%20volunteer.">Text to volunteer</a></div><div class="tool"><b>⛪ Partner churches &amp; employers</b><span>Adopt a house, or hire a man coming home.</span><a class="btn" href="sms:+13179665432?&amp;body=Hi%20Team%20Justified%21%20Our%20church%20or%20business%20would%20like%20to%20partner%20with%20you.">Text to partner</a></div><div class="tool"><b>💬 Spread the word</b><span>Send someone a text with the number.</span><a class="btn" href="sms:?&amp;body=Team%20Justified%20Ministries%3A%20men%27s%20re-entry%20housing%20in%20Indianapolis.%20Call%20or%20text%20%28317%29%20966-5432.">Text a friend</a></div></div></div></div></section><section class="panel " id="p-prayer" aria-label="Refer a man"><div class="pin"><div class="pg-head"><div class="sub">Stop 10</div><h2>Refer a man coming home</h2><p class="lead">For family, chaplains and case managers. It opens a text to Team Justified.</p></div><div class="pg-body"><form class="fpform" data-kind="Referral for Team Justified housing"><label>Your name<input name="Name" autocomplete="name" required></label><label>Your phone<input name="Phone" type="tel" autocomplete="tel" required></label><label class="w2">About him<textarea name="About him" required placeholder="His name, release date, county, how you know him"></textarea></label><label>Does he know you&#8217;re reaching out?<select name="He knows"><option>Yes</option><option>Not yet</option></select></label><span class="hp"><input name="company_website" tabindex="-1" autocomplete="off" aria-hidden="true"></span><div class="w2 row"><button class="btn solid" type="submit">Text the referral 💬</button><span class="note fnote">Opens a text to (317) 966-5432.</span></div><p class="fpok" hidden role="status"></p></form></div></div></section><section class="panel " id="p-contact" aria-label="Contact"><div class="pin"><div class="pg-head"><div class="sub">Stop 11</div><h2>Reach out today</h2><p class="lead">Coming home soon, or know a man who is? Call or text.</p></div><div class="pg-body"><div class="find"><div class="cards"><a class="cl" href="tel:+13179665432"><i>📞</i><div><b>(317) 966-5432</b><span>Tap to call</span></div></a><a class="cl" href="sms:+13179665432"><i>💬</i><div><b>Text (317) 966-5432</b><span>Tap to text</span></div></a><div class="cl"><i>👍</i><div><b>Facebook</b><span>Team Justified Ministries</span></div></div><div class="cl"><i>📍</i><div><b>Indianapolis, Indiana</b><span>House addresses shared once a man is accepted</span></div></div></div><figure class="ph "><img src="assets/pics/who1.webp" alt="Sample picture: a man at a bus stop calling for help coming home" loading="lazy" decoding="async" onerror="this.style.opacity=0"><figcaption>Sample picture · reach out</figcaption></figure></div></div></div></section><section class="panel " id="p-quote" aria-label="Apply to live here"><div class="pin"><div class="pg-head"><div class="sub">Stop 12</div><h2>Apply to live here</h2><p class="lead">Your phone&#8217;s text messages open with your words ready to send. Nothing is stored on this page.</p></div><div class="pg-body"><form class="fpform" data-kind="Applying for Team Justified housing"><label>Your name<input name="Name" autocomplete="name" required placeholder="First name is fine"></label><label>Your phone<input name="Phone" type="tel" autocomplete="tel" required></label><label>When do you need housing?<select name="Housing needed"><option>Right now</option><option>Within 30 days</option><option>1 to 3 months</option><option>Release date not set yet</option></select></label><label>Who is reaching out?<select name="Reaching out"><option>Me, for myself</option><option>Family for him</option><option>Case manager or chaplain</option></select></label><label class="w2">Anything we should know? (optional)<textarea name="Note" placeholder="Release date, county, anything we should know"></textarea></label><span class="hp"><input name="company_website" tabindex="-1" autocomplete="off" aria-hidden="true"></span><div class="w2 row"><button class="btn solid" type="submit">Text it to Team Justified 💬</button><span class="note fnote">Opens a text to (317) 966-5432. Don&#8217;t send private legal or medical details by text.</span></div><p class="fpok" hidden role="status"></p></form></div></div></section><section class="panel " id="p-areas" aria-label="Where we are"><div class="pin"><div class="pg-head"><div class="sub">Destination</div><h2>Where we are: Indianapolis</h2></div><div class="pg-body"><div class="find"><figure class="ph "><img src="assets/pics/where.webp" alt="Sample picture: the Indianapolis skyline at sunrise" loading="lazy" decoding="async" onerror="this.style.opacity=0"><figcaption>Sample picture · Indianapolis</figcaption></figure><div class="cards"><div class="cl"><i>📍</i><div><b>Indianapolis, Indiana</b><span>Men&#8217;s re-entry housing (David to confirm the areas served)</span></div></div><div class="cl"><i>🏠</i><div><b>Addresses shared once accepted</b><span>To protect the men who live there.</span></div></div><div class="cl"><i>🙏</i><div><b>Mentoring in every house</b><span>Faith-based mentoring and accountability.</span></div></div><a class="btn solid" href="tel:+13179665432">📞 Call (317) 966-5432</a></div></div></div></div></section>
+  </div>
+</main>
+<nav class="road" id="road" aria-label="The road home: every stop is a part of Team Justified">
+  <div class="hills" id="hills" aria-hidden="true"></div>
+  <svg id="rsvg" aria-hidden="true"><path id="rbase" fill="none" stroke="#1a2340" stroke-width="22" stroke-linecap="round"/><path id="redge" fill="none" stroke="rgba(239,230,210,.25)" stroke-width="24" stroke-linecap="round" style="mix-blend-mode:screen"/><path id="rdone" fill="none" stroke="rgba(242,199,110,.35)" stroke-width="22" stroke-linecap="round"/><path id="rline" fill="none" stroke="#ffd36b" stroke-width="2" stroke-dasharray="10 9"/></svg>
+  <button class="stop" type="button" data-i="0" aria-label="Stop 1: Welcome">1</button><span class="slbl" aria-hidden="true">Welcome</span><button class="stop" type="button" data-i="1" aria-label="Stop 2: Who we serve">2</button><span class="slbl" aria-hidden="true">Who</span><button class="stop" type="button" data-i="2" aria-label="Stop 3: Good questions">3</button><span class="slbl" aria-hidden="true">Questions</span><button class="stop" type="button" data-i="3" aria-label="Stop 4: What we offer">4</button><span class="slbl" aria-hidden="true">Offer</span><button class="stop" type="button" data-i="4" aria-label="Stop 5: Our founder &amp; story">5</button><span class="slbl" aria-hidden="true">Founder</span><button class="stop" type="button" data-i="5" aria-label="Stop 6: What we stand on">6</button><span class="slbl" aria-hidden="true">Beliefs</span><button class="stop" type="button" data-i="6" aria-label="Stop 7: Stories">7</button><span class="slbl" aria-hidden="true">Stories</span><button class="stop" type="button" data-i="7" aria-label="Stop 8: Photos">8</button><span class="slbl" aria-hidden="true">Photos</span><button class="stop" type="button" data-i="8" aria-label="Stop 9: Get involved">9</button><span class="slbl" aria-hidden="true">Help</span><button class="stop" type="button" data-i="9" aria-label="Stop 10: Refer a man">10</button><span class="slbl" aria-hidden="true">Refer</span><button class="stop" type="button" data-i="10" aria-label="Stop 11: Contact">11</button><span class="slbl" aria-hidden="true">Contact</span><button class="stop" type="button" data-i="11" aria-label="Stop 12: Apply to live here">12</button><span class="slbl" aria-hidden="true">Apply</span><button class="stop dest" type="button" data-i="12" aria-label="Destination: Where we are">🏠</button><span class="slbl dest" aria-hidden="true">Home</span>
+  <div class="car" id="car" aria-hidden="true"><span class="beam"></span><svg viewBox="0 0 34 18" width="34" height="18"><rect x="1" y="2" width="31" height="14" rx="6" fill="#2f6fe0" stroke="#ffd36b" stroke-width="1"/><rect x="16" y="4" width="8" height="10" rx="2" fill="#122046" opacity=".85"/><rect x="5" y="4.5" width="5" height="9" rx="2" fill="#122046" opacity=".7"/><rect x="29" y="3" width="3" height="3" rx="1" fill="#fff3c4"/><rect x="29" y="12" width="3" height="3" rx="1" fill="#fff3c4"/></svg></div>
+</nav>
+<div class="sendoff"><q>Together, we can rebuild lives.</q><span>— Team Justified Ministries</span></div>
+<footer><span class="vlabel">Example 08 · The Road Home</span><span class="addr">Men&#8217;s re-entry housing · Indianapolis, IN</span><a href="tel:+13179665432">(317) 966-5432</a><span class="cr">© 2026 Team Justified Ministries · Website by <b>Creative Dawn</b> · Matthias Love</span></footer>
+<script>
+(function(){
+  var ORDER=["home", "why", "faq", "services", "about", "believe", "reviews", "gallery", "extra", "prayer", "contact", "quote", "areas"], NAMES={"home": "Welcome", "why": "Who we serve", "faq": "Good questions", "services": "What we offer", "about": "Our founder & story", "believe": "What we stand on", "reviews": "Stories", "gallery": "Photos", "extra": "Get involved", "prayer": "Refer a man", "contact": "Contact", "quote": "Apply to live here", "areas": "Where we are"};
+  var road=document.getElementById('road'), svg=document.getElementById('rsvg'), base=document.getElementById('rbase'), edge=document.getElementById('redge'), done=document.getElementById('rdone'), line=document.getElementById('rline');
+  var stops=[].slice.call(document.querySelectorAll('.stop')), lbls=[].slice.call(document.querySelectorAll('.slbl')), car=document.getElementById('car'), sign=document.getElementById('sign');
+  var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var W=0,H=0,TOT=0,POS=0,cur=-1,anim=0,LEN=[];
+  /* the road is redrawn to the real size of the strip, so it never stretches */
+  function build(){ W=road.clientWidth; H=road.clientHeight; svg.setAttribute('viewBox','0 0 '+W+' '+H);
+    var y=function(f){return (f*H).toFixed(1);}, x=function(f){return (f*W).toFixed(1);};
+    var d='M'+x(.02)+','+y(.62)+' C'+x(.09)+','+y(.12)+' '+x(.16)+','+y(.18)+' '+x(.24)+','+y(.5)+' S'+x(.38)+','+y(.9)+' '+x(.47)+','+y(.52)+' S'+x(.6)+','+y(.12)+' '+x(.7)+','+y(.45)+' S'+x(.83)+','+y(.88)+' '+x(.93)+','+y(.42);
+    [base,edge,done,line].forEach(function(p){p.setAttribute('d',d);}); TOT=base.getTotalLength(); LEN=[];
+    var lw=W<520?16:22; base.setAttribute('stroke-width',lw); done.setAttribute('stroke-width',lw); edge.setAttribute('stroke-width',lw+3);
+    stops.forEach(function(s,i){var L0=W<520?24:30, L=L0+(TOT-L0)*i/(stops.length-1); LEN.push(L); var p=base.getPointAtLength(L); s.style.left=p.x+'px'; s.style.top=p.y+'px';
+      var lb=lbls[i]; lb.style.left=p.x+'px'; if(p.y<H/2){lb.style.top=(p.y+16)+'px';} else {lb.style.top=(p.y-30)+'px';}});
+    if(cur>=0){POS=park(cur); place(POS);} }
+  function park(i){return Math.max(0,LEN[i]-(W<520?20:26));}
+  function place(L){ var p=base.getPointAtLength(L), q=base.getPointAtLength(Math.min(TOT,L+1)), r=base.getPointAtLength(Math.max(0,L-1));
+    var a=Math.atan2(q.y-r.y,q.x-r.x)*180/Math.PI; car.style.transform='translate('+p.x+'px,'+p.y+'px) rotate('+a+'deg)';
+    done.setAttribute('stroke-dasharray',L+' '+TOT); document.getElementById('hills').style.transform='translateX('+(-L/TOT*4)+'%)'; }
+  function drive(to){ cancelAnimationFrame(anim); var from=POS, t0=performance.now(), dur=reduce?0:Math.min(1400,350+Math.abs(to-from)*1.4);
+    (function step(t){var k=dur?Math.min(1,(t-t0)/dur):1; k=k<.5?2*k*k:1-Math.pow(-2*k+2,2)/2; POS=from+(to-from)*k; place(POS); if(k<1) anim=requestAnimationFrame(step);})(t0); }
+  function go(i){ if(i===cur) return; var rev=i<cur;
+    document.querySelectorAll('.panel').forEach(function(p){p.classList.remove('on','rev');});
+    var el=document.getElementById('p-'+ORDER[i]); el.classList.add('on'); if(rev) el.classList.add('rev');
+    stops.forEach(function(s,k){s.setAttribute('aria-current',String(k===i)); s.classList.toggle('done',k<i); lbls[k].classList.toggle('cur',k===i);});
+    cur=i; var last=i===ORDER.length-1, left=ORDER.length-1-i;
+    document.getElementById('shk').textContent=last?'ARRIVE':(i===0?'START':'STOP'); document.getElementById('shn').textContent=last?'🏠':String(i+1);
+    document.getElementById('wn').textContent=last?'Welcome home!':NAMES[ORDER[i]];
+    document.getElementById('wx').textContent=last?'Team Justified · Indianapolis, Indiana':('Next: '+NAMES[ORDER[i+1]]+' · '+left+(left===1?' stop':' stops')+' to home');
+    sign.classList.toggle('arrived',last);
+    document.getElementById('fw').disabled=false; document.getElementById('bk').disabled=i===0;
+    if(LEN.length) drive(park(i));
+    window.FP_VIDEO&&FP_VIDEO(ORDER[i]==='home');
+  }
+  stops.forEach(function(s,i){s.addEventListener('click',function(){go(i);});});
+  document.getElementById('fw').addEventListener('click',function(){go((cur+1)%ORDER.length);});
+  document.getElementById('bk').addEventListener('click',function(){if(cur>0) go(cur-1);});
+  document.addEventListener('keydown',function(e){if(e.target.closest('input,textarea,select'))return;
+    if(e.key==='ArrowRight') go((cur+1)%ORDER.length); else if(e.key==='ArrowLeft'&&cur>0) go(cur-1);});
+  window.FP_GO=function(k){var i=ORDER.indexOf(k); if(i>=0) go(i);};
+  window.addEventListener('resize',build);
+  go(0); build();
+})();
+</script>
+
+<script>
+(function(){
+  /* FAQ (works for every copy of the questions box) */
+  var FQ=[["Who can live here?", "Men returning to the community after incarceration and justice-impacted men. Each man is screened first (David to confirm the steps)."], ["I'm on the sex-offender registry. Can I apply?", "Yes, you're welcome to apply. Men with registered sex-offender status are welcome, subject to applicable laws, restrictions and screening. Some houses can't take every man because of state rules about where registrants may live. Call and ask."], ["How do I apply?", "Call or text (317) 966-5432, or use Apply to live here. Family members and case managers can reach out for a man still inside."], ["What does it cost?", "Ask when you call. David to confirm rent and what's included."], ["Is this a faith-based program?", "Yes. Team Justified is a men's ministry built on faith-based mentoring and accountability. Faith, not fear. Hope, not judgment."], ["What are the house rules?", "Structured housing with clear expectations, built to help men stay on track. David to confirm the house rules."], ["Can my family call for me?", "Yes. Family, friends, chaplains and case managers can call or text (317) 966-5432 on a man's behalf."], ["Where are the houses?", "In Indianapolis, Indiana. Exact addresses are shared once a man is accepted, to protect the men who live there."], ["How can I help?", "Pray, give, mentor, or refer a man coming home. See Get involved, or call (317) 966-5432."]];
+  document.querySelectorAll('.faq').forEach(function(box){var bs=box.querySelectorAll('.q');bs.forEach(function(b){b.addEventListener('click',function(){bs.forEach(function(x){x.setAttribute('aria-selected','false');});b.setAttribute('aria-selected','true');var f=FQ[+b.dataset.i];box.querySelector('.fq').textContent=f[0];box.querySelector('.fa').textContent=f[1];});});});
+  /* gallery */
+  document.querySelectorAll('.gal').forEach(function(g){var big=g.querySelector('.gbig'),bs=g.querySelectorAll('.thumbs button');bs.forEach(function(b){b.addEventListener('click',function(){bs.forEach(function(x){x.setAttribute('aria-pressed','false');});b.setAttribute('aria-pressed','true');
+    var s=b.querySelector('img'),im=big.querySelector('img');im.style.opacity=1;im.src=s.src;im.alt=s.alt;g.querySelector('.gcap').textContent=s.alt;});});});
+  /* porch light (prayer) */
+  document.querySelectorAll('.cdb').forEach(function(cb){cb.addEventListener('click',function(){var c=cb.parentNode.querySelector('.candle'),on=!c.classList.contains('lit');c.classList.toggle('lit',on);cb.setAttribute('aria-pressed',String(on));cb.textContent=on?'Porch light on · praying with you':'Turn on the light';});});
+})();
+/* Links like href="#quote" (the film's "Apply to live here" button) open that part using this design's own navigation. */
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(!a)return;var k=a.getAttribute('href').slice(1);if(k&&window.FP_GO){e.preventDefault();FP_GO(k);}});
+/* Apply / refer forms: open the visitor's text messages to Team Justified (nothing is stored or sent by this page). */
+document.querySelectorAll('form.fpform').forEach(function(f){
+  f.addEventListener('submit',function(e){e.preventDefault();if(f.querySelector('.hp input')&&f.querySelector('.hp input').value)return;
+    var bad=null;f.querySelectorAll('[required]').forEach(function(el){var ok=String(el.value).trim()!=='';el.setAttribute('aria-invalid',String(!ok));if(!ok&&!bad)bad=el;});
+    var ok=f.querySelector('.fpok');
+    if(bad){if(ok){ok.hidden=false;ok.textContent='Please fill in the boxes so Team Justified can reach you.';}bad.focus();return;}
+    var d=new FormData(f),lines=[f.getAttribute('data-kind')||'Message'];
+    d.forEach(function(v,k){if(k!=='company_website'&&String(v).trim())lines.push(k+': '+v);});
+    lines.push('(from the Team Justified website)');
+    if(ok){ok.hidden=false;ok.innerHTML='Your text messages are opening with your words ready. Press send, and Team Justified will reach out. Rather talk? Call <a href="tel:+13179665432">(317) 966-5432</a>.';}
+    try{location.href='sms:+13179665432?&body='+encodeURIComponent(lines.join('\n'));}catch(_){}
+  });
+});
+/* the welcome film only plays while the welcome part is showing */
+window.FP_VIDEO=function(on){var v=document.getElementById('dh-v');if(!v)return;if(on){var p=v.play();if(p&&p.catch)p.catch(function(){});}else v.pause();};
+</script>
+<script type="application/json" id="dsu-elements">[{"id": "c08-road-map", "name": "Road-home menu", "what": "A winding road runs along the bottom of the page with numbered stops; a little car drives to whichever stop you tap, the road behind it lights up gold, and the road ends at the house.", "does": "Turns the website into the trip home: every stop is a part of Team Justified, and the last stop is a place to live in Indianapolis."}, {"id": "c08-road-sign", "name": "Overhead road sign", "what": "A highway-style sign at the top shows the stop you're at, the next stop, and how many stops are left to home, with Back and Drive-on buttons; it turns gold when you arrive.", "does": "Always tells visitors where they are and invites them one step closer to home."}, {"id": "c08-porch-light", "name": "Leave the porch light on", "what": "A small light that glows with a flickering flame when tapped.", "does": "Gives someone a quiet moment to pray for a man coming home tonight."}, {"id": "c08-apply", "name": "Apply / refer by text", "what": "A short form (name, phone, when housing is needed) that opens a text to Team Justified.", "does": "Lets a man, or his family or case manager, reach Team Justified in one tap, with nothing stored on the page."}]</script>
+<script src="mix/man/registry.js"></script><script src="mix/man/c08.js?v=1"></script><script src="mix/mixkit.js?v=21"></script>
+<script src="assets/fp-song.js?v=3"></script>
+<script src="assets/fp-fx.js?v=1" data-fx="chains"></script>
+<script src="assets/cd-credit.js?v=2" defer></script>
+<script src="assets/fp-nav.js?v=4" defer></script>
+<script src="voice/c08.js?v=1"></script>
+<script src="assets/fp-voice.js?v=1" defer></script>
+</body>
+</html>
