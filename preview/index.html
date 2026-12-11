@@ -44,7 +44,7 @@ html,body{height:100%;overflow:hidden;background:#05060b;color:var(--ink);font:4
 .hinge{position:absolute;left:-3%;width:8%;height:14%;border-radius:8px;background:linear-gradient(90deg,#2b2f3b,#8b92a3,#2b2f3b);box-shadow:0 4px 10px rgba(0,0,0,.6)}
 .plate{position:absolute;left:50%;bottom:9%;transform:translateX(-50%);font:900 calc(var(--d)*.028) "Lato";letter-spacing:.3em;color:#2b2112;background:linear-gradient(#ffe39a,#c99428);padding:.4em 1.1em;border-radius:4px;box-shadow:0 3px 8px rgba(0,0,0,.6);white-space:nowrap}
 /* Ami */
-.ami{position:absolute;z-index:4;height:min(86vh,calc(var(--d)*1.25));bottom:4vh;left:50%;transform:translate(-50%,40px) scale(.6);opacity:0;filter:drop-shadow(0 0 40px rgba(255,190,60,.7));transition:transform 1.4s cubic-bezier(.2,.9,.2,1) 3.4s,opacity 1s 3.4s;pointer-events:none}
+.ami{position:absolute;z-index:4;height:min(86vh,calc(var(--d)*1.25));bottom:4vh;left:50%;transform:translate(-50%,40px) scale(.6);opacity:0;filter:drop-shadow(0 0 40px rgba(255,190,60,.7));transition:transform 1.2s cubic-bezier(.2,.9,.2,1) 1.6s,opacity .8s 1.6s;pointer-events:none}
 .open .ami{transform:translate(-50%,0) scale(1);opacity:1}
 .ami.talk{animation:glow .5s ease-in-out infinite alternate}
 @keyframes glow{to{filter:drop-shadow(0 0 70px rgba(190,120,255,.85))}}
@@ -85,7 +85,7 @@ html,body{height:100%;overflow:hidden;background:#05060b;color:var(--ink);font:4
  </div>
  <img class="ami" id="ami" src="assets/ami-suit.webp" alt="Ami, a glowing gold figure in a purple suit">
 </div>
-<button class="tap" id="tap" type="button">🔓 Tap to open your vault</button>
+<button class="tap" id="tap" type="button">🔓 Tap to open your vault · Ami is waiting inside</button>
 <div class="say" id="say"><b>AMI</b><span id="line">David! Welcome home. This is Team Justified, built just for you. Your logo, your film, your jingle, and a whole crew of helpers. Step inside and look around. Nothing here is public yet, so play all you want.</span></div>
 <nav class="go">
  <a class="btn pri" href="c00.html">Enter your site ›</a>
@@ -109,7 +109,7 @@ function open(){if(opened)return;opened=true;document.body.classList.add('open')
  tone(180,.25,'square',.12);tone(140,.3,'square',.1,.5);tone(110,.35,'square',.1,1);
  document.querySelectorAll('.bolt').forEach(function(x){x.style.transform='rotate('+x.dataset.a+'deg) translateX(230%)'});
  tone(70,1.2,'sawtooth',.12,1.5);tone(523,1.4,'sine',.08,3.2);tone(784,1.6,'sine',.06,3.5);
- setTimeout(burst,3300);setTimeout(speak,4400);}
+ setTimeout(burst,1600);setTimeout(speak,2600);}
 document.getElementById('tap').onclick=open;document.getElementById('door').onclick=open;
 /* gold dust */
 var c=document.getElementById('dust'),x=c.getContext('2d'),W,H,P=[];function rs(){W=c.width=innerWidth;H=c.height=innerHeight}rs();addEventListener('resize',rs);
