@@ -1,4 +1,11 @@
-# Private preview for David: never indexed, always fresh
+# Private preview: only David and Matthias get in (one password for both for now)
+AuthType Basic
+AuthName "Team Justified private preview"
+AuthUserFile /home/u120599302/domains/teamjustified.com/public_html/preview/.htpasswd
+Require valid-user
+<Files ".htpasswd">
+  Require all denied
+</Files>
 <IfModule mod_headers.c>
   Header set X-Robots-Tag "noindex, nofollow, noarchive"
   <FilesMatch "\.html?$">
