@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Team Justified! Ministries · Men's Re-Entry Housing, Indianapolis · New site under construction</title>
+<meta name="description" content="Team Justified! Men's re-entry housing in Indianapolis. Housing, support, accountability, second chances. Our new website is under construction. Watch our film or call 317-966-5432.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Team Justified! · Your past does not have to define your future.">
+<meta property="og:description" content="Men's re-entry housing in Indianapolis. Our new website is being built right now. Watch the film, and call or text 317-966-5432.">
+<meta property="og:image" content="https://teamjustified.com/assets/tj-film-v2-card.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:url" content="https://teamjustified.com/">
+<link rel="canonical" href="https://teamjustified.com/">
+<meta name="theme-color" content="#0b1530">
+<link rel="icon" href="assets/tj-mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Lato:wght@400;700;900&family=Kaushan+Script&display=swap">
+<style>
+:root{--bg:#0b1530;--ink:#f7f3ea;--gold:#e8a92c;--gold2:#ffd36b;--blue:#2f6fe0;--sky:#8fb4ff;color-scheme:dark}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;overflow:hidden;background:var(--bg);color:var(--ink);font:400 16px/1.45 Lato,system-ui,sans-serif}
+.bg{position:fixed;inset:-4%;background:url(assets/tj-header-1600.jpg) center/cover;filter:blur(14px) saturate(1.2) brightness(.42);transform:scale(1.06);animation:drift 24s ease-in-out infinite alternate}
+@keyframes drift{to{transform:scale(1.12) translate(-1.5%,1%)}}
+.shade{position:fixed;inset:0;background:radial-gradient(120% 80% at 50% 10%,rgba(22,38,79,.25),rgba(6,12,28,.92) 75%)}
+.tape{position:fixed;left:-10%;right:-10%;height:30px;background:repeating-linear-gradient(-45deg,#ffd36b 0 26px,#141414 26px 52px);box-shadow:0 4px 18px rgba(0,0,0,.6);display:flex;align-items:center;justify-content:center;font:900 13px Lato;letter-spacing:.35em;color:#141414;z-index:3;overflow:hidden;white-space:nowrap}
+.tape span{background:var(--gold2);padding:2px 14px;border-radius:3px}
+.tape.t1{top:0;transform:rotate(-1.2deg) translateY(-4px)}.tape.t2{bottom:0;transform:rotate(.8deg) translateY(4px)}
+#app{position:fixed;inset:0;z-index:2;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);grid-template-rows:1fr auto;gap:clamp(14px,3vw,40px);align-items:center;padding:calc(38px + env(safe-area-inset-top)) clamp(14px,4vw,56px) calc(48px + env(safe-area-inset-bottom))}
+.left{display:flex;flex-direction:column;gap:clamp(8px,1.6vh,16px);min-width:0}
+.badge{width:min(100%,440px);border-radius:18px;border:2px solid rgba(232,169,44,.5);filter:drop-shadow(0 10px 30px rgba(0,0,0,.6));animation:rise .9s cubic-bezier(.2,.8,.2,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(18px) scale(.97)}}
+.uc{display:inline-flex;align-items:center;gap:10px;align-self:flex-start;font:900 12px Lato;letter-spacing:.24em;text-transform:uppercase;color:#141414;background:linear-gradient(135deg,var(--gold2),var(--gold));padding:8px 14px;border-radius:999px;box-shadow:0 0 24px rgba(232,169,44,.45)}
+.uc i{width:9px;height:9px;border-radius:50%;background:#141414;animation:blink 1.1s steps(2) infinite}@keyframes blink{50%{opacity:.15}}
+h1{font:400 clamp(26px,4.6vh,48px)/1.05 "Archivo Black",sans-serif}
+h1 em{font-style:normal;color:var(--gold2)}
+.quote{font:400 clamp(20px,3.2vh,32px)/1.15 "Kaushan Script",cursive;color:var(--sky)}
+.lead{color:#d8dff0;max-width:46ch;font-size:clamp(14px,1.9vh,17px)}
+.pills{display:flex;flex-wrap:wrap;gap:6px}.pills b{font:900 11px Lato;letter-spacing:.14em;text-transform:uppercase;border:1px solid rgba(232,169,44,.6);border-radius:999px;padding:5px 10px;color:var(--gold2);background:rgba(11,21,48,.6)}
+.row{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;gap:8px;font:900 15px Lato;text-decoration:none;padding:13px 20px;border-radius:999px;border:2px solid var(--gold);color:var(--ink);background:rgba(11,21,48,.85);cursor:pointer}
+.btn.pri{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#1a1208;border:0;box-shadow:0 0 30px rgba(232,169,44,.4)}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.right{display:flex;flex-direction:column;gap:10px;min-width:0;align-items:center}
+.film{position:relative;width:100%;max-width:760px;aspect-ratio:16/9;border-radius:18px;overflow:hidden;border:2px solid rgba(232,169,44,.6);box-shadow:0 0 50px rgba(232,169,44,.25),0 20px 60px rgba(0,0,0,.6);background:#000}
+.film video{width:100%;height:100%;object-fit:cover;display:block}
+.cap{font:700 12px Lato;letter-spacing:.18em;text-transform:uppercase;color:var(--gold2)}
+.crew{position:relative;width:100%;max-width:760px;height:clamp(64px,11vh,110px)}
+.crew img{position:absolute;bottom:0;height:100%;filter:drop-shadow(0 6px 10px rgba(0,0,0,.6));transform-origin:bottom center}
+.crew .c1{left:2%;animation:ham 1.1s ease-in-out infinite}
+.crew .c2{left:22%;animation:bob 2.6s ease-in-out infinite}
+.crew .c3{left:42%;animation:bob 3s ease-in-out .4s infinite}
+.crew .c4{left:61%;animation:bob 2.8s ease-in-out .8s infinite}
+.crew .c5{left:80%;animation:sway 3.4s ease-in-out infinite}
+@keyframes ham{0%,100%{transform:rotate(-14deg)}45%{transform:rotate(16deg)}}
+@keyframes bob{50%{transform:translateY(-10px)}}
+@keyframes sway{50%{transform:rotate(5deg)}}
+.prog{width:100%;max-width:760px}.prog div{height:8px;border-radius:5px;background:rgba(255,255,255,.1);overflow:hidden}.prog div i{display:block;height:100%;width:0;background:repeating-linear-gradient(-45deg,var(--gold2) 0 10px,var(--gold) 10px 20px);animation:fill 2.4s cubic-bezier(.2,.8,.2,1) .4s forwards}
+@keyframes fill{to{width:62%}}
+.prog small{display:flex;justify-content:space-between;font:700 11px Lato;letter-spacing:.12em;text-transform:uppercase;color:#9aa7c4;margin-top:4px}
+footer{grid-column:1/-1;align-self:end;text-align:center;font-size:11px;color:#b7c2dc}
+footer a{color:var(--gold2)}
+@media (max-width:860px){
+ #app{grid-template-columns:minmax(0,1fr);grid-template-rows:none;align-content:center;gap:10px;padding-top:calc(40px + env(safe-area-inset-top))}
+ .badge{width:min(58vw,230px);align-self:center}
+ .left{align-items:center;text-align:center}.uc{align-self:center}.pills,.row{justify-content:center}
+ .lead,.quote{display:none}
+ .right{order:2}
+ .film{aspect-ratio:16/9}
+ .crew{height:56px}
+ footer{order:10;font-size:10px}
+ footer .v{display:none}
+ .left .row{order:9}
+ h1{font-size:clamp(20px,3.4vh,30px)}
+}
+@media (max-width:860px) and (max-height:700px){.pills,.crew{display:none}.badge{width:min(60vw,220px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.prog div i{width:62%}}
+</style>
+</head>
+<body>
+<div class="bg"></div><div class="shade"></div>
+<div class="tape t1"><span>UNDER CONSTRUCTION · NEW WEBSITE COMING SOON · UNDER CONSTRUCTION</span></div>
+<main id="app">
+ <section class="left">
+  <img class="badge" src="assets/tj-logo-art.jpg" alt="Team Justified! Men's ministry: re-entry, restoration, purpose. Just-if-I'd never sinned.">
+  <span class="uc"><i></i>New website under construction</span>
+  <h1>Men's re-entry housing in <em>Indianapolis.</em></h1>
+  <p class="quote">"Your past does not have to define your future."</p>
+  <p class="lead">Safe, clean, structured housing with support, accountability and hope for a successful future. Our full website is being built right now. In the meantime, watch our story and reach out. We answer.</p>
+  <div class="pills"><b>Housing</b><b>Support</b><b>Accountability</b><b>Second chances</b></div>
+  <div class="row">
+   <a class="btn pri" href="tel:+13179665432">📞 Call 317-966-5432</a>
+   <a class="btn" href="sms:+13179665432">💬 Text us</a>
+  </div>
+ </section>
+ <section class="right">
+  <div class="film"><video id="v" playsinline controls preload="metadata" poster="assets/tj-film-v2-poster-logo.jpg"></video></div>
+  <span class="cap">▶ Watch the Team Justified story</span>
+  <div class="crew" aria-hidden="true">
+   <img class="c1" src="assets/cast/hammer.webp" alt=""><img class="c2" src="assets/cast/brick.webp" alt=""><img class="c3" src="assets/cast/keys.webp" alt=""><img class="c4" src="assets/cast/gate.webp" alt=""><img class="c5" src="assets/cast/sign.webp" alt="">
+  </div>
+  <div class="prog"><div><i></i></div><small><span>Building the new site</span><span>Opening soon</span></small></div>
+ </section>
+ <footer><span class="v">2 Corinthians 5:17 · Faith, not fear · Hope, not judgment · Freedom, not the end.<br></span>© Team Justified! Ministries · Website by <a href="https://leaderofvisionempoweringothers.com/" target="_blank" rel="noopener">Creative Dawn</a></footer>
+</main>
+<div class="tape t2"><span>TOGETHER, WE CAN REBUILD LIVES · 317-966-5432</span></div>
+<script>
+(function(){var v=document.getElementById('v'),tall=matchMedia('(max-width:860px)').matches&&innerHeight>innerWidth;
+/* the phone cut is vertical, so it only fits a tall box; keep the wide film everywhere so the layout never scrolls */
+v.src='assets/tj-film-v2.mp4';
+function fit(){var a=document.getElementById('app');a.style.zoom=1;var z=1;while(a.scrollHeight>a.clientHeight+1&&z>.55){z-=.04;a.style.zoom=z}}
+addEventListener('resize',fit);addEventListener('load',fit);fit();})();
+</script>
+</body>
+</html>
