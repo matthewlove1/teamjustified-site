@@ -75,6 +75,17 @@ footer a{color:var(--gold2)}
 }
 @media (max-width:860px) and (max-height:700px){.pills,.crew{display:none}.badge{width:min(60vw,220px)}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}.prog div i{width:62%}}
+#vaultgo{position:fixed;right:0;top:50%;transform:translateY(-50%);z-index:50;display:flex;flex-direction:column;align-items:center;gap:10px;padding:16px 10px 18px;text-decoration:none;color:#1a1208;
+background:linear-gradient(180deg,#ffe39a,#e8a92c 55%,#b97a14);border:1px solid #fff1c4;border-right:0;border-radius:18px 0 0 18px;box-shadow:0 0 0 3px rgba(11,21,48,.6),0 0 34px rgba(255,211,107,.55),-8px 12px 30px rgba(0,0,0,.55);animation:vgpulse 2.6s ease-in-out infinite}
+#vaultgo svg{width:44px;height:44px;animation:vgspin 7s linear infinite;filter:drop-shadow(0 2px 4px rgba(0,0,0,.4))}
+#vaultgo span{writing-mode:vertical-rl;transform:rotate(180deg);font:900 13px/1 Lato,sans-serif;letter-spacing:.14em;text-transform:uppercase}
+#vaultgo small{writing-mode:vertical-rl;transform:rotate(180deg);font:700 10px/1 Lato,sans-serif;letter-spacing:.1em;opacity:.8}
+#vaultgo:hover,#vaultgo:focus-visible{padding-right:16px;outline:none;box-shadow:0 0 0 3px #fff4d6,0 0 50px rgba(255,211,107,.85)}
+@keyframes vgpulse{50%{box-shadow:0 0 0 3px rgba(11,21,48,.6),0 0 54px rgba(255,211,107,.9),-8px 12px 30px rgba(0,0,0,.55)}}
+@keyframes vgspin{to{transform:rotate(360deg)}}
+@media (min-width:601px){#app{padding-right:calc(clamp(14px,4vw,56px) + 58px)!important}}
+@media (max-width:600px){#vaultgo{top:calc(54px + env(safe-area-inset-top));transform:none;padding:9px 6px 11px;gap:6px;border-radius:14px 0 0 14px}#vaultgo svg{width:30px;height:30px}#vaultgo span{font-size:10px;letter-spacing:.1em}#vaultgo span b{display:none}#vaultgo small{display:none}}
+@media (prefers-reduced-motion:reduce){#vaultgo,#vaultgo svg{animation:none}}
 </style>
 </head>
 <body>
@@ -111,5 +122,6 @@ v.src='assets/tj-film-v2.mp4';
 function fit(){var a=document.getElementById('app');a.style.zoom=1;var z=1;while(a.scrollHeight>a.clientHeight+1&&z>.55){z-=.04;a.style.zoom=z}}
 addEventListener('resize',fit);addEventListener('load',fit);fit();})();
 </script>
+<a id="vaultgo" href="preview/" aria-label="To enter, go through the vault (private preview)"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="28" fill="#0b1530" stroke="#fff1c4" stroke-width="3"/><circle cx="32" cy="32" r="9" fill="#e8a92c" stroke="#fff1c4" stroke-width="2"/><g stroke="#ffd36b" stroke-width="4" stroke-linecap="round"><path d="M32 23V8M32 41v15M23 32H8M41 32h15M25.6 25.6 15 15M38.4 38.4 49 49M38.4 25.6 49 15M25.6 38.4 15 49"/></g></svg><span><b>To enter, go </b>through the vault</span><small>🔒 Private preview</small></a>
 </body>
 </html>
